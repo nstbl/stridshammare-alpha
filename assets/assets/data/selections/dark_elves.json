@@ -1,0 +1,1101 @@
+[
+  {
+    "id": "command_dark_elves_lordling",
+    "name": "Lordling",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_dark_elves_guardmaster",
+    "name": "Guardmaster",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "bs",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "equipment_repeater_crossbow",
+    "name": "Repeater Crossbow",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "repeater_crossbow"
+      }
+    ]
+  },
+  {
+    "id": "command_dark_elves_black_ark_reaver",
+    "name": "Reaver",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_dark_elves_hag",
+    "name": "Hag",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_dark_elves_herald",
+    "name": "Herald",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "bs",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "equipment_sea_dragon_cloak",
+    "name": "Sea Dragon Cloak",
+    "category": "equipment",
+    "tags": [
+      "cloak"
+    ],
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "sea_dragon_cloak"
+      }
+    ]
+  },
+  {
+    "id": "equipment_repeater_handbow",
+    "name": "Repeater Handbow",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "repeater_handbow"
+      }
+    ]
+  },
+  {
+    "id": "equipment_brace_of_repeater_handbows",
+    "name": "Brace of Repeater Handbows",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "brace_of_repeater_handbows"
+      }
+    ]
+  },
+  {
+    "id": "command_dark_elves_tower_master",
+    "name": "Tower Master",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_dark_elves_draich_master",
+    "name": "Draich Master",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_dark_elves_bloodshade",
+    "name": "Bloodshade",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "bs",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_dark_elves_dread_knight",
+    "name": "Dread Knight",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "equipment_ravager_harpoon",
+    "name": "Ravager Harpoon",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "ravager_harpoon"
+      }
+    ]
+  },
+  {
+    "id": "upgrade_dark_elves_hydra_fiery_breath",
+    "name": "Fiery Breath",
+    "category": "upgrade",
+    "source": "Dark Elves",
+    "summary": "Grants a Strength 4 Flaming Breath Weapon.",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "fiery_breath"
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_dark_elves_hydra_spit_fire",
+    "name": "Spit Fire",
+    "category": "upgrade",
+    "source": "Dark Elves",
+    "summary": "Grants a short-ranged flaming shooting attack.",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "spit_fire"
+      }
+    ]
+  },
+  {
+    "id": "command_dark_elves_handmaiden_of_shards",
+    "name": "Handmaiden of Shards",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "equipment_bloodwrack_stare",
+    "name": "Bloodwrack Stare",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "bloodwrack_stare"
+      }
+    ]
+  },
+  {
+    "id": "command_dark_elves_master_of_warlocks",
+    "name": "Master of Warlocks",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "mount_dark_elves_dark_steed",
+    "name": "Dark Steed",
+    "category": "mount",
+    "source": "Dark Elves",
+    "summary": "The mounted character gains Fast Cavalry.",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "dark_elves_dark_steed",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "fast_cavalry"
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "swiftstride"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_dark_elves_cold_one",
+    "name": "Cold One",
+    "category": "mount",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "dark_elves_cold_one",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "swiftstride"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_dark_elves_dark_pegasus",
+    "name": "Dark Pegasus",
+    "category": "mount",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "dark_elves_dark_pegasus",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_dark_elves_manticore",
+    "name": "Manticore",
+    "category": "mount",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "dark_elves_manticore",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_dark_elves_black_dragon",
+    "name": "Black Dragon",
+    "category": "mount",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "dark_elves_black_dragon",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_dark_elves_cold_one_chariot",
+    "name": "Cold One Chariot",
+    "category": "mount",
+    "source": "Dark Elves",
+    "summary": "The character takes the place of one of the chariot's crew.",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "dark_elves_cold_one_chariot",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "modifyAttachmentQuantity",
+        "attachmentPath": [
+          "mount",
+          "crew"
+        ],
+        "modifier": -1
+      }
+    ]
+  },
+  {
+    "id": "upgrade_dark_elves_manticore_iron_hard_skin",
+    "name": "Iron Hard Skin",
+    "category": "upgrade",
+    "source": "Dark Elves",
+    "summary": "Grants Scaly Skin (4+) to the Manticore.",
+    "effects": [
+      {
+        "type": "addRule",
+        "target": "attachment",
+        "attachmentPath": [
+          "mount"
+        ],
+        "rule": {
+          "ruleId": "iron_hard_skin"
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_dark_elves_manticore_blind_rage",
+    "name": "Blind Rage",
+    "category": "upgrade",
+    "source": "Dark Elves",
+    "summary": "Grants +D3 Attacks to the Manticore; melee attacks against it gain +1 To Hit.",
+    "effects": [
+      {
+        "type": "addRule",
+        "target": "attachment",
+        "attachmentPath": [
+          "mount"
+        ],
+        "rule": {
+          "ruleId": "blind_rage"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_lore_dark_magic",
+    "name": "Dark Magic",
+    "category": "magic",
+    "subcategory": "magic_lore",
+    "effects": [
+      {
+        "type": "setMagicLore",
+        "loreId": "dark_magic"
+      }
+    ]
+  },
+  {
+    "id": "mount_dark_elves_scourgerunner_chariot",
+    "name": "Scourgerunner Chariot",
+    "category": "mount",
+    "source": "Dark Elves",
+    "summary": "The character takes the place of one of the chariot's crew.",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "dark_elves_scourgerunner_chariot",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "modifyAttachmentQuantity",
+        "attachmentPath": [
+          "mount",
+          "crew"
+        ],
+        "modifier": -1
+      }
+    ]
+  },
+  {
+    "id": "upgrade_dark_elves_black_lotus",
+    "name": "Black Lotus",
+    "category": "upgrade",
+    "source": "Dark Elves",
+    "summary": "Inflicts lasting Leadership penalties on wounded characters.",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "black_lotus"
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_dark_elves_dark_venom",
+    "name": "Dark Venom",
+    "category": "upgrade",
+    "source": "Dark Elves",
+    "summary": "Grants Killing Blow.",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "dark_venom"
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_dark_elves_manbane",
+    "name": "Manbane",
+    "category": "upgrade",
+    "source": "Dark Elves",
+    "summary": "Adds one to the bearer's To Wound rolls.",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "manbane"
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_dark_elves_cry_of_war",
+    "name": "Cry of War",
+    "category": "upgrade",
+    "source": "Dark Elves",
+    "summary": "Grants Fear and penalises enemy Fear tests.",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "cry_of_war"
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_dark_elves_witchbrew",
+    "name": "Witchbrew",
+    "category": "upgrade",
+    "source": "Dark Elves",
+    "summary": "Grants or enhances Frenzy with a penalty to restraint tests.",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "witchbrew"
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_dark_elves_rune_of_khaine",
+    "name": "Rune of Khaine",
+    "category": "upgrade",
+    "source": "Dark Elves",
+    "summary": "Adds D3 Attacks each combat round.",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "rune_of_khaine"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_dark_elves_fury_of_khaine",
+    "name": "Fury of Khaine",
+    "category": "magic",
+    "source": "Dark Elves",
+    "summary": "Innate bound augment spell (power level 3).",
+    "effects": [
+      {
+        "type": "addSpell",
+        "spellId": "fury_of_khaine",
+        "boundPowerLevel": 3
+      }
+    ]
+  },
+  {
+    "id": "mount_dark_elves_cauldron_of_blood",
+    "name": "Cauldron of Blood",
+    "category": "mount",
+    "source": "Dark Elves",
+    "summary": "Self-propelled chariot with two Witch Elf crew; its rider receives a 5++ Ward save.",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "dark_elves_cauldron_of_blood",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "5++"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_hydra_blade",
+    "name": "Hydra Blade",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Random Attacks (D6 + A); conditional Heroic Killing Blow and Weapon Skill penalty.",
+    "description": "The wielder gains Random Attacks equal to D6 plus their Attacks characteristic. At the beginning of each melee round in which the wielder fights, resolve the blade's curse.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "hydra_blade"
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "random_attacks",
+          "parameters": {
+            "value": "D6 + A"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_chillblade",
+    "name": "Chillblade",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Hits wound automatically; wounded models risk a temporary loss of Attacks.",
+    "description": "No To Wound roll is required for hits from the blade. A target suffering unsaved wounds must pass a Toughness test or lose three Attacks (minimum one) until the end of the following Close Combat phase.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "chillblade"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_black_amulet",
+    "name": "Black Amulet",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "4++ Ward save; reflects successful ward saves in challenges.",
+    "description": "The bearer receives a 4++ Ward save. While in a challenge, every successful ward save made by the bearer inflicts a wound upon their opponent, bypassing armour saves.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "4++"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_ring_of_hotek",
+    "name": "Ring of Hotek",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "Magic Resistance (3); nearby enemy magic risks additional miscasts.",
+    "description": "The bearer gains Magic Resistance (3). An enemy Wizard within 6 inches of the bearer, or an enemy Wizard targeting a unit within that distance, miscasts on double one as well as double six when attempting to cast. A double-one miscast does not make the spell irresistible.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "magic_resistance",
+          "parameters": {
+            "value": "3"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_gem_of_spite",
+    "name": "The Gem of Spite",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "A miscast inflicts Strength 6 hits on nearby enemy Wizards.",
+    "description": "When the bearer miscasts, inflict one Strength 6 hit on every enemy Wizard within 12 inches. The opponent may spend one dispel die for each resulting wound to cancel that wound.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_sacrificial_dagger",
+    "name": "Sacrificial Dagger",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Sacrifice models to add a casting die on a 4+.",
+    "description": "After rolling the casting dice and before the opposing player attempts to dispel, the bearer may sacrifice a chosen model in her unit, removing it without saves. On a D6 roll of 4–6, roll one additional casting die and add its result before dispelling. On 1–3, either accept the existing casting result or sacrifice another eligible model and repeat. The bearer cannot sacrifice herself.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_tome_of_furion",
+    "name": "Tome of Furion",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Allows the bearer to choose one Dark Magic spell.",
+    "description": "When generating spells from Dark Magic, select one spell rather than rolling for it. Determine the remaining spells by the normal procedure.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_black_dragon_egg",
+    "name": "Black Dragon Egg",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Single-use Strength and Toughness 6, with a Strength 2 Breath Weapon that ignores armour.",
+    "description": "At the beginning of either player's turn, the bearer may consume the egg once per battle. For that turn only, the bearer has Strength and Toughness 6 and can use a Strength 2 Breath Weapon whose wounds bypass armour saves.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_cloak_of_twilight",
+    "name": "Cloak of Twilight",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "3++ Ward save against shooting and spells; Killing Blow and Multiple Wounds (D3) in the opening melee round.",
+    "description": "The bearer receives a 3++ Ward save against wounds caused by shooting attacks and spells. In the opening round of each close combat only, the bearer gains Killing Blow and Multiple Wounds (D3).",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "3++",
+            "against": "wounds caused by shooting attacks and spells"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_banner_of_nagarythe",
+    "name": "Banner of Nagarythe",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "The bearer’s unit gains Unbreakable; nearby High Elf Alith Anar and Shadow Warriors also benefit.",
+    "description": "All models in the unit carrying this standard are Unbreakable. Alith Anar, Shadow Warriors and Shadow-walkers from the High Elves army book also gain Unbreakable when their unit is within 12 inches of the banner.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "unbreakable"
+        },
+        "target": "unitModels"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_crimson_death",
+    "name": "Crimson Death",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+2 Strength.",
+    "description": "Attacks using Crimson Death receive a two-point Strength bonus.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "crimson_death"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_armour_of_grief",
+    "name": "The Armour of Grief",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "5+ Armour save; returns Strength 5 hits to melee attackers.",
+    "description": "An attacker that successfully hits Kouran in melee immediately takes a Strength 5 hit.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "armour_of_grief"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_first_draich",
+    "name": "The First Draich",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+2 Strength, Always Strikes Last and Killing Blow (5+).",
+    "description": "The weapon's Strength bonus, striking-order rule and enhanced Killing Blow are represented by its melee profile.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "first_draich"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_red_blades",
+    "name": "The Red Blades",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Paired weapons; re-roll failed To Wound rolls.",
+    "description": "Failed wound rolls for attacks using the pair of blades may be re-rolled.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "red_blades"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_helm_of_the_kraken",
+    "name": "Helm of the Kraken",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "+1 Armour save, Regeneration and Terror.",
+    "description": "Improves Lokhir's armour save by one and grants Regeneration and Terror.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "helm_of_the_kraken"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_heart_of_woe",
+    "name": "Heart of Woe",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "When slain, Shadowblade inflicts Strength 3 hits beneath the small round template.",
+    "description": "If Shadowblade dies, place the small round template centred over him before removing him. Models touched by it each suffer a Strength 3 hit; resolve these hits and then remove Shadowblade.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_potion_of_diabolical_strength",
+    "name": "Potion of Diabolical Strength",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "One use: +4 Strength until the end of the turn.",
+    "description": "Once per battle, at the beginning of either player's Close Combat phase after hidden assassins have emerged, Shadowblade may drink the potion. Increase his Strength by four, to a maximum of ten, for the current turn.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_deathsword_and_the_cursed_blade",
+    "name": "Deathsword and the Cursed Blade",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Paired magical blades; Strength 10.",
+    "description": "See the weapon profile for the attack Strength and retaliation effect.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "deathsword_and_the_cursed_blade"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_amulet_of_dark_fire",
+    "name": "Amulet of Dark Fire",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "+4 to dispel spells targeting Hellebron's unit.",
+    "description": "When attempting to dispel a spell aimed at the unit containing Hellebron, add four to the dispel attempt.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_warpsword_of_khaine",
+    "name": "Warpsword of Khaine",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Re-rolls unsuccessful wound rolls and bypasses armour.",
+    "description": "The blade's effects are represented by its melee profile.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "warpsword_of_khaine"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_heartrender_and_the_darksword",
+    "name": "Heartrender and the Darksword",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Paired magical weapons with Killing Blow.",
+    "description": "The melee profile describes the charge bonus and lasting penalties inflicted on wounded characters and monsters.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "heartrender_and_the_darksword"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_destroyer",
+    "name": "Destroyer",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Can destroy enemy magic items and reduce Wizard levels.",
+    "description": "The weapon's combat effects are described in its melee profile.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "destroyer"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_armour_of_midnight",
+    "name": "Armour of Midnight",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "5+ Armour save; conditional 2++ Ward save.",
+    "description": "Grants a 2++ ward against non-magical attacks. Unsaved wounds from attacks with Killing Blow or Multiple Wounds cause only a single wound to Malekith.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "armour_of_midnight"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_supreme_spellshield",
+    "name": "Supreme Spellshield",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Shield and Magic Resistance (2).",
+    "description": "If Malekith successfully dispels a hostile spell directed at him, the caster\u0027s unit takes D6 magical Strength 6 hits.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "supreme_spellshield"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_circlet_of_iron",
+    "name": "Circlet of Iron",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "One extra die for a failed casting or dispel attempt each Magic phase.",
+    "description": "During each Magic phase belonging to either player, Malekith can add one bonus die to a failed casting or dispelling attempt, once in that phase. The extra casting die can cause irresistible force and the accompanying miscast.",
+    "source": "Dark Elves",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "mount_dark_elves_malekith_cold_one_chariot",
+    "name": "Cold One Chariot",
+    "category": "mount",
+    "source": "Dark Elves",
+    "summary": "Malekith replaces both of the usual chariot crew.",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "dark_elves_cold_one_chariot",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "modifyAttachmentQuantity",
+        "attachmentPath": [
+          "mount",
+          "crew"
+        ],
+        "modifier": -2
+      }
+    ]
+  },
+  {
+    "id": "mount_dark_elves_seraphon",
+    "name": "Seraphon",
+    "category": "mount",
+    "source": "Dark Elves",
+    "summary": "Malekith's Black Dragon.",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "dark_elves_seraphon",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,2537 @@
+[
+  {
+    "id": "equipment_dwarf_crossbow",
+    "name": "Dwarf Crossbow",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "dwarf_crossbow"
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarf_handgun",
+    "name": "Dwarf Handgun",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "dwarf_handgun"
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarf_pistol",
+    "name": "Dwarf Pistol",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon",
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "dwarf_pistol"
+      }
+    ]
+  },
+  {
+    "id": "equipment_brace_of_dwarf_pistols",
+    "name": "Brace of Dwarf Pistols",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon",
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "brace_of_dwarf_pistols"
+      }
+    ]
+  },
+  {
+    "id": "equipment_gromril_armour",
+    "name": "Gromril Armour",
+    "category": "equipment",
+    "tags": [
+      "body_armour"
+    ],
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "gromril_armour"
+      }
+    ]
+  },
+  {
+    "id": "command_dwarfs_veteran",
+    "name": "Veteran",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_dwarfs_old_guard",
+    "name": "Old Guard",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarfs_thunderer_pistols_replacement",
+    "name": "Brace of Dwarf Pistols",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon",
+      "ranged_weapon"
+    ],
+    "summary": "Replace the Veteran's Dwarf Handgun with a brace of Dwarf pistols.",
+    "effects": [
+      {
+        "type": "removeSelection",
+        "selectionId": "equipment_dwarf_handgun"
+      },
+      {
+        "type": "addWeapon",
+        "weaponId": "brace_of_dwarf_pistols"
+      }
+    ]
+  },
+  {
+    "id": "command_dwarfs_keeper_of_the_gate",
+    "name": "Keeper of the Gate",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_dwarfs_ironbeard",
+    "name": "Ironbeard",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_dwarfs_prospector",
+    "name": "Prospector",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "equipment_brace_of_drakefire_pistols",
+    "name": "Brace of Drakefire Pistols",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon",
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "brace_of_drakefire_pistols"
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarfs_ironbeard_pistols_replacement",
+    "name": "Brace of Drakefire Pistols",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon",
+      "ranged_weapon"
+    ],
+    "summary": "Exchange the Ironbeard's shield for a pair of drakefire pistols.",
+    "effects": [
+      {
+        "type": "removeSelection",
+        "selectionId": "equipment_shield"
+      },
+      {
+        "type": "removeRule",
+        "ruleId": "parry"
+      },
+      {
+        "type": "addWeapon",
+        "weaponId": "brace_of_drakefire_pistols"
+      }
+    ]
+  },
+  {
+    "id": "equipment_cinderblast_bombs",
+    "name": "Cinderblast Bombs",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "cinderblast_bomb"
+      }
+    ]
+  },
+  {
+    "id": "equipment_blasting_charges",
+    "name": "Blasting Charges",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "blasting_charges"
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarfs_prospector_steam_drill_replacement",
+    "name": "Steam Drill",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon"
+    ],
+    "summary": "Replace the Prospector's great weapon with a steam drill.",
+    "effects": [
+      {
+        "type": "removeSelection",
+        "selectionId": "equipment_great_weapon"
+      },
+      {
+        "type": "addWeapon",
+        "weaponId": "steam_drill"
+      }
+    ]
+  },
+  {
+    "id": "equipment_array_of_axes",
+    "name": "Array of Axes",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "great_weapon"
+      },
+      {
+        "type": "addWeapon",
+        "weaponId": "two_hand_weapons"
+      }
+    ]
+  },
+  {
+    "id": "command_dwarfs_giant_slayer",
+    "name": "Giant Slayer",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "ws",
+        "modifier": 1
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "s",
+        "modifier": 1
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "i",
+        "modifier": 1
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "equipment_organ_gun",
+    "name": "Organ Gun",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "organ_gun"
+      }
+    ]
+  },
+  {
+    "id": "equipment_flame_cannon",
+    "name": "Flame Cannon",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "flame_cannon"
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarf_steam_gun",
+    "name": "Steam Gun",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "dwarf_steam_gun"
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarfs_brimstone_gun_replacement",
+    "name": "Brimstone Gun",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "summary": "Replaces the steam gun.",
+    "effects": [
+      {
+        "type": "removeSelection",
+        "selectionId": "equipment_dwarf_steam_gun"
+      },
+      {
+        "type": "addWeapon",
+        "weaponId": "brimstone_gun"
+      }
+    ]
+  },
+  {
+    "id": "equipment_clattergun",
+    "name": "Clattergun",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "clattergun"
+      }
+    ]
+  },
+  {
+    "id": "equipment_copter_armour",
+    "name": "Copter Armour",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "copter_armour"
+      }
+    ]
+  },
+  {
+    "id": "upgrade_dwarfs_gyrocopter_vanguard",
+    "name": "Vanguard",
+    "category": "upgrade",
+    "summary": "At most half of the army's Gyrocopters, rounded up, may take this upgrade.",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "vanguard"
+        }
+      }
+    ]
+  },
+  {
+    "id": "command_dwarfs_ironwarden",
+    "name": "Ironwarden",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "bs",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_dwarfs_ol_deadeye",
+    "name": "Ol' Deadeye",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "bs",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "equipment_drakegun",
+    "name": "Drakegun",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "drakegun"
+      }
+    ]
+  },
+  {
+    "id": "equipment_forge_proven_gromril_armour",
+    "name": "Forge-proven Gromril Armour",
+    "category": "equipment",
+    "tags": [
+      "body_armour"
+    ],
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "forge_proven_gromril_armour"
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarfs_ironwarden_pistols_replacement",
+    "name": "Brace of Drakefire Pistols",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon",
+      "ranged_weapon"
+    ],
+    "summary": "Replaces the Ironwarden's drakegun.",
+    "effects": [
+      {
+        "type": "removeSelection",
+        "selectionId": "equipment_drakegun"
+      },
+      {
+        "type": "addWeapon",
+        "weaponId": "brace_of_drakefire_pistols"
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarfs_ironwarden_torpedo_replacement",
+    "name": "Trollhammer Torpedo",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "summary": "Replaces the Ironwarden's drakegun.",
+    "effects": [
+      {
+        "type": "removeSelection",
+        "selectionId": "equipment_drakegun"
+      },
+      {
+        "type": "addWeapon",
+        "weaponId": "trollhammer_torpedo"
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_rune_of_sanctuary",
+    "name": "Rune of Sanctuary",
+    "category": "magicRune",
+    "subcategory": "magic_standard",
+    "summary": "Magic Resistance (1) for the unit.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/sanctuary.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "target": "unitModels",
+            "rule": {
+              "ruleId": "magic_resistance",
+              "parameters": {
+                "value": "1"
+              }
+            }
+          }
+        ],
+        "2": [
+          {
+            "type": "addRule",
+            "target": "unitModels",
+            "rule": {
+              "ruleId": "magic_resistance",
+              "parameters": {
+                "value": "2"
+              }
+            }
+          }
+        ],
+        "3": [
+          {
+            "type": "addRule",
+            "target": "unitModels",
+            "rule": {
+              "ruleId": "magic_resistance",
+              "parameters": {
+                "value": "3"
+              }
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "Magic Resistance (1) for the unit.",
+        "2": "Magic Resistance (2) for the unit.",
+        "3": "Magic Resistance (3) for the unit."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_battle",
+    "name": "Rune of Battle",
+    "category": "magicRune",
+    "subcategory": "magic_standard",
+    "summary": "The unit adds 1 to combat resolution.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/battle.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [],
+        "2": [],
+        "3": [
+          {
+            "type": "addRule",
+            "target": "unitModels",
+            "rule": {
+              "ruleId": "fight_in_extra_ranks"
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The unit adds 1 to combat resolution.",
+        "2": "The unit adds 2 to combat resolution.",
+        "3": "The unit adds 2 to combat resolution and can fight in one additional rank."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_stoicism",
+    "name": "Rune of Stoicism",
+    "category": "magicRune",
+    "subcategory": "magic_standard",
+    "summary": "The unit gains Stubborn.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/stoicism.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "target": "unitModels",
+            "rule": {
+              "ruleId": "stubborn"
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The unit gains Stubborn."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_burning",
+    "name": "Rune of Burning",
+    "category": "magicRune",
+    "subcategory": "engineering_rune",
+    "summary": "The machine’s shooting gains Flaming Attacks.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/burning.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyRunicWeapon",
+            "rules": [
+              {
+                "ruleId": "flaming_attacks"
+              }
+            ]
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The machine’s shooting gains Flaming Attacks."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_penetrating",
+    "name": "Rune of Penetrating",
+    "category": "magicRune",
+    "subcategory": "engineering_rune",
+    "summary": "Increase the Strength of shots by 1, capped at 10. Both stone thrower Strength values increase.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/penetrating.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyRunicWeapon",
+            "strengthModifier": 1,
+            "maximumStrength": 10
+          }
+        ],
+        "2": [
+          {
+            "type": "modifyRunicWeapon",
+            "strengthModifier": 1,
+            "maximumStrength": 10
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "Increase the Strength of shots by 1, capped at 10. Both stone thrower Strength values increase.",
+        "2": "The same Strength bonus applies; additionally, reroll one failed wound roll during the battle."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_disguise",
+    "name": "Master Rune of Disguise",
+    "category": "magicRune",
+    "subcategory": "engineering_rune",
+    "summary": "Treat the machine as being in hard cover.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/disguise.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Treat the machine as being in hard cover."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_skalf_blackhammer",
+    "name": "Master Rune of Skalf Blackhammer",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "Wounds on 2+ against targets without magic armour, or 3+ against targets in magic armour.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/skalf_blackhammer.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Wounds on 2+ against targets without magic armour, or 3+ against targets in magic armour."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_smiting",
+    "name": "Master Rune of Smiting",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "The weapon inflicts D6 wounds for each unsaved wound.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/smiting.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyRunicWeapon",
+            "rules": [
+              {
+                "ruleId": "multiple_wounds",
+                "parameters": {
+                  "value": "D6"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The weapon inflicts D6 wounds for each unsaved wound."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_alaric_the_mad",
+    "name": "Master Rune of Alaric the Mad",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "Wounds dealt by this weapon ignore armour saves.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/alaric_the_mad.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyRunicWeapon",
+            "rules": [
+              {
+                "ruleId": "ignores_armour_saves"
+              }
+            ]
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "Wounds dealt by this weapon ignore armour saves."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_breaking",
+    "name": "Master Rune of Breaking",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "If the weapon hits a foe using magical weaponry, roll once: on 2+ destroy one randomly determined magic weapon of that foe. A destroyed weapon is treated as a hand weapon.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/breaking.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "If the weapon hits a foe using magical weaponry, roll once: on 2+ destroy one randomly determined magic weapon of that foe. A destroyed weapon is treated as a hand weapon."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_dragon_slaying",
+    "name": "Master Rune of Dragon Slaying",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "Against Dragons and Chaos Dragons only, wounds on 2+ and inflicts Multiple Wounds (2).",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/dragon_slaying.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Against Dragons and Chaos Dragons only, wounds on 2+ and inflicts Multiple Wounds (2)."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_flight",
+    "name": "Master Rune of Flight",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "Can also be hurled up to 12 inches, hitting on 2+. Resolve the hit with the same effects as its melee attacks, then return it to its owner.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/flight.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Can also be hurled up to 12 inches, hitting on 2+. Resolve the hit with the same effects as its melee attacks, then return it to its owner."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_grudge_rune",
+    "name": "Grudge Rune",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "Nominate an enemy character or monster for each Grudge Rune before play. Against that target the weapon gains +1 to hit and re-rolls unsuccessful wound rolls in melee.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/grudge.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Nominate an enemy character or monster for each Grudge Rune before play. Against that target the weapon gains +1 to hit and re-rolls unsuccessful wound rolls in melee."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_snorri_spangelhelm",
+    "name": "Master Rune of Snorri Spangelhelm",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "Hits on 2+ in close combat.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/snorri_spangelhelm.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Hits on 2+ in close combat."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_swiftness",
+    "name": "Master Rune of Swiftness",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "The weapon has Always Strikes First.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/swiftness.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyRunicWeapon",
+            "rules": [
+              {
+                "ruleId": "always_strikes_first"
+              }
+            ]
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The weapon has Always Strikes First."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_daemon_slaying",
+    "name": "Rune of Daemon Slaying",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "Against Daemons of Chaos only, gain +1 to hit and wound.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/daemon_slaying.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [],
+        "2": [],
+        "3": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Against Daemons of Chaos only, gain +1 to hit and wound.",
+        "2": "Against Daemons of Chaos only, gain +1 to hit and wound and Multiple Wounds (D3).",
+        "3": "Against Daemons of Chaos only, hit and wound on 2+, inflict Multiple Wounds (D3), and ignore ward saves."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_fury",
+    "name": "Rune of Fury",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "The bearer gains +1 Attack.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/fury.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "a",
+            "modifier": 1
+          }
+        ],
+        "2": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "a",
+            "modifier": 1
+          },
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "frenzy"
+            }
+          }
+        ],
+        "3": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "a",
+            "modifier": 1
+          },
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "frenzy"
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer gains +1 Attack.",
+        "2": "The bearer gains +1 Attack and Frenzy.",
+        "3": "The bearer gains +1 Attack and Frenzy; each successful hit generates one extra attack. Those extra attacks cannot generate more."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_might",
+    "name": "Rune of Might",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "Double the bearer’s Strength in melee against opponents with Toughness 5 or more.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/might.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [],
+        "2": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Double the bearer’s Strength in melee against opponents with Toughness 5 or more.",
+        "2": "Double the bearer’s Strength and inflict Multiple Wounds (D3) in melee against opponents with Toughness 5 or more."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_parrying",
+    "name": "Rune of Parrying",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "Enemy models attacking the bearer in melee suffer -1 to hit.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/parrying.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Enemy models attacking the bearer in melee suffer -1 to hit."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_dismay",
+    "name": "Rune of Dismay",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "The bearer causes Fear.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/dismay.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "fear"
+            }
+          }
+        ],
+        "2": [
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "terror"
+            }
+          }
+        ],
+        "3": [
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "terror"
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer causes Fear.",
+        "2": "The bearer causes Terror.",
+        "3": "The bearer causes Terror; enemy units in base contact with the bearer lose 1 Leadership."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_cleaving",
+    "name": "Rune of Cleaving",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "The weapon has Armour Piercing.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/cleaving.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyRunicWeapon",
+            "rules": [
+              {
+                "ruleId": "armour_piercing"
+              }
+            ]
+          }
+        ],
+        "2": [
+          {
+            "type": "modifyRunicWeapon",
+            "rules": [
+              {
+                "ruleId": "armour_piercing"
+              }
+            ]
+          },
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "s",
+            "modifier": 1
+          }
+        ],
+        "3": [
+          {
+            "type": "modifyRunicWeapon",
+            "rules": [
+              {
+                "ruleId": "armour_piercing"
+              },
+              {
+                "ruleId": "killing_blow"
+              }
+            ]
+          },
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "s",
+            "modifier": 1
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The weapon has Armour Piercing.",
+        "2": "The weapon has Armour Piercing; the bearer gains +1 Strength.",
+        "3": "The weapon has Armour Piercing and Killing Blow; the bearer gains +1 Strength."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_fire",
+    "name": "Rune of Fire",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "The weapon has Flaming Attacks.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/fire.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyRunicWeapon",
+            "rules": [
+              {
+                "ruleId": "flaming_attacks"
+              }
+            ]
+          }
+        ],
+        "2": [
+          {
+            "type": "modifyRunicWeapon",
+            "rules": [
+              {
+                "ruleId": "flaming_attacks"
+              }
+            ]
+          },
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "breath_weapons"
+            }
+          }
+        ],
+        "3": [
+          {
+            "type": "modifyRunicWeapon",
+            "rules": [
+              {
+                "ruleId": "flaming_attacks"
+              }
+            ]
+          },
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "breath_weapons"
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The weapon has Flaming Attacks.",
+        "2": "The weapon has Flaming Attacks; its bearer also gains a Strength 4 flaming breath attack.",
+        "3": "The weapon has Flaming Attacks; its bearer also gains a Strength 4 flaming breath attack that inflicts Multiple Wounds (D3)."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_striking",
+    "name": "Rune of Striking",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "The bearer gains +1 Weapon Skill.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/striking.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "ws",
+            "modifier": 1
+          }
+        ],
+        "2": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "ws",
+            "modifier": 1
+          }
+        ],
+        "3": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "ws",
+            "modifier": 10,
+            "maximumResult": 10
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer gains +1 Weapon Skill.",
+        "2": "The bearer gains +1 Weapon Skill and re-rolls missed melee attacks.",
+        "3": "The bearer has Weapon Skill 10 and re-rolls missed melee attacks."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_speed",
+    "name": "Rune of Speed",
+    "category": "magicRune",
+    "subcategory": "magic_weapon",
+    "summary": "The bearer gains +1 Initiative.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/speed.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "i",
+            "modifier": 1
+          }
+        ],
+        "2": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "i",
+            "modifier": 2
+          }
+        ],
+        "3": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "i",
+            "modifier": 3
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer gains +1 Initiative.",
+        "2": "The bearer gains +2 Initiative.",
+        "3": "The bearer gains +3 Initiative."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_adamant",
+    "name": "Master Rune of Adamant",
+    "category": "magicRune",
+    "subcategory": "magic_armour",
+    "summary": "The bearer has Toughness 10. No other armour rune may be engraved on this item.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/adamant.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "t",
+            "modifier": 10,
+            "maximumResult": 10
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer has Toughness 10. No other armour rune may be engraved on this item."
+      },
+      "isMasterRune": true,
+      "requiresExclusiveRuneWord": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_fortitude",
+    "name": "Rune of Fortitude",
+    "category": "magicRune",
+    "subcategory": "magic_armour",
+    "summary": "The bearer gains +1 Toughness.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/fortitude.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "t",
+            "modifier": 1
+          }
+        ],
+        "2": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "t",
+            "modifier": 1
+          },
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "ward_save",
+              "parameters": {
+                "value": "5++"
+              }
+            }
+          }
+        ],
+        "3": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "t",
+            "modifier": 1
+          },
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "ward_save",
+              "parameters": {
+                "value": "5++"
+              }
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer gains +1 Toughness.",
+        "2": "The bearer gains +1 Toughness and a 5+ ward save.",
+        "3": "The bearer gains +1 Toughness and a 5+ ward save. On 2+, a wound that would be multiplied by Multiple Wounds inflicts just one wound; on 1, use its normal wound multiplier."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_gromril",
+    "name": "Master Rune of Gromril",
+    "category": "magicRune",
+    "subcategory": "magic_armour",
+    "summary": "The wearer has a fixed 1+ armour save that cannot be improved.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/gromril.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyRunicArmour",
+            "fixedArmourSave": 1
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The wearer has a fixed 1+ armour save that cannot be improved."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_preservation",
+    "name": "Rune of Preservation",
+    "category": "magicRune",
+    "subcategory": "magic_armour",
+    "summary": "The wearer has a 2+ ward save against the special effects of Killing Blow and Heroic Killing Blow.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/preservation.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "ward_save",
+              "parameters": {
+                "value": "2++",
+                "against": "Killing Blow and Heroic Killing Blow"
+              }
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The wearer has a 2+ ward save against the special effects of Killing Blow and Heroic Killing Blow."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_shielding",
+    "name": "Rune of Shielding",
+    "category": "magicRune",
+    "subcategory": "magic_armour",
+    "summary": "The wearer has a 2+ ward save against shooting and magic missiles.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/shielding.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "ward_save",
+              "parameters": {
+                "value": "2++",
+                "against": "shooting attacks and magic missiles"
+              }
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The wearer has a 2+ ward save against shooting and magic missiles."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_iron",
+    "name": "Rune of Iron",
+    "category": "magicRune",
+    "subcategory": "magic_armour",
+    "summary": "The wearer gains +1 Wound.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/iron.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "w",
+            "modifier": 1
+          }
+        ],
+        "2": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "w",
+            "modifier": 1
+          },
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "t",
+            "modifier": 1
+          }
+        ],
+        "3": [
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "w",
+            "modifier": 1
+          },
+          {
+            "type": "modifyCharacteristic",
+            "characteristic": "t",
+            "modifier": 1
+          },
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "regeneration",
+              "parameters": {
+                "value": "5+"
+              }
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The wearer gains +1 Wound.",
+        "2": "The wearer gains +1 Wound and +1 Toughness.",
+        "3": "The wearer gains +1 Wound, +1 Toughness and Regeneration (5+)."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_impact",
+    "name": "Rune of Impact",
+    "category": "magicRune",
+    "subcategory": "magic_armour",
+    "summary": "The wearer gains Impact Hits (1).",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/impact.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "impact_hits",
+              "parameters": {
+                "value": "1"
+              }
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The wearer gains Impact Hits (1)."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_stone",
+    "name": "Rune of Stone",
+    "category": "magicRune",
+    "subcategory": "magic_armour",
+    "summary": "Improve the wearer’s armour save by 1. A single Rune of Stone alone is exempt from the Rule of Pride.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/stone.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "modifyRunicArmour",
+            "armourModifier": 1
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "Improve the wearer’s armour save by 1. A single Rune of Stone alone is exempt from the Rule of Pride."
+      },
+      "allowRedundantCopies": true,
+      "exemptFromPrideWhenAlone": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_balance",
+    "name": "Master Rune of Balance",
+    "category": "magicRune",
+    "subcategory": "talisman",
+    "summary": "Runesmiths and Runelords only. In the opponent’s magic phase, on 4+ transfer one of their power dice to your dispel pool.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/balance.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Runesmiths and Runelords only. In the opponent’s magic phase, on 4+ transfer one of their power dice to your dispel pool."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_spite",
+    "name": "Master Rune of Spite",
+    "category": "magicRune",
+    "subcategory": "talisman",
+    "summary": "An enemy that inflicts an unsaved wound on the bearer in melee suffers a Strength 5 hit in return.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/spite.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "An enemy that inflicts an unsaved wound on the bearer in melee suffers a Strength 5 hit in return."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_spellbreaking",
+    "name": "Rune of Spellbreaking",
+    "category": "magicRune",
+    "subcategory": "talisman",
+    "summary": "Runesmiths and Runelords only. Once per game, automatically dispel a spell when cast, unless cast with Irresistible Force.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/spellbreaking.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [],
+        "2": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Runesmiths and Runelords only. Once per game, automatically dispel a spell when cast, unless cast with Irresistible Force.",
+        "2": "Runesmiths and Runelords only. Once per game, automatically dispel a spell as it is cast unless it has Irresistible Force; on 4+, the casting wizard also loses that spell for the rest of the battle."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_luck",
+    "name": "Rune of Luck",
+    "category": "magicRune",
+    "subcategory": "talisman",
+    "summary": "Once per game, re-roll one hit roll, wound roll, armour or ward save, or characteristic test.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/luck.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Once per game, re-roll one hit roll, wound roll, armour or ward save, or characteristic test."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_warding",
+    "name": "Rune of Warding",
+    "category": "magicRune",
+    "subcategory": "talisman",
+    "summary": "The bearer has a 6+ ward save.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/warding.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "ward_save",
+              "parameters": {
+                "value": "6++"
+              }
+            }
+          }
+        ],
+        "2": [
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "ward_save",
+              "parameters": {
+                "value": "5++"
+              }
+            }
+          }
+        ],
+        "3": [
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "ward_save",
+              "parameters": {
+                "value": "4++"
+              }
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer has a 6+ ward save.",
+        "2": "The bearer has a 5+ ward save.",
+        "3": "The bearer has a 4+ ward save."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_passage",
+    "name": "Master Rune of Passage",
+    "category": "magicRune",
+    "subcategory": "talisman",
+    "summary": "The bearer and the unit they join pass Dangerous Terrain tests automatically.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/passage.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer and the unit they join pass Dangerous Terrain tests automatically."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_the_furnace",
+    "name": "Rune of the Furnace",
+    "category": "magicRune",
+    "subcategory": "talisman",
+    "summary": "The bearer has a 2+ ward save against Flaming Attacks.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/furnace.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "ward_save",
+              "parameters": {
+                "value": "2++",
+                "against": "Flaming Attacks"
+              }
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer has a 2+ ward save against Flaming Attacks."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_grungni",
+    "name": "Master Rune of Grungni",
+    "category": "magicRune",
+    "subcategory": "magic_standard",
+    "summary": "Battle Standard Bearer only. The bearer has a 4+ ward save. Friendly units within 6 inches have a 5+ ward save against shooting and magic missiles.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/grungni.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "rule": {
+              "ruleId": "ward_save",
+              "parameters": {
+                "value": "4++"
+              }
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "Battle Standard Bearer only. The bearer has a 4+ ward save. Friendly units within 6 inches have a 5+ ward save against shooting and magic missiles."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "equipment_dwarfs_oath_stone",
+    "name": "Oath Stone",
+    "category": "equipment",
+    "summary": "The bearer stands on an oath stone.",
+    "source": "Dwarfs Army Book (2014)",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "oath_stones"
+        }
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarfs_shieldbearers",
+    "name": "Shieldbearers",
+    "category": "equipment",
+    "summary": "Two additional Wounds and a two-point armour bonus, with an independent bearer attack profile.",
+    "source": "Dwarfs Army Book (2014)",
+    "effects": [
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "w",
+        "modifier": 2
+      },
+      {
+        "type": "addArmour",
+        "armourId": "shieldbearers_armour"
+      },
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "shieldbearers",
+          "modelDefinitionId": "dwarfs_shieldbearers",
+          "role": "crew",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "shieldbearers"
+        }
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarfs_anvil_of_doom",
+    "name": "Anvil of Doom",
+    "category": "equipment",
+    "summary": "War machine upgrade with two additional Wounds, a 5+ ward and three innate bound spells.",
+    "source": "Dwarfs Army Book (2014)",
+    "effects": [
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "w",
+        "modifier": 2
+      },
+      {
+        "type": "changeTroopType",
+        "troopType": "warMachine"
+      },
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "anvil_guards",
+          "modelDefinitionId": "dwarfs_anvil_guards",
+          "role": "crew",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "anvil_of_doom"
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "unbreakable"
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ancestral_shield"
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "locus_of_power"
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "strike_the_runes"
+        }
+      },
+      {
+        "type": "addSpell",
+        "spellId": "dwarfs_anvil_rune_of_hearth_and_home",
+        "boundPowerLevel": 3
+      },
+      {
+        "type": "addSpell",
+        "spellId": "dwarfs_anvil_rune_of_oath_and_steel",
+        "boundPowerLevel": 4
+      },
+      {
+        "type": "addSpell",
+        "spellId": "dwarfs_anvil_rune_of_wrath_and_ruin",
+        "boundPowerLevel": 5
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_master_rune_of_groth_one_eye",
+    "name": "Master Rune of Groth One-Eye",
+    "category": "magicRune",
+    "subcategory": "magic_standard",
+    "summary": "The bearer’s unit and friendly Dwarf units within 12 inches gain Stubborn.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/groth_one_eye.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "target": "unitModels",
+            "rule": {
+              "ruleId": "stubborn"
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer’s unit and friendly Dwarf units within 12 inches gain Stubborn."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_stromni_redbeard",
+    "name": "Master Rune of Stromni Redbeard",
+    "category": "magicRune",
+    "subcategory": "magic_standard",
+    "summary": "Add one to the combat result of the bearer’s unit and of each friendly Dwarf unit within 12 inches.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/stromni_redbeard.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Add one to the combat result of the bearer’s unit and of each friendly Dwarf unit within 12 inches."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_valaya",
+    "name": "Master Rune of Valaya",
+    "category": "magicRune",
+    "subcategory": "magic_standard",
+    "summary": "The player adds 2 to dispel attempts. At the start of each friendly Magic phase, roll separately for every active Remains in Play spell; each ends on 3+.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/valaya.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "The player adds 2 to dispel attempts. At the start of each friendly Magic phase, roll separately for every active Remains in Play spell; each ends on 3+."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_slowness",
+    "name": "Rune of Slowness",
+    "category": "magicRune",
+    "subcategory": "magic_standard",
+    "summary": "Foes charging the bearer’s unit reduce their determined charge distance by D6 inches; normal failed-charge rules apply if they fall short.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/slowness.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [],
+        "2": [],
+        "3": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Foes charging the bearer’s unit reduce their determined charge distance by D6 inches; normal failed-charge rules apply if they fall short.",
+        "2": "When charging the bearer’s unit, roll two dice and subtract the higher result from the determined charge distance. Apply normal failed-charge rules.",
+        "3": "Use the higher of two dice to reduce enemy charge distances as above. Foes who reach the bearer’s unit also gain Always Strikes Last for the first combat round."
+      }
+    }
+  },
+  {
+    "id": "dwarfs_strollaz_rune",
+    "name": "Strollaz' Rune",
+    "category": "magicRune",
+    "subcategory": "magic_standard",
+    "summary": "The bearer’s unit gains Vanguard.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/strollaz_rune.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "target": "unitModels",
+            "rule": {
+              "ruleId": "vanguard"
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer’s unit gains Vanguard."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_ancestor_rune",
+    "name": "Ancestor Rune",
+    "category": "magicRune",
+    "subcategory": "magic_standard",
+    "summary": "Once in the battle, the bearer’s unit may take a Break test using one D6 rather than the usual dice. Extra copies do not grant more uses.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/ancestor_rune.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Once in the battle, the bearer’s unit may take a Break test using one D6 rather than the usual dice. Extra copies do not grant more uses."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_courage",
+    "name": "Rune of Courage",
+    "category": "magicRune",
+    "subcategory": "magic_standard",
+    "summary": "The bearer’s unit gains Immune to Psychology.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/courage.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [
+          {
+            "type": "addRule",
+            "target": "unitModels",
+            "rule": {
+              "ruleId": "immune_to_psychology"
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "The bearer’s unit gains Immune to Psychology."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_master_rune_of_immolation",
+    "name": "Master Rune of Immolation",
+    "category": "magicRune",
+    "subcategory": "engineering_rune",
+    "summary": "Once per battle, the machine and crew may be sacrificed at the end of a combat round before combat results are calculated. Each enemy unit fighting it suffers 2D6 magical S4 Flaming Attacks hits, allocated like shooting. The explosion is automatic when the machine loses its final Wound in combat. Surviving chargers may overrun normally.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/immolation.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Once per battle, the machine and crew may be sacrificed at the end of a combat round before combat results are calculated. Each enemy unit fighting it suffers 2D6 magical S4 Flaming Attacks hits, allocated like shooting. The explosion is automatic when the machine loses its final Wound in combat. Surviving chargers may overrun normally."
+      },
+      "isMasterRune": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_accuracy",
+    "name": "Rune of Accuracy",
+    "category": "magicRune",
+    "subcategory": "engineering_rune",
+    "summary": "Improve the machine’s To Hit rolls by 1. Machines that do not roll Ballistic Skill to hit may instead reroll their scatter die, keeping the second result. Additional copies have no effect.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/accuracy.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Improve the machine’s To Hit rolls by 1. Machines that do not roll Ballistic Skill to hit may instead reroll their scatter die, keeping the second result. Additional copies have no effect."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_forging",
+    "name": "Rune of Forging",
+    "category": "magicRune",
+    "subcategory": "engineering_rune",
+    "summary": "The machine can reroll an artillery die showing Misfire and must keep the second result. Extra copies do not provide additional rerolls.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/forging.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "The machine can reroll an artillery die showing Misfire and must keep the second result. Extra copies do not provide additional rerolls."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_flakksons_rune_of_seeking",
+    "name": "Flakkson's Rune of Seeking",
+    "category": "magicRune",
+    "subcategory": "engineering_rune",
+    "summary": "Bolt Throwers only. Improve To Hit rolls by one when firing at a unit with Fly. Additional copies have no further effect.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/flakksons_rune_of_seeking.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": []
+      },
+      "descriptionsByQuantity": {
+        "1": "Bolt Throwers only. Improve To Hit rolls by one when firing at a unit with Fly. Additional copies have no further effect."
+      },
+      "allowRedundantCopies": true
+    }
+  },
+  {
+    "id": "dwarfs_stalwart_rune",
+    "name": "Stalwart Rune",
+    "category": "magicRune",
+    "subcategory": "engineering_rune",
+    "summary": "Add one to the crew’s combat result.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/stalwart_rune.png",
+    "magicRune": {
+      "effectsByQuantity": {
+        "1": [],
+        "2": [
+          {
+            "type": "addRule",
+            "target": "attachment",
+            "attachmentPath": [
+              "crew"
+            ],
+            "rule": {
+              "ruleId": "unbreakable"
+            }
+          }
+        ]
+      },
+      "descriptionsByQuantity": {
+        "1": "Add one to the crew’s combat result.",
+        "2": "Retain the one-point combat result bonus; the crew also gains Unbreakable."
+      }
+    }
+  },
+  {
+    "id": "magic_item_hammer_of_karak_drazh",
+    "name": "The Hammer of Karak Drazh",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+3 Initiative for its attacks; reduces wounded enemies to Initiative 1.",
+    "description": "Attacks made with this hammer use Initiative increased by three. Enemies suffering an unsaved wound from it have Initiative 1 for the remainder of that Close Combat phase.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "hammer_of_karak_drazh"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_red_axe_of_karak_eight_peaks",
+    "name": "Red Axe of Karak Eight Peaks",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Re-roll hits and wounds against Orcs & Goblins and Skaven; Terror against those factions.",
+    "description": "When fighting Orcs & Goblins or Skaven, re-roll hit and wound rolls made with this axe. The wielder also causes Terror against those factions.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "red_axe_of_karak_eight_peaks"
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "terror",
+          "parameters": {
+            "target": "Orcs & Goblins"
+          }
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "terror",
+          "parameters": {
+            "target": "Skaven"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_magnificent_armour_of_borek_beetlebrow",
+    "name": "Magnificent Armour of Borek Beetlebrow",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "2+ armour; 3++ ward against Strength 6 or higher.",
+    "description": "Provides a 2+ armour save and a conditional 3++ ward against attacks of Strength 6 or greater.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "magnificent_armour_of_borek_beetlebrow"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_silver_horn_of_vengeance",
+    "name": "Silver Horn of Vengeance",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Single-use charge bonus and lasting Fear against Elven factions.",
+    "description": "Once per battle, sound at the beginning of a friendly turn. The bearer and friendly units within 6 inches gain Devastating Charge until the next friendly turn begins. After the horn is sounded, the bearer and any unit they join cause Fear against High Elves, Dark Elves and Wood Elves for the remainder of the battle.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_fiery_ring_of_thori",
+    "name": "Fiery Ring of Thori",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Strength 4 Breath Weapon with Flaming Attacks.",
+    "description": "Provides a single-use Strength 4 flaming breath attack.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "fiery_breath"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_banner_of_lost_holds",
+    "name": "Banner of Lost Holds",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "Re-roll failed melee wound rolls for the bearer’s unit.",
+    "description": "Models in the bearer’s unit re-roll unsuccessful wound rolls in melee.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "reroll_failed_melee_to_wound"
+        },
+        "target": "unitModels"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_hammer_of_angrund",
+    "name": "The Hammer of Angrund",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Always Strikes First; +1 To Wound.",
+    "description": "The bearer has Always Strikes First. Wound rolls for attacks using this hammer gain +1.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "hammer_of_angrund"
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "always_strikes_first"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_shield_of_defiance",
+    "name": "Shield of Defiance",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Shield; 4++ ward and immunity to Killing Blow.",
+    "description": "A magical shield providing its normal armour contribution, a 4++ ward and immunity to Killing Blow and Heroic Killing Blow. Hits that would kill outright instead inflict a normal wound.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "shield_of_defiance"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_cog_axe",
+    "name": "Cog Axe",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Armour Piercing and Weaponsnapper.",
+    "description": "Uses Grimm’s Strength with Armour Piercing and Weaponsnapper.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "cog_axe"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_grudge_raker",
+    "name": "Grudge-raker",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "18-inch range, Strength 4 and Multiple Shots (2D3).",
+    "description": "An 18-inch Strength 4 ranged weapon, with Armour Piercing, Dwarf-crafted and Multiple Shots (2D3).",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "grudge_raker"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_axe_of_grimnir",
+    "name": "The Axe of Grimnir",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Always Strikes First; conditional wound rolls.",
+    "description": "Strikes with this axe have Always Strikes First. Against models without magical armour, wound rolls succeed on 2+; against models wearing magical armour they succeed on 3+, regardless of Toughness. Wounds against Giants or Chaos Giants multiply by D6.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "axe_of_grimnir"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_armour_of_skaldour",
+    "name": "The Armour of Skaldour",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "4+ armour; conditional 2++ ward.",
+    "description": "Body armour providing a 4+ armour save before the throne’s armour contribution, and a 2++ ward against attacks with Killing Blow, Heroic Killing Blow or Multiple Wounds.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "armour_of_skaldour"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_dragon_crown_of_karaz",
+    "name": "The Dragon Crown of Karaz",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "Stubborn and Immune to Psychology for bearer and joined unit.",
+    "description": "Its bearer gains Stubborn and Immune to Psychology. These also benefit any unit he joins while he remains with it.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "stubborn"
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "immune_to_psychology"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_great_book_of_grudges",
+    "name": "The Great Book of Grudges",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Improves the Ancestral Grudge roll; conditional melee re-rolls.",
+    "description": "When resolving Ancestral Grudge while Thorgrim is on the battlefield, add three to the army’s roll. A result of seven or higher lets Thorgrim and any unit he joins re-roll failed melee hit rolls in every combat round.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_klad_brakak",
+    "name": "Klad Brakak",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Ignores armour saves and destroys magical armour.",
+    "description": "Melee attacks made with this hammer ignore armour saves. If the victim suffers an unsaved wound, destroy their magical armour, helmets and shields for the rest of the battle.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "klad_brakak"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_thoreks_rune_armour",
+    "name": "Thorek’s Rune Armour",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Fixed 1+ armour save.",
+    "description": "A fixed 1+ armour save that cannot be improved.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "thoreks_rune_armour"
+      }
+    ]
+  },
+  {
+    "id": "equipment_dwarfs_throne_of_power",
+    "name": "Throne of Power",
+    "category": "equipment",
+    "summary": "Throne and four bearers form a single infantry model with Thorgrim.",
+    "source": "Dwarfs Army Book (2014)",
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "throne_of_power_armour"
+      },
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "thronebearers",
+          "modelDefinitionId": "dwarfs_thronebearers",
+          "role": "crew",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "throne_of_power"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_axe_of_dargo",
+    "name": "Axe of Dargo",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+2 Strength; Killing Blow.",
+    "description": "Attacks using this axe are resolved with a +2 Strength modifier and have Killing Blow.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "axe_of_dargo"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_slayer_crown",
+    "name": "The Slayer Crown",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "+1 armour contribution; Toughness bonus included.",
+    "description": "Adds one to the wearer’s armour contribution. Its Toughness bonus is already accounted for in Ungrim’s profile.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "slayer_crown"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_dragon_cloak_of_fyrskar",
+    "name": "Dragon Cloak of Fyrskar",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "4++ ward; 2++ against Flaming Attacks.",
+    "description": "Provides a general 4++ ward save; against Flaming Attacks the ward improves to 2++.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "4++"
+          }
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "2++",
+            "against": "Flaming Attacks"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_ol_trustworthy",
+    "name": "Ol' Trustworthy",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Armour Piercing; characteristic bonuses included.",
+    "description": "The axe has Armour Piercing. Its bonuses to Strength and Attacks are already included in Bugman’s characteristics.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "ol_trustworthy"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_bugmans_tankard",
+    "name": "Bugman’s Tankard",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Restores D3 lost Wounds to one model.",
+    "description": "At the beginning of a friendly turn, Bugman or one model in the unit he accompanies may recover D3 lost Wounds, limited by that model’s normal Wounds characteristic.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "upgrade_dwarfs_bugmans_rangers",
+    "name": "Bugman’s Rangers",
+    "category": "upgrade",
+    "summary": "+1 WS, BS and S for every Ranger; Bugman must be in the army.",
+    "description": "One Ranger unit may buy this upgrade. Bugman must join it and may not leave it during the battle. The upgrade also improves the characteristics of its command models.",
+    "source": "Dwarfs Army Book (2014)",
+    "maxPerArmy": 1,
+    "requiredArmyUnitIds": [
+      "dwarfs_josef_bugman"
+    ],
+    "effects": [
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "ws",
+        "modifier": 1
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "bs",
+        "modifier": 1
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "s",
+        "modifier": 1
+      }
+    ]
+  }
+]

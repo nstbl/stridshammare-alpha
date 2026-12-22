@@ -1,0 +1,464 @@
+[
+  {
+    "id": "equipment_hand_weapon",
+    "name": "Hand Weapon",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "hand_weapon"
+      }
+    ]
+  },
+  {
+    "id": "equipment_additional_hand_weapon",
+    "name": "Additional Hand Weapon",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "two_hand_weapons"
+      }
+    ]
+  },
+  {
+    "id": "equipment_great_weapon",
+    "name": "Great Weapon",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "great_weapon"
+      }
+    ]
+  },
+  {
+    "id": "equipment_halberd",
+    "name": "Halberd",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "halberd"
+      }
+    ]
+  },
+  {
+    "id": "equipment_spear",
+    "name": "Spear",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "spear"
+      }
+    ]
+  },
+  {
+    "id": "equipment_lance",
+    "name": "Lance",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon"
+    ],
+    "eligibility": {
+      "allowedTroopTypes": [
+        "cavalry",
+        "monstrousCavalry",
+        "chariot",
+        "monster"
+      ]
+    },
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "lance"
+      }
+    ]
+  },
+  {
+    "id": "equipment_flail",
+    "name": "Flail",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "flail"
+      }
+    ]
+  },
+  {
+    "id": "equipment_morning_star",
+    "name": "Morning Star",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "morning_star"
+      }
+    ]
+  },
+  {
+    "id": "equipment_short_bow",
+    "name": "Short Bow",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "short_bow"
+      }
+    ]
+  },
+  {
+    "id": "equipment_bow",
+    "name": "Bow",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "bow"
+      }
+    ]
+  },
+  {
+    "id": "equipment_longbow",
+    "name": "Longbow",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "longbow"
+      }
+    ]
+  },
+  {
+    "id": "equipment_crossbow",
+    "name": "Crossbow",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "crossbow"
+      }
+    ]
+  },
+  {
+    "id": "equipment_handgun",
+    "name": "Handgun",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "handgun"
+      }
+    ]
+  },
+  {
+    "id": "equipment_pistol",
+    "name": "Pistol",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon",
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "pistol"
+      }
+    ]
+  },
+  {
+    "id": "equipment_brace_of_pistols",
+    "name": "Brace of Pistols",
+    "category": "equipment",
+    "tags": [
+      "melee_weapon",
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "brace_of_pistols"
+      }
+    ]
+  },
+  {
+    "id": "equipment_throwing_weapon",
+    "name": "Throwing Weapon",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "throwing_weapon"
+      }
+    ]
+  },
+  {
+    "id": "equipment_javelin",
+    "name": "Javelin",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "javelin"
+      }
+    ]
+  },
+  {
+    "id": "equipment_sling",
+    "name": "Sling",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "sling"
+      }
+    ]
+  },
+  {
+    "id": "equipment_light_armour",
+    "name": "Light Armour",
+    "category": "equipment",
+    "tags": [
+      "body_armour"
+    ],
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "light_armour"
+      }
+    ]
+  },
+  {
+    "id": "equipment_heavy_armour",
+    "name": "Heavy Armour",
+    "category": "equipment",
+    "tags": [
+      "body_armour"
+    ],
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "heavy_armour"
+      }
+    ]
+  },
+  {
+    "id": "equipment_full_plate_armour",
+    "name": "Full Plate Armour",
+    "category": "equipment",
+    "tags": [
+      "body_armour"
+    ],
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "full_plate_armour"
+      }
+    ]
+  },
+  {
+    "id": "equipment_shield",
+    "name": "Shield",
+    "category": "equipment",
+    "tags": [
+      "shield"
+    ],
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "shield"
+      }
+    ]
+  },
+  {
+    "id": "equipment_barding",
+    "name": "Barding",
+    "category": "equipment",
+    "tags": [
+      "barding"
+    ],
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "barding"
+      }
+    ]
+  },
+  {
+    "id": "equipment_chariot_armour_5",
+    "name": "Chariot Armour (5+)",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "chariot_armour_5"
+      }
+    ]
+  },
+  {
+    "id": "equipment_chariot_armour_4",
+    "name": "Chariot Armour (4+)",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "chariot_armour_4"
+      }
+    ]
+  },
+  {
+    "id": "equipment_natural_armour_5",
+    "name": "Natural Armour (5+)",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "natural_armour_5"
+      }
+    ]
+  },
+  {
+    "id": "equipment_repeater_bolt_thrower",
+    "name": "Repeater Bolt Thrower",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "repeater_bolt_thrower"
+      }
+    ]
+  },
+  {
+    "id": "equipment_chariot_armour_3",
+    "name": "Chariot Armour (3+)",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "chariot_armour_3"
+      }
+    ]
+  },
+  {
+    "id": "equipment_scythes",
+    "name": "Scythes",
+    "category": "equipment",
+    "summary": "Impact Hits (D6+1).",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "impact_hits",
+          "parameters": {
+            "value": "D6+1"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "equipment_chariot_armour_6",
+    "name": "Chariot Armour (6+)",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "chariot_armour_6"
+      }
+    ]
+  },
+  {
+    "id": "equipment_bolt_thrower",
+    "name": "Bolt Thrower",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "bolt_thrower"
+      }
+    ]
+  },
+  {
+    "id": "equipment_stone_thrower",
+    "name": "Stone Thrower",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "stone_thrower"
+      }
+    ]
+  },
+  {
+    "id": "equipment_cannon",
+    "name": "Cannon",
+    "category": "equipment",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "cannon"
+      }
+    ]
+  },
+  {
+    "id": "equipment_throwing_axes",
+    "name": "Throwing Axes",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "throwing_axes"
+      }
+    ]
+  }
+]

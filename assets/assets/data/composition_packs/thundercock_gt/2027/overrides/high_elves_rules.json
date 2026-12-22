@@ -1,0 +1,38 @@
+[
+  {
+    "id": "blizzard_aura",
+    "replace": {
+      "summary": "Enemies in base contact suffer -1 Strength and Always Strikes Last; the Strength penalty is not cumulative.",
+      "description": "Enemy units touching a Frostheart Phoenix suffer -1 Strength and Always Strikes Last. Contact with multiple Frostheart Phoenixes does not increase the Strength penalty.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 15
+    }
+  },
+  {
+    "id": "merwyrm_parry",
+    "replace": {
+      "summary": "4++ Parry with a one-handed weapon; normal Parry restrictions apply.",
+      "description": "The shield grants a 4++ Parry save, including with a magical weapon that can be used one-handed. Mounted bearers cannot use Parry, nor can the bearer use it against attacks from the flank or rear. Other normal Parry restrictions still apply.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 15
+    }
+  },
+  {
+    "id": "alarielle_magic",
+    "replace": {
+      "summary": "May choose spells from High Magic, Light and Life at the start of each game.",
+      "description": "Alarielle is a Level 4 Wizard who can distribute her spells across High Magic, the Lore of Light and the Lore of Life. She determines her lore choices before generating spells at the start of each game; no lore declaration is required on the army list.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 15
+    }
+  },
+  {
+    "id": "teclis_magic",
+    "replace": {
+      "summary": "Declare High Magic or Battle Magic on the army list.",
+      "description": "Teclis is a Level 4 Wizard. His army list must specify whether he uses High Magic or Battle Magic. With High Magic he knows every spell from that lore. With Battle Magic he selects one spell from each of the eight Battle Magic lores at the start of each game.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 15
+    }
+  }
+]

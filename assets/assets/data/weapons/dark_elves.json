@@ -1,0 +1,373 @@
+[
+  {
+    "id": "repeater_crossbow",
+    "name": "Repeater Crossbow",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 24,
+        "strength": 3,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "2"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "repeater_handbow",
+    "name": "Repeater Handbow",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 12,
+        "strength": 3,
+        "rules": [
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "2"
+            }
+          },
+          {
+            "ruleId": "quick_to_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brace_of_repeater_handbows",
+    "name": "Brace of Repeater Handbows",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 12,
+        "strength": 3,
+        "rules": [
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "4"
+            }
+          },
+          {
+            "ruleId": "quick_to_fire"
+          },
+          {
+            "ruleId": "requires_two_hands"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ravager_harpoon",
+    "name": "Ravager Harpoon",
+    "type": "special",
+    "source": "Dark Elves",
+    "summary": "A mobile bolt thrower that can fire after moving.",
+    "description": "The chariot's harpoon operates as a bolt thrower, but moving does not prevent it from firing.",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 24,
+        "strength": 7,
+        "usageNote": "May fire after the chariot moves.",
+        "rules": [
+          {
+            "ruleId": "ignores_armour_saves"
+          },
+          {
+            "ruleId": "barbed_bolts"
+          },
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D3"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spit_fire",
+    "name": "Spit Fire",
+    "type": "special",
+    "source": "Dark Elves",
+    "summary": "Flaming ranged attack whose Strength and number of shots depend on the Hydra's remaining Wounds.",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 8,
+        "strengthText": "Remaining Wounds",
+        "usageNote": "Strength and the Multiple Shots value both equal the Hydra's current Wounds (5 at full health).",
+        "rules": [
+          {
+            "ruleId": "flaming_attacks"
+          },
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "remaining Wounds"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bloodwrack_stare",
+    "name": "Bloodwrack Stare",
+    "type": "special",
+    "source": "Dark Elves",
+    "summary": "Magical shooting attack that wounds against Initiative rather than Toughness.",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 12,
+        "strength": 4,
+        "usageNote": "Use the target's Initiative instead of Toughness when rolling to wound. Killing Blow applies to this shooting attack.",
+        "rules": [
+          {
+            "ruleId": "magical_attacks"
+          },
+          {
+            "ruleId": "ignores_armour_saves"
+          },
+          {
+            "ruleId": "killing_blow"
+          },
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "4"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hydra_blade",
+    "name": "Hydra Blade",
+    "type": "magical",
+    "summary": "Random Attacks (D6 + A) and a conditional curse.",
+    "description": "The wielder's attacks are determined by Random Attacks. Its curse can temporarily reduce Weapon Skill and grant Heroic Killing Blow.",
+    "source": "Dark Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "hydra_blade_curse"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chillblade",
+    "name": "Chillblade",
+    "type": "magical",
+    "summary": "Successful hits wound automatically; wounded models may lose Attacks.",
+    "description": "Hits from this weapon do not require a wound roll. The weapon's chilling effect may reduce the target's Attacks.",
+    "source": "Dark Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "automatic_wounds"
+          },
+          {
+            "ruleId": "chillblade"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crimson_death",
+    "name": "Crimson Death",
+    "type": "magical",
+    "summary": "+2 Strength.",
+    "description": "Resolve attacks made using this weapon at two points above the wielder's normal Strength.",
+    "source": "Dark Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 2,
+        "rules": []
+      }
+    ]
+  },
+  {
+    "id": "first_draich",
+    "name": "The First Draich",
+    "type": "magical",
+    "summary": "+2 Strength, Always Strikes Last, Killing Blow (5+).",
+    "description": "The blade increases attack Strength by two. Its strikes are subject to Always Strikes Last, and natural wound rolls of five or six trigger Killing Blow.",
+    "source": "Dark Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 2,
+        "rules": [
+          {
+            "ruleId": "always_strikes_last"
+          },
+          {
+            "ruleId": "killing_blow",
+            "parameters": {
+              "value": "5+"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "red_blades",
+    "name": "The Red Blades",
+    "type": "magical",
+    "summary": "Paired Weapons; re-roll failed To Wound rolls.",
+    "description": "Lokhir wields the pair of magical blades together, re-rolling unsuccessful wound rolls for attacks made with them.",
+    "source": "Dark Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "paired_weapons"
+          },
+          {
+            "ruleId": "requires_two_hands"
+          },
+          {
+            "ruleId": "extra_attack"
+          },
+          {
+            "ruleId": "reroll_failed_to_wound"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deathsword_and_the_cursed_blade",
+    "name": "Deathsword and the Cursed Blade",
+    "type": "magical",
+    "summary": "Paired Weapons; Strength 10. Retaliates against natural melee hit rolls of one.",
+    "description": "Attacks with the paired blades use Strength 10. An enemy attacking Hellebron in melee takes an automatic Strength 4 hit for every natural one it rolls to hit.",
+    "source": "Dark Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strength": 10,
+        "rules": [
+          {
+            "ruleId": "paired_weapons"
+          },
+          {
+            "ruleId": "requires_two_hands"
+          },
+          {
+            "ruleId": "extra_attack"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "warpsword_of_khaine",
+    "name": "Warpsword of Khaine",
+    "type": "magical",
+    "summary": "Re-roll failed To Wound rolls; ignores armour saves.",
+    "description": "Hits with this blade use the wielder's Strength, re-roll unsuccessful wound rolls and permit no armour save against the resulting wounds.",
+    "source": "Dark Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "reroll_failed_to_wound"
+          },
+          {
+            "ruleId": "ignores_armour_saves"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heartrender_and_the_darksword",
+    "name": "Heartrender and the Darksword",
+    "type": "magical",
+    "summary": "Paired Weapons; Killing Blow; +2 Strength when charging.",
+    "description": "The paired blades have Killing Blow and increase the Strength of Morathi's attacks by two during a turn in which she charged. Characters and monsters wounded by the blades lose one point each of Attacks, Strength and Toughness for every unsaved wound, with each characteristic limited to a minimum of one. Apply these reductions after that combat round; they persist for the rest of the battle.",
+    "source": "Dark Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthText": "+2 on charge",
+        "usageNote": "Otherwise uses the wielder's Strength. For each unsaved wound, a character or monster loses 1 A, S and T (minimum 1) at the end of the combat round, for the rest of the battle.",
+        "rules": [
+          {
+            "ruleId": "paired_weapons"
+          },
+          {
+            "ruleId": "requires_two_hands"
+          },
+          {
+            "ruleId": "extra_attack"
+          },
+          {
+            "ruleId": "killing_blow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "destroyer",
+    "name": "Destroyer",
+    "type": "magical",
+    "summary": "Reveals magic items and may destroy them or strip a Wizard level.",
+    "description": "At the beginning of each Close Combat phase, enemy models touching Malekith disclose their magical items. If Malekith hits a model carrying magic items at least once, roll a D6: on 4+, destroy one randomly chosen eligible item. Mounts, previously miscast bound-spell items and expended one-use items are excluded. If Destroyer inflicts an unsaved wound on a Wizard, roll a D6; on 4+, that Wizard loses one wizard level.",
+    "source": "Dark Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "usageNote": "At the beginning of each Close Combat phase, enemy models touching Malekith disclose their magical items. If Malekith hits a model carrying magic items at least once, roll a D6: on 4+, destroy one randomly chosen eligible item. Mounts, previously miscast bound-spell items and expended one-use items are excluded. If Destroyer inflicts an unsaved wound on a Wizard, roll a D6; on 4+, that Wizard loses one wizard level.",
+        "rules": []
+      }
+    ]
+  }
+]

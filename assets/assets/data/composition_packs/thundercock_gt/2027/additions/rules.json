@@ -1,0 +1,23 @@
+[
+  {
+    "id": "thundercock_giant_fall_over",
+    "name": "Fall Over",
+    "summary": "Use the Giant falling-over rule.",
+    "description": "Resolve falling over using the applicable Giant rules.",
+    "source": "Thundercock GT 2027 Player Pack"
+  },
+  {
+    "id": "thundercock_giant_special_attacks",
+    "name": "Giant Special Attacks",
+    "summary": "Uses the Giant special attack tables.",
+    "description": "The asterisk in the Attacks characteristic refers to the relevant Giant special attacks table, rather than a fixed number of attacks.",
+    "source": "Thundercock GT 2027 Player Pack"
+  },
+  {
+    "id": "thundercock_giant",
+    "name": "Thundercock Giant",
+    "summary": "May choose a Giant attack on a roll of 5+, except Yell and Bawl.",
+    "description": "At the beginning of each combat round, the Giant may roll a D6. On a 5+, its player chooses an attack from the applicable Giant attack table instead of rolling on it. Yell and Bawl cannot be chosen, but remains possible on an ordinary roll.",
+    "source": "Thundercock GT 2027 Player Pack"
+  }
+]

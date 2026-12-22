@@ -1,0 +1,30 @@
+[
+  {
+    "id": "thundercock_dwarfs_strike_the_runes_without_anvil",
+    "name": "Strike the Runes (without Anvil)",
+    "summary": "Three innate bound spells, each available once per Magic phase.",
+    "description": "A Runelord without an Anvil of Doom may attempt each of the three Strike the Runes bound spells once in their own Magic phase. The Anvil’s other rules and repeat-casting permission do not apply.",
+    "source": "Thundercock GT 2027 Player Pack",
+    "sourcePage": 15
+  },
+  {
+    "id": "thundercock_dwarfs_lord_throne_rule",
+    "name": "Throne of Power (Dwarf Lord)",
+    "summary": "+4 Wounds, +2 armour contribution and 4++ ward; normal Inspiring Presence range.",
+    "description": "The Dwarf Lord and the four bearers form a single infantry model. Add four Wounds, improve the Lord’s armour save by two (to a maximum of 1+) and grant a 4++ ward. The thronebearers use their own attack profile and cannot be targeted separately. The Lord’s Inspiring Presence is not extended. The Lord on a Throne cannot benefit from Look Out Sir!; the tournament exception is specific to Thorgrim.",
+    "source": "Thundercock GT 2027 Player Pack",
+    "sourcePage": 15,
+    "relatedRuleIds": [
+      "shieldbearers",
+      "ward_save"
+    ],
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "4++"
+        }
+      }
+    ]
+  }
+]

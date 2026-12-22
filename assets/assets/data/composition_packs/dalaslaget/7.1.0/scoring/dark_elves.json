@@ -1,0 +1,415 @@
+[
+  {
+    "id": "dark_elves_reaper_bolt_thrower_after_second",
+    "name": "Additional Reaper Bolt Throwers",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_reaper_bolt_thrower"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 3
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dark_elves_witch_elves_large_each",
+    "name": "Witch Elves: 20 or more models",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_witch_elves"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "gte",
+      "value": 20
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dark_elves_doomfire_warlocks_each",
+    "name": "Doomfire Warlock units",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_doomfire_warlocks"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dark_elves_doomfire_warlocks_army_threshold_once",
+    "name": "11 or more Doomfire Warlocks in the army",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model",
+        "definitionIds": [
+          "dark_elves_doomfire_warlock"
+        ]
+      },
+      "operator": "gte",
+      "value": 11
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dark_elves_dark_riders_after_second",
+    "name": "Additional Dark Rider units",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_dark_riders"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 3
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dark_elves_supreme_sorceress_with_black_dragon_each",
+    "name": "Supreme Sorceress on Black Dragon",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_supreme_sorceress"
+      ]
+    },
+    "condition": {
+      "type": "count",
+      "scope": "target",
+      "target": {
+        "type": "model",
+        "definitionIds": [
+          "dark_elves_black_dragon"
+        ],
+        "modelLocations": [
+          "attachment"
+        ],
+        "attachmentRoles": [
+          "mount"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "dark_elves_high_beastmaster_each",
+    "name": "High Beastmaster",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_high_beastmaster"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "dark_elves_black_ark_corsairs_large_first",
+    "name": "First Black Ark Corsair unit of 30 or more models",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_black_ark_corsairs"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "gte",
+      "value": 30
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 1,
+      "through": 1
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "dark_elves_bleakswords_large_first",
+    "name": "First Bleaksword unit of 30 or more models",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_bleakswords"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "gte",
+      "value": 30
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 1,
+      "through": 1
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "dark_elves_cold_one_knights_first",
+    "name": "First Cold One Knight unit",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_cold_one_knights"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 1,
+      "through": 1
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "dark_elves_bloodwrack_shrine_each",
+    "name": "Bloodwrack Shrine",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_bloodwrack_shrine"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "dark_elves_sisters_of_slaughter_each",
+    "name": "Sisters of Slaughter units",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_sisters_of_slaughter"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "dark_elves_characters_with_steed_or_pegasus_after_first",
+    "name": "Additional characters on Dark Steeds or Pegasi",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "unitCategory",
+              "value": "lord"
+            },
+            {
+              "type": "unitCategory",
+              "value": "hero"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "scope": "target",
+          "target": {
+            "type": "model",
+            "definitionIds": [
+              "dark_elves_dark_steed",
+              "dark_elves_dark_pegasus",
+              "dark_elves_sulephet"
+            ],
+            "modelLocations": [
+              "attachment"
+            ],
+            "attachmentRoles": [
+              "mount"
+            ]
+          },
+          "operator": "gte",
+          "value": 1
+        }
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 2
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dark_elves_cloak_of_twilight_each",
+    "name": "Cloak of Twilight",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "magic_item_cloak_of_twilight"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dark_elves_cauldron_of_blood_each",
+    "name": "Cauldron of Blood",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "dark_elves_cauldron_of_blood"
+      ],
+      "modelLocations": [
+        "direct",
+        "attachment"
+      ],
+      "attachmentRoles": [
+        "mount"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dark_elves_morathi_each",
+    "name": "Morathi",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_morathi"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -3
+    }
+  }
+]

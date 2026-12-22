@@ -1,0 +1,752 @@
+[
+  {
+    "id": "dark_elves_dreadspears",
+    "name": "Dreadspears",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "dreadspears",
+        "modelDefinitionId": "dark_elves_dreadspear",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_bleakswords",
+    "name": "Bleakswords",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "bleakswords",
+        "modelDefinitionId": "dark_elves_bleaksword",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_darkshards",
+    "name": "Darkshards",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "darkshards",
+        "modelDefinitionId": "dark_elves_darkshard",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dark_elves_darkshards_equipment"
+    ]
+  },
+  {
+    "id": "dark_elves_black_ark_corsairs",
+    "name": "Black Ark Corsairs",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "black_ark_corsairs",
+        "modelDefinitionId": "dark_elves_black_ark_corsair",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dark_elves_black_ark_corsairs_equipment"
+    ]
+  },
+  {
+    "id": "dark_elves_witch_elves",
+    "name": "Witch Elves",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "witch_elves",
+        "modelDefinitionId": "dark_elves_witch_elf",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_dark_riders",
+    "name": "Dark Riders",
+    "category": "core",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "dark_riders",
+        "modelDefinitionId": "dark_elves_dark_rider",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dark_elves_dark_riders_equipment"
+    ]
+  },
+  {
+    "id": "dark_elves_black_guard_of_naggarond",
+    "name": "Black Guard of Naggarond",
+    "category": "special",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "black_guard",
+        "modelDefinitionId": "dark_elves_black_guard",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_har_ganeth_executioners",
+    "name": "Har Ganeth Executioners",
+    "category": "special",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "executioners",
+        "modelDefinitionId": "dark_elves_executioner",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_shades",
+    "name": "Shades",
+    "category": "special",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "shades",
+        "modelDefinitionId": "dark_elves_shade",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dark_elves_shades_weapons",
+      "dark_elves_shades_armour"
+    ]
+  },
+  {
+    "id": "dark_elves_cold_one_knights",
+    "name": "Cold One Knights",
+    "category": "special",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "cold_one_knights",
+        "modelDefinitionId": "dark_elves_cold_one_knight",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_cold_one_chariot",
+    "name": "Cold One Chariot",
+    "category": "special",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "chariot",
+        "modelDefinitionId": "dark_elves_cold_one_chariot",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_scourgerunner_chariot",
+    "name": "Scourgerunner Chariot",
+    "category": "special",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "chariot",
+        "modelDefinitionId": "dark_elves_scourgerunner_chariot",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_harpies",
+    "name": "Harpies",
+    "category": "special",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "harpies",
+        "modelDefinitionId": "dark_elves_harpy",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_reaper_bolt_thrower",
+    "name": "Reaper Bolt Thrower",
+    "category": "special",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "duplicateLimitOverride": 4,
+    "grandArmyDuplicateLimitOverride": 8,
+    "modelSlots": [
+      {
+        "id": "bolt_thrower",
+        "modelDefinitionId": "dark_elves_reaper_bolt_thrower",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_war_hydra",
+    "name": "War Hydra",
+    "category": "special",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "hydra",
+        "modelDefinitionId": "dark_elves_war_hydra",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dark_elves_war_hydra_upgrades"
+    ]
+  },
+  {
+    "id": "dark_elves_sisters_of_slaughter",
+    "name": "Sisters of Slaughter",
+    "category": "rare",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "sisters",
+        "modelDefinitionId": "dark_elves_sister_of_slaughter",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_kharibdyss",
+    "name": "Kharibdyss",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "kharibdyss",
+        "modelDefinitionId": "dark_elves_kharibdyss",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_bloodwrack_medusa",
+    "name": "Bloodwrack Medusa",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "medusa",
+        "modelDefinitionId": "dark_elves_bloodwrack_medusa",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_bloodwrack_shrine",
+    "name": "Bloodwrack Shrine",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "shrine",
+        "modelDefinitionId": "dark_elves_bloodwrack_shrine",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_doomfire_warlocks",
+    "name": "Doomfire Warlocks",
+    "category": "rare",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "warlocks",
+        "modelDefinitionId": "dark_elves_doomfire_warlock",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [
+      {
+        "ruleId": "cursed_coven"
+      }
+    ],
+    "selectionGroupIds": [],
+    "wizardLevel": 2,
+    "knownSpellIds": [
+      "soulblight",
+      "doombolt"
+    ]
+  },
+  {
+    "id": "dark_elves_dreadlord",
+    "name": "Dreadlord",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "dreadlord",
+        "modelDefinitionId": "dark_elves_dreadlord",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_master",
+    "name": "Master",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "master",
+        "modelDefinitionId": "dark_elves_master",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_supreme_sorceress",
+    "name": "Supreme Sorceress",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "supreme_sorceress",
+        "modelDefinitionId": "dark_elves_supreme_sorceress",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_sorceress",
+    "name": "Sorceress",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "sorceress",
+        "modelDefinitionId": "dark_elves_sorceress",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_black_ark_fleetmaster",
+    "name": "Black Ark Fleetmaster",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "black_ark_fleetmaster",
+        "modelDefinitionId": "dark_elves_black_ark_fleetmaster",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_high_beastmaster",
+    "name": "High Beastmaster",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "high_beastmaster",
+        "modelDefinitionId": "dark_elves_high_beastmaster",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_khainite_assassin",
+    "name": "Khainite Assassin",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "khainite_assassin",
+        "modelDefinitionId": "dark_elves_khainite_assassin",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_death_hag",
+    "name": "Death Hag",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "death_hag",
+        "modelDefinitionId": "dark_elves_death_hag",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_kouran_darkhand",
+    "isSpecialCharacter": true,
+    "name": "Kouran Darkhand",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "kouran_darkhand",
+        "modelDefinitionId": "dark_elves_kouran_darkhand",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_tullaris_dreadbringer",
+    "isSpecialCharacter": true,
+    "name": "Tullaris Dreadbringer",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "tullaris_dreadbringer",
+        "modelDefinitionId": "dark_elves_tullaris_dreadbringer",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_lokhir_fellheart",
+    "isSpecialCharacter": true,
+    "name": "Lokhir Fellheart",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "lokhir_fellheart",
+        "modelDefinitionId": "dark_elves_lokhir_fellheart",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_shadowblade",
+    "isSpecialCharacter": true,
+    "name": "Shadowblade",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "shadowblade",
+        "modelDefinitionId": "dark_elves_shadowblade",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_hellebron",
+    "isSpecialCharacter": true,
+    "name": "Hellebron",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "hellebron",
+        "modelDefinitionId": "dark_elves_hellebron",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_malus_darkblade",
+    "isSpecialCharacter": true,
+    "name": "Malus Darkblade",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "malus_darkblade",
+        "modelDefinitionId": "dark_elves_malus_darkblade",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_morathi",
+    "isSpecialCharacter": true,
+    "name": "Morathi",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "morathi",
+        "modelDefinitionId": "dark_elves_morathi",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dark_elves_malekith",
+    "isSpecialCharacter": true,
+    "name": "Malekith",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "malekith",
+        "modelDefinitionId": "dark_elves_malekith",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  }
+]

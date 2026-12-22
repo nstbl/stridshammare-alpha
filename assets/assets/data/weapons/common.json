@@ -1,0 +1,607 @@
+[
+  {
+    "id": "hand_weapon",
+    "name": "Hand Weapon",
+    "type": "ordinary",
+    "description": "An ordinary close combat weapon.",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee"
+      }
+    ]
+  },
+  {
+    "id": "two_hand_weapons",
+    "name": "Two Hand Weapons",
+    "type": "special",
+    "description": "A pair of hand weapons used together in close combat.",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "eligibility": {
+          "allowedTroopTypes": [
+            "infantry",
+            "monstrousInfantry"
+          ]
+        },
+        "rules": [
+          {
+            "ruleId": "extra_attack"
+          },
+          {
+            "ruleId": "requires_two_hands"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "great_weapon",
+    "name": "Great Weapon",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 2,
+        "rules": [
+          {
+            "ruleId": "requires_two_hands"
+          },
+          {
+            "ruleId": "always_strikes_last"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "halberd",
+    "name": "Halberd",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 1,
+        "rules": [
+          {
+            "ruleId": "requires_two_hands"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spear",
+    "name": "Spear",
+    "type": "special",
+    "description": "A close combat weapon whose benefits depend on whether the wielder is mounted or on foot.",
+    "profiles": [
+      {
+        "id": "spear_on_foot",
+        "usage": "melee",
+        "eligibility": {
+          "allowedTroopTypes": [
+            "infantry",
+            "monstrousInfantry"
+          ]
+        },
+        "rules": [
+          {
+            "ruleId": "fight_in_extra_ranks"
+          }
+        ]
+      },
+      {
+        "id": "spear_mounted",
+        "usage": "melee",
+        "eligibility": {
+          "allowedTroopTypes": [
+            "cavalry",
+            "monstrousCavalry",
+            "chariot",
+            "monster"
+          ]
+        },
+        "rules": [
+          {
+            "ruleId": "strength_bonus_on_charge",
+            "parameters": {
+              "value": "1"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lance",
+    "name": "Lance",
+    "type": "special",
+    "description": "A mounted close combat weapon used when charging.",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "eligibility": {
+          "allowedTroopTypes": [
+            "cavalry",
+            "monstrousCavalry",
+            "chariot",
+            "monster"
+          ]
+        },
+        "chargeOnly": true,
+        "strengthText": "+2 on charge",
+        "usageNote": "Used when charging. Otherwise, the wielder uses its hand weapon."
+      }
+    ]
+  },
+  {
+    "id": "flail",
+    "name": "Flail",
+    "type": "special",
+    "description": "The wielder receives +2 Strength during the first round of close combat.",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthText": "+2 in first round",
+        "rules": [
+          {
+            "ruleId": "requires_two_hands"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "morning_star",
+    "name": "Morning Star",
+    "type": "special",
+    "description": "The wielder receives +1 Strength during the first round of close combat.",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthText": "+1 in first round"
+      }
+    ]
+  },
+  {
+    "id": "short_bow",
+    "name": "Short Bow",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 18,
+        "strength": 3,
+        "rules": [
+          {
+            "ruleId": "volley_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bow",
+    "name": "Bow",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 24,
+        "strength": 3,
+        "rules": [
+          {
+            "ruleId": "volley_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "longbow",
+    "name": "Longbow",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 30,
+        "strength": 3,
+        "rules": [
+          {
+            "ruleId": "volley_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crossbow",
+    "name": "Crossbow",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 30,
+        "strength": 4,
+        "rules": [
+          {
+            "ruleId": "move_or_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "handgun",
+    "name": "Handgun",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 24,
+        "strength": 4,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "move_or_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pistol",
+    "name": "Pistol",
+    "type": "special",
+    "description": "A pistol can be fired as a missile weapon or used alongside a hand weapon in close combat, subject to the restrictions for additional hand weapons.",
+    "profiles": [
+      {
+        "id": "melee",
+        "name": "Hand Weapon & Pistol",
+        "usage": "melee",
+        "eligibility": {
+          "allowedTroopTypes": [
+            "infantry",
+            "monstrousInfantry"
+          ]
+        },
+        "rules": [
+          {
+            "ruleId": "extra_attack"
+          }
+        ]
+      },
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 12,
+        "strength": 4,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "quick_to_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brace_of_pistols",
+    "name": "Brace of Pistols",
+    "type": "special",
+    "description": "A pair of pistols used together in shooting and close combat. The Extra Attack bonus applies only to models on foot.",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "eligibility": {
+          "allowedTroopTypes": [
+            "infantry",
+            "monstrousInfantry"
+          ]
+        },
+        "usageNote": "Extra Attack applies only to models on foot.",
+        "rules": [
+          {
+            "ruleId": "extra_attack"
+          },
+          {
+            "ruleId": "requires_two_hands"
+          }
+        ]
+      },
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 12,
+        "strength": 4,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "quick_to_fire"
+          },
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "2"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "throwing_weapon",
+    "name": "Throwing Weapon",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 6,
+        "rules": [
+          {
+            "ruleId": "quick_to_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "javelin",
+    "name": "Javelin",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 12,
+        "rules": [
+          {
+            "ruleId": "quick_to_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sling",
+    "name": "Sling",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 18,
+        "strength": 3,
+        "rules": [
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "2"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "repeater_bolt_thrower",
+    "name": "Repeater Bolt Thrower",
+    "type": "special",
+    "source": "High Elves / Dark Elves",
+    "summary": "May fire a single penetrating bolt or six repeating bolts.",
+    "profiles": [
+      {
+        "id": "single_bolt",
+        "name": "Single Bolt",
+        "usage": "ranged",
+        "range": 48,
+        "strength": 6,
+        "usageNote": "Follows the rules for bolt throwers, penetrating successive ranks at decreasing Strength.",
+        "rules": [
+          {
+            "ruleId": "ignores_armour_saves"
+          },
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D3"
+            }
+          }
+        ]
+      },
+      {
+        "id": "repeating_bolts",
+        "name": "Repeating Bolts",
+        "usage": "ranged",
+        "range": 48,
+        "strength": 4,
+        "usageNote": "Fires six shots at the same target. Repeating bolts do not penetrate ranks.",
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "giant_blade",
+    "name": "Giant Blade",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 3
+      }
+    ]
+  },
+  {
+    "id": "sword_of_bloodshed",
+    "name": "Sword of Bloodshed",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee"
+      }
+    ]
+  },
+  {
+    "id": "bolt_thrower",
+    "name": "Bolt Thrower",
+    "type": "special",
+    "source": "Main Rulebook",
+    "sourcePage": 111,
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 48,
+        "strength": 6,
+        "usageNote": "A penetrating shot can strike successive ranks, losing one point of Strength for each additional rank. Each unsaved wound inflicts D3 wounds.",
+        "rules": [
+          {
+            "ruleId": "ignores_armour_saves"
+          },
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D3"
+            }
+          },
+          {
+            "ruleId": "move_or_fire"
+          },
+          {
+            "ruleId": "slow_to_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stone_thrower",
+    "name": "Stone Thrower",
+    "type": "special",
+    "source": "Main Rulebook",
+    "sourcePage": 114,
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 60,
+        "rangeText": "12–60\"",
+        "strengthText": "3 (9)",
+        "usageNote": "The central template hit uses the higher Strength value in parentheses and Multiple Wounds (D6); other hits use the lower Strength value with no wound multiplier. May fire indirectly and uses the stone thrower misfire table.",
+        "rules": [
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D6"
+            }
+          },
+          {
+            "ruleId": "move_or_fire"
+          },
+          {
+            "ruleId": "slow_to_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cannon",
+    "name": "Cannon",
+    "type": "special",
+    "source": "Main Rulebook",
+    "sourcePage": 112,
+    "profiles": [
+      {
+        "id": "cannonball",
+        "name": "Cannonball",
+        "usage": "ranged",
+        "range": 48,
+        "strength": 10,
+        "usageNote": "Uses the cannon bounce and black powder misfire procedures.",
+        "rules": [
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D6"
+            }
+          },
+          {
+            "ruleId": "move_or_fire"
+          },
+          {
+            "ruleId": "slow_to_fire"
+          }
+        ]
+      },
+      {
+        "id": "grapeshot",
+        "name": "Grapeshot",
+        "usage": "ranged",
+        "range": 12,
+        "strength": 5,
+        "usageNote": "Uses the artillery die for shot count and the crew's Ballistic Skill to resolve hits; an artillery misfire prevents the shot and invokes the black powder misfire table.",
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "move_or_fire"
+          },
+          {
+            "ruleId": "slow_to_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "throwing_axes",
+    "name": "Throwing Axes",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 6,
+        "strengthModifier": 1,
+        "rules": [
+          {
+            "ruleId": "quick_to_fire"
+          }
+        ]
+      }
+    ],
+    "source": "Main Rulebook",
+    "sourcePage": 91
+  }
+]

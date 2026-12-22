@@ -1,0 +1,471 @@
+[
+  {
+    "id": "murderous_prowess",
+    "name": "Murderous Prowess",
+    "summary": "Re-roll natural 1s to wound in melee.",
+    "description": "When resolving melee attacks, the bearer may re-roll a wound roll showing 1. This benefit does not pass to its mount.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "madness_of_khaine",
+    "name": "Madness of Khaine",
+    "summary": "Joined characters risk hits from the unit at the end of their turn.",
+    "description": "After each of the controlling player's turns, test each character accompanying the Witch Elves with a D6. On 1–3 the character takes D6 Strength 3 hits. Khainite Assassins, Shadowblade, Death Hags and Hellebron are exempt.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "eternal_hatred",
+    "name": "Eternal Hatred",
+    "summary": "Hatred applies in every round of close combat.",
+    "description": "The bearer gains Hatred against all enemies. Its Hatred re-rolls remain available in every round of each close combat, rather than only the opening round.",
+    "relatedRuleIds": [
+      "hatred"
+    ],
+    "grantedRules": [
+      {
+        "ruleId": "hatred"
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "thick_skinned",
+    "name": "Thick-skinned",
+    "summary": "The mount contributes +2 to the rider's armour save.",
+    "description": "A rider mounted on this creature receives a two-point mounted armour improvement in place of the ordinary one-point bonus. This is not barding.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "barbed_bolts",
+    "name": "Barbed Bolts",
+    "summary": "Wounded monsters may be pulled toward the firer and suffer another wound.",
+    "description": "If this weapon inflicts one or more unsaved wounds on a monster, pull that monster D6 inches toward the attacker, stopping at a distance of 1 inch from another unit or impassable terrain. If it is pulled more than 3 inches, it takes one extra wound that ignores armour saves.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "if_one_head_is_severed",
+    "name": "If One Head is Severed…",
+    "summary": "Attacks equal 3 plus remaining Wounds (8 at full health).",
+    "description": "The Hydra begins with eight Attacks. During a battle, calculate its Attacks as three plus its current Wounds.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "another_takes_its_place",
+    "name": "…Another Takes its Place",
+    "summary": "May recover lost Wounds at the end of its own turn.",
+    "description": "If the Hydra survives until the end of its controlling player's turn, roll one D6 for every Wound it is missing from its starting profile. Each result of 4 or higher restores one lost Wound.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "dance_of_death",
+    "name": "Dance of Death",
+    "summary": "4++ Ward save against close combat attacks; a chosen enemy loses its rank bonus and Parry.",
+    "description": "The Sisters gain a 4++ Ward save against close combat attacks. At the beginning of every round of combat, choose an enemy unit touching their unit. For that turn, the chosen unit cannot add its rank bonus to combat resolution, and its models cannot make Parry saves.",
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "4++",
+          "against": "close combat attacks"
+        }
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "trial_of_blades",
+    "name": "The Trial of Blades",
+    "summary": "+1 to hit and wound when facing a stronger or more skilled enemy in close combat.",
+    "description": "The bearer receives +1 on hit and wound rolls if an enemy model in contact with its unit has a higher Weapon Skill or Strength before weapon modifiers. Natural rolls of 1 still fail.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "abyssal_howl",
+    "name": "Abyssal Howl",
+    "summary": "Nearby enemies in base contact must re-roll passed Leadership tests unless immune to the howl.",
+    "description": "Enemy units touching any Kharibdyss must re-roll successful Leadership tests. This does not affect a unit whose majority of models have Fear, Terror or Immune to Psychology.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "feast_of_bones",
+    "name": "Feast of Bones",
+    "summary": "Concentrated, successful melee attacks cause D6 extra Strength 7 hits.",
+    "description": "When the Kharibdyss allocates every close combat attack to one model and hits with every attack, inflict D6 additional hits at Strength 7 on that model.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "avert_your_gaze",
+    "name": "Avert Your Gaze!",
+    "summary": "Enemies in contact risk a magical Strength 4 Killing Blow hit that ignores armour.",
+    "description": "Before challenges in each Close Combat phase, enemy models touching this model must make an Initiative test. A failed test causes one magical hit at Strength 4 with Killing Blow; armour saves cannot be attempted.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "aura_of_agony",
+    "name": "Aura of Agony",
+    "summary": "Within 6 inches, Dark Elves gain +1 Leadership and other models suffer -1 Leadership.",
+    "description": "Apply a one-point Leadership bonus to models from the Dark Elves army book within 6 inches of a Bloodwrack Shrine. Other models in the same radius suffer a one-point Leadership penalty.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "will_of_the_gods",
+    "name": "Will of the Gods",
+    "summary": "Moves independently, may march, and may join units under special restrictions.",
+    "description": "This chariot has no pulling beasts and uses its own Movement characteristic. It may march and may leave or join units in the same manner as a character, although it is not itself a character. Place it in the centre of the front rank; a unit can contain at most one model with this rule.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "cursed_coven",
+    "name": "Cursed Coven",
+    "summary": "One Level 2 Wizard per unit, with the fixed spells Soulblight and Doombolt.",
+    "description": "The entire unit casts as one Level 2 Wizard and knows Soulblight from the Lore of Death and Doombolt from Dark Magic. Other Wizards may know these spells too. Each qualifying rank of five or more models beyond the first grants +1 to casting rolls, capped at +3 additional. Nominate a Warlock or Master for each spell's range and line of sight. A miscast instead inflicts D3 wounds on the unit without armour saves; an enemy effect targeting a Wizard must select one Warlock or Master in the unit.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "prey_of_the_dark_prince",
+    "name": "Prey of the Dark Prince",
+    "summary": "4++ Ward save except against wounds inflicted by models with Daemon of Slaanesh or Mark of Slaanesh.",
+    "description": "The bearer has a 4++ Ward save, but cannot use this protection against wounds caused by a model with the Daemon of Slaanesh rule or the Mark of Slaanesh.",
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "4++",
+          "against": "wounds not caused by models with Daemon of Slaanesh or Mark of Slaanesh"
+        }
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "impale_attack",
+    "name": "Impale Attack",
+    "summary": "+1 Strength in melee when charging.",
+    "description": "The Dark Pegasus resolves its close combat attacks with a one-point Strength bonus during a turn in which it charged.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "noxious_breath",
+    "name": "Noxious Breath",
+    "summary": "Strength 4 Breath Weapon; casualties impose −1 WS and BS.",
+    "description": "The Black Dragon has a Strength 4 breath attack. If it causes any casualties in a unit, every model in that unit suffers a one-point reduction to Weapon Skill and Ballistic Skill through the end of the next turn.",
+    "grantedRules": [
+      {
+        "ruleId": "breath_weapons"
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "uncontrollable",
+    "name": "Uncontrollable",
+    "summary": "Failed rider Leadership test temporarily grants Frenzy to rider and Manticore.",
+    "description": "At the beginning of each friendly turn the rider tests Leadership. Failure makes both the rider and Manticore frenzied until the beginning of their next turn. If the rider dies, the mount automatically suffers the Raaargh! monster reaction rather than testing.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "blind_rage",
+    "name": "Blind Rage",
+    "summary": "+D3 Attacks; enemies gain +1 To Hit in melee against the Manticore.",
+    "description": "Before the Manticore attacks in each combat round, roll a D3 and add the result to its Attacks for that round. Enemy melee attacks directed against the Manticore have a one-point To Hit bonus.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "iron_hard_skin",
+    "name": "Iron Hard Skin",
+    "summary": "Grants Scaly Skin (4+).",
+    "description": "The Manticore gains a natural armour save of 4+ through Scaly Skin.",
+    "grantedRules": [
+      {
+        "ruleId": "scaly_skin",
+        "parameters": {
+          "value": "4+"
+        }
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "hekartis_blessing",
+    "name": "Hekarti's Blessing",
+    "summary": "+1 to casting attempts using Dark Magic.",
+    "description": "When the bearer attempts to cast a spell from Dark Magic, add one to the casting total. Casting attempts from other lores receive no bonus from this rule.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "spiteful_conjuration",
+    "name": "Spiteful Conjuration",
+    "summary": "A double or triple on a successful Dark Magic cast causes extra Armour Piercing hits.",
+    "description": "When a Dark Elf Wizard resolves a hex, magic missile or direct damage spell from Dark Magic without being dispelled, check the casting dice. A matching pair causes 2D6 extra Strength 1 hits on the target; a matching triple causes 3D6 instead. These hits have Armour Piercing and are applied after the original spell's effects.",
+    "source": "Dark Elves — Dark Magic"
+  },
+  {
+    "id": "show_no_weakness",
+    "name": "Show No Weakness",
+    "summary": "Temporarily makes the bearer and his unit Unbreakable.",
+    "description": "If the bearer remains alive after taking part in a challenge or killing an enemy character, the bearer and every model in his unit gain Unbreakable through the end of the current turn.",
+    "relatedRuleIds": [
+      "unbreakable"
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "beastslaver",
+    "name": "Beastslaver",
+    "summary": "A nearby friendly monster gains D3 extra Attacks until the next friendly turn.",
+    "description": "At the beginning of each friendly turn, select one friendly monster no farther than 3 inches from the Beastmaster. Roll a D3 and increase that monster's Attacks by the result until the beginning of the next friendly turn. Each monster may benefit from Beastslaver at most once per turn.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "a_killer_not_a_leader",
+    "name": "A Killer, not a Leader",
+    "summary": "Cannot be the army's General or lend Leadership to other units.",
+    "description": "The model is ineligible for appointment as General. No other unit may make use of this model's Leadership characteristic.",
+    "prohibitsGeneral": true,
+    "source": "Dark Elves"
+  },
+  {
+    "id": "hidden_dark_elves",
+    "name": "Hidden",
+    "summary": "May deploy concealed in a friendly Dark Elf infantry unit other than Harpies.",
+    "description": "Nominate an eligible friendly infantry unit in secret instead of deploying the Assassin on the battlefield. While concealed, the Assassin cannot be harmed directly, but is lost if that unit is destroyed or flees off the table. The Assassin can emerge at the beginning of its controlling player's Movement phase or either player's Close Combat phase, joining the unit's front rank in the usual manner.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "black_lotus",
+    "name": "Black Lotus",
+    "summary": "Inflicts lasting Leadership penalties on wounded characters.",
+    "description": "Each wound inflicted by the bearer on a character that is not saved reduces the victim's Leadership by one for the remainder of the battle. These penalties accumulate.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "dark_venom",
+    "name": "Dark Venom",
+    "summary": "Grants Killing Blow.",
+    "description": "The bearer gains Killing Blow.",
+    "grantedRules": [
+      {
+        "ruleId": "killing_blow"
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "manbane",
+    "name": "Manbane",
+    "summary": "Adds one to the bearer's To Wound rolls.",
+    "description": "Apply a +1 modifier when the bearer rolls to wound; an unmodified roll of one remains a failure.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "cry_of_war",
+    "name": "Cry of War",
+    "summary": "Causes Fear; nearby enemy Fear tests at −3 Leadership.",
+    "description": "The bearer causes Fear. Enemy units in base contact with the bearer apply a three-point Leadership penalty when taking Fear tests.",
+    "grantedRules": [
+      {
+        "ruleId": "fear"
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "witchbrew",
+    "name": "Witchbrew",
+    "summary": "Grants Frenzy, doubles its attack bonus for already frenzied models, and hinders restraint.",
+    "description": "The bearer and the models in its unit gain Frenzy. Models that already have Frenzy instead receive two bonus attacks from it rather than one. The unit takes a three-point Leadership penalty when testing to restrain a charge. Its effects do not stack with Fury of Khaine.",
+    "grantedRules": [
+      {
+        "ruleId": "frenzy"
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "rune_of_khaine",
+    "name": "Rune of Khaine",
+    "summary": "Adds D3 Attacks each combat round.",
+    "description": "Determine the bearer's extra D3 attacks separately in each round of melee, just before resolving its attacks.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "bloodshield_of_khaine",
+    "name": "Bloodshield of Khaine",
+    "summary": "Cauldron: 4++ Ward save; Witch Elf models and Death Hags: 5++; other joined models: 6++.",
+    "description": "The Cauldron itself is protected by a 4++ Ward save. Witch Elves, Hags and Death Hags (including Hellebron) sharing its unit or riding it receive a 5++ Ward save, while other models in the same unit receive a 6++ Ward save.",
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "4++"
+        }
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "strength_of_khaine",
+    "name": "Strength of Khaine",
+    "summary": "Nearby friendly models with Murderous Prowess re-roll failed wound rolls.",
+    "description": "Friendly models possessing Murderous Prowess can re-roll every failed wound roll if their unit is within 6 inches of the Cauldron.",
+    "relatedRuleIds": [
+      "murderous_prowess"
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "hydra_blade_curse",
+    "name": "Hydra Blade's Curse",
+    "summary": "Leadership test at −2; failure reduces WS and grants Heroic Killing Blow for the round.",
+    "description": "Before striking in each round in which the wielder fights, take a Leadership test with a penalty of two. Failure reduces the wielder's Weapon Skill by five (minimum one) and gives the wielder Heroic Killing Blow for the current round only.",
+    "relatedRuleIds": [
+      "heroic_killing_blow"
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "chillblade",
+    "name": "Chillblade",
+    "summary": "Wounded models risk losing three Attacks temporarily.",
+    "description": "After taking at least one unsaved wound from this blade, the target must pass a Toughness test. Failure reduces its Attacks by three, to a minimum of one, through the end of the next Close Combat phase.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "right_hand_of_darkness",
+    "name": "The Right Hand of Darkness",
+    "summary": "Kouran and his accompanying Black Guard are Unbreakable.",
+    "description": "When Kouran accompanies a unit of Black Guard, every model in that unit, including Kouran, gains Unbreakable.",
+    "relatedRuleIds": [
+      "unbreakable"
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "khaines_sacred_slaughterer",
+    "name": "Khaine's Sacred Slaughterer",
+    "summary": "Grants Frenzy to Tullaris and the models in his unit.",
+    "description": "Tullaris has Frenzy. Any models accompanying him in the same unit also receive Frenzy.",
+    "grantedRules": [
+      {
+        "ruleId": "frenzy"
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "daring_leap",
+    "name": "Daring Leap",
+    "summary": "May direct melee attacks at an enemy character fighting in the same combat.",
+    "description": "When not involved in a challenge, Lokhir may allocate his attacks to an enemy character participating in his combat even if their bases do not touch.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "merciless_slaver",
+    "name": "Merciless Slaver",
+    "summary": "Enemy units taking Panic tests because an enemy breaks from Lokhir's combat do so at −1 Leadership.",
+    "description": "If an enemy breaks from a combat involving Lokhir, any resulting Panic tests taken by other units have a one-point Leadership penalty.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "dance_of_doom",
+    "name": "Dance of Doom",
+    "summary": "Grants a 5++ Ward save.",
+    "description": "Shadowblade receives a 5++ Ward save.",
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "5++"
+        }
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "master_of_disguise",
+    "name": "Master of Disguise",
+    "summary": "May change which friendly unit conceals him at the start of Movement or Close Combat phases.",
+    "description": "While concealed using Hidden, Shadowblade can transfer to another eligible unit at the beginning of any Movement or Close Combat phase. Keep the current hiding place secret. When an opponent's ability requires disclosure of concealed models, disclose that he is hidden without specifying which unit contains him.",
+    "relatedRuleIds": [
+      "hidden_dark_elves"
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "not_just_a_dumb_brute",
+    "name": "Not Just a Dumb Brute",
+    "summary": "Spite has Eternal Hatred and is unaffected by Stupidity; Malus's unit passes Stupidity tests.",
+    "description": "Spite never tests for Stupidity and benefits from Eternal Hatred. A unit containing Malus automatically succeeds on any Stupidity test it is required to take.",
+    "grantedRules": [
+      {
+        "ruleId": "eternal_hatred"
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "tzarkan",
+    "name": "Tz'arkan",
+    "summary": "Optional transformation: Frenzy and +1 WS, S, T and I, with a risk to friendly models.",
+    "description": "At the beginning of a friendly Movement phase, Malus can release the daemon permanently for that battle. Malus alone gains Frenzy and increases WS, S, T and I by one. For each natural roll of one when Malus rolls to hit, choose a friendly model in base contact to take a hit at his Strength; re-roll a failed wound roll and allow no armour save.",
+    "relatedRuleIds": [
+      "frenzy",
+      "reroll_failed_to_wound",
+      "ignores_armour_saves"
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "enchanting_beauty",
+    "name": "Enchanting Beauty",
+    "summary": "Models in contact may suffer −5 Weapon Skill (minimum 1).",
+    "description": "At the opening of each melee round, friendly and enemy models touching Morathi test Leadership. A failed test reduces their WS by five, to at least one, for that round. Models with Immune to Psychology and attacks that require no hit roll are unaffected.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "the_first_sorceress",
+    "name": "The First Sorceress",
+    "summary": "+D3 to casting attempts (+D3+1 for Dark Magic with Hekarti's Blessing).",
+    "description": "Roll a fresh D3 for each casting attempt and add it to the result. Hekarti's Blessing also applies to Dark Magic spells, giving a combined bonus of D3+1 for that lore.",
+    "relatedRuleIds": [
+      "hekartis_blessing"
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "thousand_and_one_dark_blessings",
+    "name": "Thousand and One Dark Blessings",
+    "summary": "Grants a 4++ Ward save and Magic Resistance (2).",
+    "description": "Morathi benefits from both a 4++ Ward save and Magic Resistance (2).",
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "4++"
+        }
+      },
+      {
+        "ruleId": "magic_resistance",
+        "parameters": {
+          "value": "2"
+        }
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "morathi_magic",
+    "name": "Morathi (Magic)",
+    "summary": "May combine spells from Dark Magic, Death and Shadow.",
+    "description": "As a Level 4 Wizard, Morathi can distribute her spell generation among any of Dark Magic, the Lore of Death and the Lore of Shadow. Announce the number of spells to be generated from each chosen lore before rolling for spells.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "absolute_power",
+    "name": "Absolute Power",
+    "summary": "Malekith must be the General; Inspiring Presence extends to 18\" or 24\" on Seraphon.",
+    "description": "If Malekith is recruited, appoint him as the army's General. His Inspiring Presence covers 18 inches, increasing to 24 inches when he rides Seraphon.",
+    "requiresGeneral": true,
+    "source": "Dark Elves"
+  }
+]

@@ -1,0 +1,26 @@
+
+[
+  {
+    "id": "soul_quench",
+    "name": "Soul Quench",
+    "summary": "Magic missile inflicting Strength 4 hits.",
+    "description": "A magic missile that inflicts a number of Strength 4 hits determined by its casting variant.",
+    "source": "High Elves",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 8,
+        "range": 18,
+        "summary": "2D6 Strength 4 hits.",
+        "description": "The target suffers 2D6 Strength 4 hits."
+      },
+      {
+        "id": "boosted",
+        "castingValue": 16,
+        "range": 18,
+        "summary": "4D6 Strength 4 hits.",
+        "description": "The target suffers 4D6 Strength 4 hits."
+      }
+    ]
+  }
+]

@@ -1,0 +1,690 @@
+[
+  {
+    "id": "dwarf_crossbow",
+    "name": "Dwarf Crossbow",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 30,
+        "strength": 4,
+        "rules": [
+          {
+            "ruleId": "move_or_fire"
+          },
+          {
+            "ruleId": "dwarf_crafted"
+          }
+        ]
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 33
+  },
+  {
+    "id": "dwarf_handgun",
+    "name": "Dwarf Handgun",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 24,
+        "strength": 4,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "move_or_fire"
+          },
+          {
+            "ruleId": "dwarf_crafted"
+          }
+        ]
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 33
+  },
+  {
+    "id": "dwarf_pistol",
+    "name": "Dwarf Pistol",
+    "type": "special",
+    "description": "A Dwarf pistol doubles as a ranged weapon and an additional hand weapon on foot.",
+    "profiles": [
+      {
+        "id": "melee",
+        "name": "Hand Weapon & Dwarf Pistol",
+        "usage": "melee",
+        "eligibility": {
+          "allowedTroopTypes": [
+            "infantry",
+            "monstrousInfantry"
+          ]
+        },
+        "rules": [
+          {
+            "ruleId": "extra_attack"
+          }
+        ]
+      },
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 12,
+        "strength": 4,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "quick_to_fire"
+          },
+          {
+            "ruleId": "dwarf_crafted"
+          }
+        ]
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 33
+  },
+  {
+    "id": "brace_of_dwarf_pistols",
+    "name": "Brace of Dwarf Pistols",
+    "type": "special",
+    "description": "Two Dwarf pistols provide both a ranged profile and an additional hand weapon profile for models on foot.",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "eligibility": {
+          "allowedTroopTypes": [
+            "infantry",
+            "monstrousInfantry"
+          ]
+        },
+        "usageNote": "Extra Attack applies only to models on foot.",
+        "rules": [
+          {
+            "ruleId": "extra_attack"
+          },
+          {
+            "ruleId": "requires_two_hands"
+          }
+        ]
+      },
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 12,
+        "strength": 4,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "quick_to_fire"
+          },
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "2"
+            }
+          },
+          {
+            "ruleId": "dwarf_crafted"
+          }
+        ]
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 33
+  },
+  {
+    "id": "brace_of_drakefire_pistols",
+    "name": "Brace of Drakefire Pistols",
+    "type": "special",
+    "description": "A pair of pistols with separate close combat and shooting profiles.",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "eligibility": {
+          "allowedTroopTypes": [
+            "infantry",
+            "monstrousInfantry"
+          ]
+        },
+        "usageNote": "Extra Attack applies only to models on foot.",
+        "rules": [
+          {
+            "ruleId": "extra_attack"
+          },
+          {
+            "ruleId": "requires_two_hands"
+          }
+        ]
+      },
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 12,
+        "strength": 5,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "dwarf_crafted"
+          },
+          {
+            "ruleId": "flaming_attacks"
+          },
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "2"
+            }
+          },
+          {
+            "ruleId": "quick_to_fire"
+          }
+        ]
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 43
+  },
+  {
+    "id": "cinderblast_bomb",
+    "name": "Cinderblast Bomb",
+    "type": "special",
+    "description": "Uses the stone thrower template procedure; its bearer may move and throw, but may not march and throw. On an artillery misfire, roll D6: on 1 place the small template over the thrower; otherwise the bomb fails to detonate. The supply is not limited to one throw per battle.",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 8,
+        "rangeText": "2–8\"",
+        "strengthText": "3 (6)",
+        "usageNote": "Strength 6 and Multiple Wounds (D3) apply to the central hit; other template hits use Strength 3. May move but not march before throwing.",
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D3"
+            }
+          }
+        ]
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 42
+  },
+  {
+    "id": "blasting_charges",
+    "name": "Blasting Charges",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 4,
+        "strength": 4,
+        "usageNote": "One use only; the equipped unit uses its charges together.",
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "flaming_attacks"
+          },
+          {
+            "ruleId": "quick_to_fire"
+          }
+        ]
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 46
+  },
+  {
+    "id": "steam_drill",
+    "name": "Steam Drill",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 3,
+        "usageNote": "A Miner unit carrying this drill may re-roll a failed Ambushers arrival roll.",
+        "rules": [
+          {
+            "ruleId": "always_strikes_last"
+          },
+          {
+            "ruleId": "requires_two_hands"
+          }
+        ]
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 46
+  },
+  {
+    "id": "organ_gun",
+    "name": "Organ Gun",
+    "type": "special",
+    "source": "Dwarfs",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 30,
+        "strength": 5,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "move_or_fire"
+          },
+          {
+            "ruleId": "slow_to_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flame_cannon",
+    "name": "Flame Cannon",
+    "type": "special",
+    "source": "Dwarfs",
+    "profiles": [
+      {
+        "id": "normal_flame",
+        "name": "Normal Flame Shot",
+        "usage": "ranged",
+        "rangeText": "Artillery die + template",
+        "strength": 5,
+        "rules": [
+          {
+            "ruleId": "flaming_attacks"
+          },
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D3"
+            }
+          },
+          {
+            "ruleId": "move_or_fire"
+          },
+          {
+            "ruleId": "slow_to_fire"
+          }
+        ]
+      },
+      {
+        "id": "supercharged_flame",
+        "name": "Supercharged Flame Shot",
+        "usage": "ranged",
+        "range": 12,
+        "strength": 5,
+        "usageNote": "Range is the initial target distance, before the artillery die advances the template.",
+        "rules": [
+          {
+            "ruleId": "flaming_attacks"
+          },
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D3"
+            }
+          },
+          {
+            "ruleId": "move_or_fire"
+          },
+          {
+            "ruleId": "slow_to_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dwarf_steam_gun",
+    "name": "Steam Gun",
+    "type": "special",
+    "source": "Dwarfs",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "rangeText": "Template",
+        "strength": 3,
+        "usageNote": "Uses the flame-shaped template, starting at the weapon's muzzle.",
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brimstone_gun",
+    "name": "Brimstone Gun",
+    "type": "special",
+    "source": "Dwarfs",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 18,
+        "strength": 5,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "dwarf_crafted"
+          },
+          {
+            "ruleId": "flaming_attacks"
+          },
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "D3"
+            }
+          },
+          {
+            "ruleId": "quick_to_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clattergun",
+    "name": "Clattergun",
+    "type": "special",
+    "source": "Dwarfs",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 24,
+        "strength": 4,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "dwarf_crafted"
+          },
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "4"
+            }
+          },
+          {
+            "ruleId": "quick_to_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drakegun",
+    "name": "Drakegun",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 18,
+        "strength": 5,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "dwarf_crafted"
+          },
+          {
+            "ruleId": "flaming_attacks"
+          },
+          {
+            "ruleId": "quick_to_fire"
+          }
+        ]
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 43
+  },
+  {
+    "id": "trollhammer_torpedo",
+    "name": "Trollhammer Torpedo",
+    "type": "special",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 24,
+        "strength": 8,
+        "rules": [
+          {
+            "ruleId": "flaming_attacks"
+          },
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D3"
+            }
+          },
+          {
+            "ruleId": "slow_to_fire"
+          }
+        ]
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 43
+  },
+  {
+    "id": "hammer_of_karak_drazh",
+    "name": "The Hammer of Karak Drazh",
+    "type": "magical",
+    "summary": "+3 Initiative for its attacks.",
+    "description": "Attacks made with this hammer use Initiative increased by three. Enemies suffering an unsaved wound from it have Initiative 1 for the remainder of that Close Combat phase.",
+    "source": "Dwarfs Army Book (2014)",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "usageNote": "Attacks made with this hammer use Initiative increased by three. Enemies suffering an unsaved wound from it have Initiative 1 for the remainder of that Close Combat phase.",
+        "rules": []
+      }
+    ]
+  },
+  {
+    "id": "red_axe_of_karak_eight_peaks",
+    "name": "Red Axe of Karak Eight Peaks",
+    "type": "magical",
+    "summary": "Re-roll hits and wounds against Orcs & Goblins and Skaven.",
+    "description": "When fighting Orcs & Goblins or Skaven, re-roll hit and wound rolls made with this axe.",
+    "source": "Dwarfs Army Book (2014)",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "usageNote": "When fighting Orcs & Goblins or Skaven, re-roll hit and wound rolls made with this axe.",
+        "rules": []
+      }
+    ]
+  },
+  {
+    "id": "hammer_of_angrund",
+    "name": "The Hammer of Angrund",
+    "type": "magical",
+    "summary": "Always Strikes First; +1 To Wound.",
+    "description": "The bearer has Always Strikes First. Wound rolls for attacks using this hammer gain +1.",
+    "source": "Dwarfs Army Book (2014)",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "bonus_to_wound",
+            "parameters": {
+              "value": "1"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cog_axe",
+    "name": "Cog Axe",
+    "type": "magical",
+    "summary": "Armour Piercing and Weaponsnapper.",
+    "description": "Uses Grimm’s Strength with Armour Piercing and Weaponsnapper.",
+    "source": "Dwarfs Army Book (2014)",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "weaponsnapper"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grudge_raker",
+    "name": "Grudge-raker",
+    "type": "magical",
+    "summary": "18-inch range, Strength 4, Multiple Shots (2D3).",
+    "description": "An 18-inch Strength 4 ranged weapon, with Armour Piercing, Dwarf-crafted and Multiple Shots (2D3).",
+    "source": "Dwarfs Army Book (2014)",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 18,
+        "strength": 4,
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          },
+          {
+            "ruleId": "dwarf_crafted"
+          },
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "2D3"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "axe_of_grimnir",
+    "name": "The Axe of Grimnir",
+    "type": "magical",
+    "summary": "Always Strikes First; special wound rolls and multiple wounds against giants.",
+    "description": "Strikes with this axe have Always Strikes First. Against models without magical armour, wound rolls succeed on 2+; against models wearing magical armour they succeed on 3+, regardless of Toughness. Wounds against Giants or Chaos Giants multiply by D6.",
+    "source": "Dwarfs Army Book (2014)",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "always_strikes_first"
+          }
+        ],
+        "usageNote": "Wounds on 2+ against targets without magic armour or 3+ if they wear magic armour; Multiple Wounds (D6) only against Giant or Chaos Giant models."
+      }
+    ]
+  },
+  {
+    "id": "klad_brakak",
+    "name": "Klad Brakak",
+    "type": "magical",
+    "summary": "Ignores armour saves and can destroy magical armour.",
+    "description": "Melee attacks made with this hammer ignore armour saves. If the victim suffers an unsaved wound, destroy their magical armour, helmets and shields for the rest of the battle.",
+    "source": "Dwarfs Army Book (2014)",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "ignores_armour_saves"
+          }
+        ],
+        "usageNote": "If the victim suffers an unsaved wound, its magical armour, magic helmets and magic shields are destroyed."
+      }
+    ]
+  },
+  {
+    "id": "axe_of_dargo",
+    "name": "Axe of Dargo",
+    "type": "magical",
+    "summary": "+2 Strength; Killing Blow.",
+    "description": "Attacks using this axe are resolved with a +2 Strength modifier and have Killing Blow.",
+    "source": "Dwarfs Army Book (2014)",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 2,
+        "rules": [
+          {
+            "ruleId": "killing_blow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ol_trustworthy",
+    "name": "Ol' Trustworthy",
+    "type": "magical",
+    "summary": "Armour Piercing; Strength and Attacks bonuses already in profile.",
+    "description": "The axe has Armour Piercing. Its bonuses to Strength and Attacks are already included in Bugman’s characteristics.",
+    "source": "Dwarfs Army Book (2014)",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          }
+        ]
+      }
+    ]
+  }
+]

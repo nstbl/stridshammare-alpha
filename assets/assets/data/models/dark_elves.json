@@ -1,0 +1,2300 @@
+[
+  {
+    "id": "dark_elves_dreadspear",
+    "name": "Dreadspear",
+    "baseCost": 9,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_spear",
+      "equipment_light_armour",
+      "equipment_shield"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_warrior_command",
+      "dark_elves_dreadspears_magic_standard"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_bleaksword",
+    "name": "Bleaksword",
+    "baseCost": 9,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour",
+      "equipment_shield"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_warrior_command",
+      "dark_elves_bleakswords_magic_standard"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_darkshard",
+    "name": "Darkshard",
+    "baseCost": 12,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour",
+      "equipment_repeater_crossbow"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_darkshards_command",
+      "dark_elves_darkshards_magic_standard"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_black_ark_corsair",
+    "name": "Black Ark Corsair",
+    "baseCost": 9,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour",
+      "equipment_sea_dragon_cloak"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_black_ark_corsairs_command",
+      "dark_elves_black_ark_corsairs_magic_standard",
+      "dark_elves_black_ark_reaver_equipment"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_witch_elf",
+    "name": "Witch Elf",
+    "baseCost": 11,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 6,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "frenzy"
+      },
+      {
+        "ruleId": "poisoned_attacks"
+      },
+      {
+        "ruleId": "madness_of_khaine"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_additional_hand_weapon"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_witch_elves_command",
+      "dark_elves_witch_elves_magic_standard"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_dark_rider",
+    "name": "Dark Rider",
+    "baseCost": 16,
+    "troopType": "cavalry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "fast_cavalry"
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_spear",
+      "equipment_light_armour"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_dark_riders_command"
+    ],
+    "defaultAttachments": [
+      {
+        "id": "mount",
+        "modelDefinitionId": "dark_elves_dark_steed",
+        "role": "mount",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_dark_steed",
+    "name": "Dark Steed",
+    "baseCost": 0,
+    "troopType": "warBeast",
+    "stats": {
+      "m": 9,
+      "ws": 3,
+      "bs": 0,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 4,
+      "a": 1,
+      "ld": 5
+    },
+    "rules": [],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_black_guard",
+    "name": "Black Guard",
+    "baseCost": 15,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 5,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 6,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "eternal_hatred"
+      },
+      {
+        "ruleId": "immune_to_psychology"
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "stubborn"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_halberd",
+      "equipment_heavy_armour"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_black_guard_command",
+      "common_champion_magic_weapons_25",
+      "common_magic_standard_50"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_executioner",
+    "name": "Executioner",
+    "baseCost": 12,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 5,
+      "bs": 4,
+      "s": 4,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "killing_blow"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_great_weapon",
+      "equipment_heavy_armour"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_executioners_command",
+      "common_magic_standard_50"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_shade",
+    "name": "Shade",
+    "baseCost": 16,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 5,
+      "bs": 5,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "scouts"
+      },
+      {
+        "ruleId": "skirmishers"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_repeater_crossbow"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_shades_command"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_cold_one_knight",
+    "name": "Cold One Knight",
+    "baseCost": 30,
+    "troopType": "cavalry",
+    "stats": {
+      "m": 5,
+      "ws": 5,
+      "bs": 4,
+      "s": 4,
+      "t": 3,
+      "w": 1,
+      "i": 6,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_lance",
+      "equipment_heavy_armour",
+      "equipment_shield"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_cold_one_knights_command",
+      "common_champion_magic_weapons_25",
+      "common_magic_standard_50"
+    ],
+    "defaultAttachments": [
+      {
+        "id": "mount",
+        "modelDefinitionId": "dark_elves_cold_one",
+        "role": "mount",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_cold_one",
+    "name": "Cold One",
+    "baseCost": 0,
+    "troopType": "warBeast",
+    "stats": {
+      "m": 7,
+      "ws": 3,
+      "bs": 0,
+      "s": 4,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 2,
+      "ld": 3
+    },
+    "rules": [
+      {
+        "ruleId": "fear"
+      },
+      {
+        "ruleId": "stupidity"
+      },
+      {
+        "ruleId": "thick_skinned"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_cold_one_chariot",
+    "name": "Cold One Chariot",
+    "baseCost": 115,
+    "troopType": "chariot",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": 5,
+      "t": 5,
+      "w": 4,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "fear"
+      },
+      {
+        "ruleId": "stupidity"
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_chariot_armour_3",
+      "equipment_scythes"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "dark_elves_knight_charioteer",
+        "role": "crew",
+        "quantity": 2,
+        "costIncluded": true
+      },
+      {
+        "id": "cold_ones",
+        "modelDefinitionId": "dark_elves_cold_one",
+        "role": "pullingBeast",
+        "quantity": 2,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_knight_charioteer",
+    "name": "Knight Charioteer",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": null,
+      "ws": 5,
+      "bs": 4,
+      "s": 4,
+      "t": null,
+      "w": null,
+      "i": 6,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_spear",
+      "equipment_repeater_crossbow"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_scourgerunner_chariot",
+    "name": "Scourgerunner Chariot",
+    "baseCost": 150,
+    "troopType": "chariot",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": 4,
+      "t": 4,
+      "w": 4,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "impact_hits",
+        "parameters": {
+          "value": "D6"
+        }
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_chariot_armour_5",
+      "equipment_ravager_harpoon"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "dark_elves_beastmaster_crew",
+        "role": "crew",
+        "quantity": 2,
+        "costIncluded": true
+      },
+      {
+        "id": "steeds",
+        "modelDefinitionId": "dark_elves_dark_steed",
+        "role": "pullingBeast",
+        "quantity": 2,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_beastmaster_crew",
+    "name": "Beastmaster Crew",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": null,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": null,
+      "w": null,
+      "i": 5,
+      "a": 2,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_spear",
+      "equipment_repeater_crossbow"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_harpy",
+    "name": "Harpy",
+    "baseCost": 15,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 3,
+      "bs": 0,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 2,
+      "ld": 6
+    },
+    "rules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "skirmishers"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_reaper_bolt_thrower",
+    "name": "Reaper Bolt Thrower",
+    "baseCost": 70,
+    "troopType": "warMachine",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": null,
+      "t": 7,
+      "w": 2,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [],
+    "defaultSelectionIds": [
+      "equipment_repeater_bolt_thrower"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "dark_elves_bolt_thrower_crew",
+        "role": "crew",
+        "quantity": 2,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_bolt_thrower_crew",
+    "name": "Dark Elf Crew",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_war_hydra",
+    "name": "War Hydra",
+    "baseCost": 160,
+    "troopType": "monster",
+    "stats": {
+      "m": 6,
+      "ws": 4,
+      "bs": 4,
+      "s": 5,
+      "t": 5,
+      "w": 5,
+      "i": 2,
+      "a": 8,
+      "ld": 6
+    },
+    "rules": [
+      {
+        "ruleId": "if_one_head_is_severed"
+      },
+      {
+        "ruleId": "another_takes_its_place"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "scaly_skin",
+        "parameters": {
+          "value": "4+"
+        }
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_sister_of_slaughter",
+    "name": "Sister of Slaughter",
+    "baseCost": 15,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 6,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "dance_of_death"
+      },
+      {
+        "ruleId": "trial_of_blades"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_shield"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_sisters_of_slaughter_command",
+      "common_magic_standard_50"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_kharibdyss",
+    "name": "Kharibdyss",
+    "baseCost": 160,
+    "troopType": "monster",
+    "stats": {
+      "m": 6,
+      "ws": 5,
+      "bs": 0,
+      "s": 7,
+      "t": 5,
+      "w": 5,
+      "i": 4,
+      "a": 5,
+      "ld": 6
+    },
+    "rules": [
+      {
+        "ruleId": "abyssal_howl"
+      },
+      {
+        "ruleId": "feast_of_bones"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "poisoned_attacks"
+      },
+      {
+        "ruleId": "scaly_skin",
+        "parameters": {
+          "value": "4+"
+        }
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_bloodwrack_medusa",
+    "name": "Bloodwrack Medusa",
+    "baseCost": 90,
+    "troopType": "monstrousInfantry",
+    "stats": {
+      "m": 7,
+      "ws": 5,
+      "bs": 5,
+      "s": 4,
+      "t": 4,
+      "w": 3,
+      "i": 5,
+      "a": 3,
+      "ld": 2
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "fear"
+      },
+      {
+        "ruleId": "frenzy"
+      },
+      {
+        "ruleId": "avert_your_gaze"
+      },
+      {
+        "ruleId": "stomp"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_bloodwrack_stare"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_bloodwrack_shrine",
+    "name": "Bloodwrack Shrine",
+    "baseCost": 175,
+    "troopType": "chariot",
+    "stats": {
+      "m": 5,
+      "ws": null,
+      "bs": null,
+      "s": 5,
+      "t": 6,
+      "w": 5,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "aura_of_agony"
+      },
+      {
+        "ruleId": "avert_your_gaze"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "magic_resistance",
+        "parameters": {
+          "value": "1"
+        }
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "will_of_the_gods"
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_chariot_armour_6",
+      "equipment_scythes"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "shrinekeepers",
+        "modelDefinitionId": "dark_elves_shrinekeeper",
+        "role": "crew",
+        "quantity": 2,
+        "costIncluded": true
+      },
+      {
+        "id": "medusa",
+        "modelDefinitionId": "dark_elves_bloodwrack_medusa_shrine",
+        "role": "crew",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_shrinekeeper",
+    "name": "Shrinekeeper",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": null,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": null,
+      "w": null,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_spear"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_bloodwrack_medusa_shrine",
+    "name": "Bloodwrack Medusa (Shrine)",
+    "baseCost": 0,
+    "troopType": "monstrousInfantry",
+    "stats": {
+      "m": null,
+      "ws": 5,
+      "bs": 5,
+      "s": 4,
+      "t": null,
+      "w": null,
+      "i": 5,
+      "a": 3,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_bloodwrack_stare"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_doomfire_warlock",
+    "name": "Doomfire Warlock",
+    "baseCost": 25,
+    "troopType": "cavalry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 4,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 2,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "fast_cavalry"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "poisoned_attacks"
+      },
+      {
+        "ruleId": "prey_of_the_dark_prince"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_doomfire_warlocks_command"
+    ],
+    "defaultAttachments": [
+      {
+        "id": "mount",
+        "modelDefinitionId": "dark_elves_dark_steed",
+        "role": "mount",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_dreadlord",
+    "name": "Dreadlord",
+    "baseCost": 140,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 7,
+      "bs": 7,
+      "s": 4,
+      "t": 3,
+      "w": 3,
+      "i": 8,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_dreadlord_weapons",
+      "dark_elves_character_ranged_weapons",
+      "dark_elves_dreadlord_armour",
+      "dark_elves_dreadlord_equipment",
+      "dark_elves_magic_items_100",
+      "dark_elves_dreadlord_mounts",
+      "dark_elves_mounted_manticore_upgrades"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_master",
+    "name": "Master",
+    "baseCost": 70,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 6,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 7,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_master_weapons",
+      "dark_elves_character_ranged_weapons",
+      "dark_elves_master_armour",
+      "dark_elves_master_equipment",
+      "dark_elves_magic_items_50",
+      "dark_elves_master_mounts",
+      "dark_elves_mounted_manticore_upgrades",
+      "dark_elves_battle_standard_bearer",
+      "dark_elves_bsb_magic_standards"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_dark_pegasus",
+    "name": "Dark Pegasus",
+    "baseCost": 50,
+    "troopType": "monstrousBeast",
+    "stats": {
+      "m": 8,
+      "ws": 3,
+      "bs": 0,
+      "s": 4,
+      "t": 4,
+      "w": 3,
+      "i": 4,
+      "a": 2,
+      "ld": 6
+    },
+    "rules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "stomp"
+      },
+      {
+        "ruleId": "impale_attack"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_manticore",
+    "name": "Manticore",
+    "baseCost": 150,
+    "troopType": "monster",
+    "stats": {
+      "m": 6,
+      "ws": 5,
+      "bs": 0,
+      "s": 5,
+      "t": 5,
+      "w": 4,
+      "i": 5,
+      "a": 4,
+      "ld": 5
+    },
+    "rules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "killing_blow"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      },
+      {
+        "ruleId": "uncontrollable"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_black_dragon",
+    "name": "Black Dragon",
+    "baseCost": 300,
+    "troopType": "monster",
+    "stats": {
+      "m": 6,
+      "ws": 6,
+      "bs": 0,
+      "s": 6,
+      "t": 6,
+      "w": 6,
+      "i": 3,
+      "a": 5,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      },
+      {
+        "ruleId": "noxious_breath"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "scaly_skin",
+        "parameters": {
+          "value": "3+"
+        }
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_supreme_sorceress",
+    "name": "Supreme Sorceress",
+    "baseCost": 185,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 3,
+      "i": 5,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "hekartis_blessing"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_supreme_sorceress_wizard_level",
+      "dark_elves_magic_lore",
+      "dark_elves_wizard_magic_items_100",
+      "dark_elves_supreme_sorceress_mounts",
+      "dark_elves_mounted_manticore_upgrades"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_sorceress",
+    "name": "Sorceress",
+    "baseCost": 80,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 2,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "hekartis_blessing"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_sorceress_wizard_level",
+      "dark_elves_magic_lore",
+      "dark_elves_wizard_magic_items_50",
+      "dark_elves_sorceress_mounts"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_black_ark_fleetmaster",
+    "name": "Black Ark Fleetmaster",
+    "baseCost": 155,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 6,
+      "s": 4,
+      "t": 3,
+      "w": 3,
+      "i": 7,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "show_no_weakness"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_additional_hand_weapon",
+      "equipment_light_armour",
+      "equipment_sea_dragon_cloak"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_magic_items_50"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_high_beastmaster",
+    "name": "High Beastmaster",
+    "baseCost": 300,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 7,
+      "bs": 7,
+      "s": 4,
+      "t": 3,
+      "w": 3,
+      "i": 8,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "beastslaver"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_spear",
+      "equipment_light_armour",
+      "equipment_sea_dragon_cloak"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_magic_items_100",
+      "dark_elves_high_beastmaster_mounts",
+      "dark_elves_mounted_manticore_upgrades"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_khainite_assassin",
+    "name": "Khainite Assassin",
+    "baseCost": 90,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 9,
+      "bs": 9,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 10,
+      "a": 3,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "immune_to_psychology"
+      },
+      {
+        "ruleId": "poisoned_attacks"
+      },
+      {
+        "ruleId": "a_killer_not_a_leader"
+      },
+      {
+        "ruleId": "hidden_dark_elves"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_throwing_weapon"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_assassin_weapons",
+      "dark_elves_assassin_forbidden_poisons",
+      "dark_elves_magic_items_50"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_death_hag",
+    "name": "Death Hag",
+    "baseCost": 85,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 6,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 7,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "frenzy"
+      },
+      {
+        "ruleId": "poisoned_attacks"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_additional_hand_weapon"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_death_hag_gifts_of_khaine",
+      "dark_elves_magic_weapons_50",
+      "dark_elves_death_hag_mounts",
+      "dark_elves_battle_standard_bearer",
+      "dark_elves_bsb_magic_standards"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_cauldron_of_blood",
+    "name": "Cauldron of Blood",
+    "baseCost": 190,
+    "troopType": "chariot",
+    "stats": {
+      "m": 5,
+      "ws": null,
+      "bs": null,
+      "s": 5,
+      "t": 6,
+      "w": 5,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "bloodshield_of_khaine"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "magic_resistance",
+        "parameters": {
+          "value": "1"
+        }
+      },
+      {
+        "ruleId": "strength_of_khaine"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "will_of_the_gods"
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_chariot_armour_6",
+      "equipment_scythes",
+      "magic_dark_elves_fury_of_khaine"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "dark_elves_witch_elf_crew",
+        "role": "crew",
+        "quantity": 2,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_witch_elf_crew",
+    "name": "Witch Elf Crew",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": null,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": null,
+      "w": null,
+      "i": 6,
+      "a": 1,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "frenzy"
+      },
+      {
+        "ruleId": "poisoned_attacks"
+      },
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "5++"
+        }
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_additional_hand_weapon"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_kouran_darkhand",
+    "isSpecialCharacter": true,
+    "name": "Kouran Darkhand",
+    "baseCost": 180,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 9,
+      "bs": 6,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 7,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "eternal_hatred"
+      },
+      {
+        "ruleId": "immune_to_psychology"
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "right_hand_of_darkness"
+      },
+      {
+        "ruleId": "stubborn"
+      }
+    ],
+    "defaultSelectionIds": [
+      "magic_item_crimson_death",
+      "magic_item_armour_of_grief"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_tullaris_dreadbringer",
+    "isSpecialCharacter": true,
+    "name": "Tullaris Dreadbringer",
+    "baseCost": 155,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 6,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 7,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "fear"
+      },
+      {
+        "ruleId": "khaines_sacred_slaughterer"
+      },
+      {
+        "ruleId": "killing_blow"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_heavy_armour",
+      "magic_item_first_draich"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_lokhir_fellheart",
+    "isSpecialCharacter": true,
+    "name": "Lokhir Fellheart",
+    "baseCost": 235,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 6,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 7,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "daring_leap"
+      },
+      {
+        "ruleId": "merciless_slaver"
+      },
+      {
+        "ruleId": "show_no_weakness"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_heavy_armour",
+      "equipment_sea_dragon_cloak",
+      "magic_item_red_blades",
+      "magic_item_helm_of_the_kraken"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_shadowblade",
+    "isSpecialCharacter": true,
+    "name": "Shadowblade",
+    "baseCost": 245,
+    "troopType": "infantry",
+    "stats": {
+      "m": 6,
+      "ws": 10,
+      "bs": 10,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 10,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "a_killer_not_a_leader"
+      },
+      {
+        "ruleId": "hidden_dark_elves"
+      },
+      {
+        "ruleId": "immune_to_psychology"
+      },
+      {
+        "ruleId": "poisoned_attacks"
+      },
+      {
+        "ruleId": "dance_of_doom"
+      },
+      {
+        "ruleId": "master_of_disguise"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_additional_hand_weapon",
+      "equipment_throwing_weapon",
+      "upgrade_dark_elves_black_lotus",
+      "upgrade_dark_elves_dark_venom",
+      "upgrade_dark_elves_manbane",
+      "magic_item_heart_of_woe",
+      "magic_item_potion_of_diabolical_strength"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_hellebron",
+    "isSpecialCharacter": true,
+    "name": "Hellebron",
+    "baseCost": 310,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 7,
+      "bs": 7,
+      "s": 4,
+      "t": 3,
+      "w": 3,
+      "i": 9,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "frenzy"
+      },
+      {
+        "ruleId": "poisoned_attacks"
+      }
+    ],
+    "defaultSelectionIds": [
+      "upgrade_dark_elves_cry_of_war",
+      "upgrade_dark_elves_rune_of_khaine",
+      "upgrade_dark_elves_witchbrew",
+      "magic_item_deathsword_and_the_cursed_blade",
+      "magic_item_amulet_of_dark_fire"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_hellebron_mounts",
+      "dark_elves_mounted_manticore_upgrades"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_malus_darkblade",
+    "isSpecialCharacter": true,
+    "name": "Malus Darkblade",
+    "baseCost": 295,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 7,
+      "bs": 7,
+      "s": 4,
+      "t": 3,
+      "w": 3,
+      "i": 8,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "eternal_hatred"
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "tzarkan"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_heavy_armour",
+      "equipment_sea_dragon_cloak",
+      "magic_item_warpsword_of_khaine"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "mount",
+        "modelDefinitionId": "dark_elves_spite",
+        "role": "mount",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_spite",
+    "isSpecialCharacter": true,
+    "name": "Spite",
+    "baseCost": 0,
+    "troopType": "warBeast",
+    "stats": {
+      "m": 7,
+      "ws": 3,
+      "bs": 0,
+      "s": 4,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 3,
+      "ld": 4
+    },
+    "rules": [
+      {
+        "ruleId": "fear"
+      },
+      {
+        "ruleId": "thick_skinned"
+      },
+      {
+        "ruleId": "not_just_a_dumb_brute"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_morathi",
+    "isSpecialCharacter": true,
+    "name": "Morathi",
+    "baseCost": 375,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 5,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 3,
+      "i": 6,
+      "a": 3,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "murderous_prowess"
+      },
+      {
+        "ruleId": "hekartis_blessing"
+      },
+      {
+        "ruleId": "enchanting_beauty"
+      },
+      {
+        "ruleId": "the_first_sorceress"
+      },
+      {
+        "ruleId": "thousand_and_one_dark_blessings"
+      },
+      {
+        "ruleId": "morathi_magic"
+      }
+    ],
+    "defaultSelectionIds": [
+      "wizard_level_4",
+      "magic_item_heartrender_and_the_darksword"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_morathi_magic_lore"
+    ],
+    "defaultAttachments": [
+      {
+        "id": "mount",
+        "modelDefinitionId": "dark_elves_sulephet",
+        "role": "mount",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_sulephet",
+    "isSpecialCharacter": true,
+    "name": "Sulephet",
+    "baseCost": 0,
+    "troopType": "monstrousBeast",
+    "stats": {
+      "m": 8,
+      "ws": 4,
+      "bs": 0,
+      "s": 4,
+      "t": 4,
+      "w": 3,
+      "i": 4,
+      "a": 3,
+      "ld": 6
+    },
+    "rules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "stomp"
+      },
+      {
+        "ruleId": "impale_attack"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_malekith",
+    "isSpecialCharacter": true,
+    "name": "Malekith",
+    "baseCost": 510,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 8,
+      "bs": 7,
+      "s": 5,
+      "t": 4,
+      "w": 3,
+      "i": 8,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "absolute_power"
+      },
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "eternal_hatred"
+      },
+      {
+        "ruleId": "fear"
+      },
+      {
+        "ruleId": "immune_to_psychology"
+      },
+      {
+        "ruleId": "hekartis_blessing"
+      },
+      {
+        "ruleId": "murderous_prowess"
+      }
+    ],
+    "defaultSelectionIds": [
+      "wizard_level_4",
+      "magic_lore_dark_magic",
+      "magic_item_destroyer",
+      "magic_item_armour_of_midnight",
+      "magic_item_supreme_spellshield",
+      "magic_item_circlet_of_iron"
+    ],
+    "selectionGroupIds": [
+      "dark_elves_malekith_mounts"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dark_elves_seraphon",
+    "isSpecialCharacter": true,
+    "name": "Seraphon",
+    "baseCost": 300,
+    "troopType": "monster",
+    "stats": {
+      "m": 6,
+      "ws": 7,
+      "bs": 0,
+      "s": 6,
+      "t": 6,
+      "w": 6,
+      "i": 3,
+      "a": 6,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      },
+      {
+        "ruleId": "noxious_breath"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "High Elves"
+        }
+      },
+      {
+        "ruleId": "scaly_skin",
+        "parameters": {
+          "value": "3+"
+        }
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  }
+]

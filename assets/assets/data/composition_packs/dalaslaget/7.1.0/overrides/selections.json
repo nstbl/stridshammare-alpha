@@ -1,0 +1,25 @@
+[
+  {
+    "id": "magic_item_standard_of_discipline",
+    "replace": {
+      "summary": "+1 Leadership, up to 9.",
+      "description": "Models in the unit gain +1 Leadership, to a maximum of 9. Models already at Leadership 9 or higher retain their Leadership.",
+      "effects": [
+        {
+          "type": "modifyCharacteristic",
+          "characteristic": "ld",
+          "modifier": 1,
+          "maximumResult": 9,
+          "target": "unitModels"
+        },
+        {
+          "type": "addRule",
+          "rule": {
+            "ruleId": "dalaslaget_standard_of_discipline"
+          },
+          "target": "unitModels"
+        }
+      ]
+    }
+  }
+]

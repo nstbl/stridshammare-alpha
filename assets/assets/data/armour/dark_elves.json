@@ -1,0 +1,82 @@
+[
+  {
+    "id": "sea_dragon_cloak",
+    "name": "Sea Dragon Cloak",
+    "type": "other",
+    "summary": "Grants Scaly Skin (5+).",
+    "description": "The cloak grants the bearer a natural 5+ armour save through Scaly Skin, which can combine with other armour.",
+    "rules": [
+      {
+        "ruleId": "scaly_skin",
+        "parameters": {
+          "value": "5+"
+        }
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "armour_of_grief",
+    "name": "The Armour of Grief",
+    "type": "bodyArmour",
+    "armourSave": 5,
+    "summary": "5+ Armour save; retaliates against successful melee hits.",
+    "description": "Whenever a model successfully hits Kouran in melee, that attacker takes a Strength 5 hit in return.",
+    "source": "Dark Elves"
+  },
+  {
+    "id": "helm_of_the_kraken",
+    "name": "Helm of the Kraken",
+    "type": "other",
+    "armourModifier": 1,
+    "summary": "+1 Armour save, Regeneration and Terror.",
+    "rules": [
+      {
+        "ruleId": "regeneration",
+        "parameters": {
+          "value": "4+"
+        }
+      },
+      {
+        "ruleId": "terror"
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "armour_of_midnight",
+    "name": "Armour of Midnight",
+    "type": "bodyArmour",
+    "armourSave": 5,
+    "summary": "5+ Armour save and 2++ Ward save against non-magical attacks.",
+    "description": "Provides a 5+ armour save and a 2++ ward against non-magical attacks. An unsaved wound inflicted by an attack with Killing Blow or Multiple Wounds causes only one wound to Malekith.",
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "2++",
+          "against": "non-magical attacks"
+        }
+      }
+    ],
+    "source": "Dark Elves"
+  },
+  {
+    "id": "supreme_spellshield",
+    "name": "Supreme Spellshield",
+    "type": "shield",
+    "armourModifier": 1,
+    "allowsParry": false,
+    "summary": "Shield; Magic Resistance (2); retaliates against dispelled spells.",
+    "description": "The shield improves armour by one and grants Magic Resistance (2). If Malekith successfully dispels an enemy spell aimed at him, the caster's unit suffers D6 magical hits at Strength 6.",
+    "rules": [
+      {
+        "ruleId": "magic_resistance",
+        "parameters": {
+          "value": "2"
+        }
+      }
+    ],
+    "source": "Dark Elves"
+  }
+]

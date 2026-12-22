@@ -1,0 +1,767 @@
+[
+  {
+    "id": "high_elves_frostheart_phoenix_first",
+    "name": "First Frostheart Phoenix (including Ashtari)",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "high_elves_frostheart_phoenix",
+        "high_elves_ashtari"
+      ],
+      "modelLocations": [
+        "direct",
+        "attachment"
+      ],
+      "attachmentRoles": [
+        "mount"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 1,
+      "through": 1
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "high_elves_frostheart_phoenix_after_first",
+    "name": "Additional Frostheart Phoenixes (including Ashtari)",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "high_elves_frostheart_phoenix",
+        "high_elves_ashtari"
+      ],
+      "modelLocations": [
+        "direct",
+        "attachment"
+      ],
+      "attachmentRoles": [
+        "mount"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 2
+    },
+    "effect": {
+      "type": "score",
+      "value": -2
+    }
+  },
+  {
+    "id": "high_elves_ellyrian_reavers_after_third",
+    "name": "Additional Ellyrian Reaver units",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_ellyrian_reavers"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 4
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "high_elves_eagle_claw_bolt_thrower_after_second",
+    "name": "Additional Eagle Claw Bolt Throwers",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_eagle_claw_bolt_thrower"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 3
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "high_elves_white_lions_large_each",
+    "name": "White Lions: 20 or more models",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_white_lions"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "gte",
+      "value": 20
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "high_elves_great_eagles_single_army_threshold_once",
+    "name": "Two or more single Great Eagle units",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "unit",
+        "definitionIds": [
+          "high_elves_great_eagles"
+        ]
+      },
+      "operator": "gte",
+      "value": 2,
+      "condition": {
+        "type": "unitSize",
+        "operator": "eq",
+        "value": 1
+      }
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "high_elves_archmage_with_dragon_each",
+    "name": "Archmage on Dragon",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_archmage"
+      ]
+    },
+    "condition": {
+      "type": "count",
+      "scope": "target",
+      "target": {
+        "type": "model",
+        "definitionIds": [
+          "high_elves_sun_dragon",
+          "high_elves_moon_dragon",
+          "high_elves_star_dragon"
+        ],
+        "modelLocations": [
+          "attachment"
+        ],
+        "attachmentRoles": [
+          "mount"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "high_elves_dragon_mage_each",
+    "name": "Dragon Mage",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_dragon_mage"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "high_elves_lothern_sea_guard_large_each",
+    "name": "Lothern Sea Guard: 20 or more models",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_lothern_sea_guard"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "gte",
+      "value": 20
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "high_elves_tiranoc_chariots_large_each",
+    "name": "Tiranoc Chariot units of two or more models",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_tiranoc_chariots"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "gte",
+      "value": 2
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "high_elves_skycutter_direct_each",
+    "name": "Recruited Skycutter Chariot",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "high_elves_skycutter"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "high_elves_flamespyre_phoenix_each",
+    "name": "Flamespyre Phoenix",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "high_elves_flamespyre_phoenix"
+      ],
+      "modelLocations": [
+        "direct",
+        "attachment"
+      ],
+      "attachmentRoles": [
+        "mount"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "high_elves_great_eagles_large_each",
+    "name": "Great Eagle units of three or more models",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_great_eagles"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "gte",
+      "value": 3
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "high_elves_characters_with_steed_and_dragon_armour_after_second",
+    "name": "Additional characters on Elven Steeds with Dragon Armour",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "unitCategory",
+              "value": "lord"
+            },
+            {
+              "type": "unitCategory",
+              "value": "hero"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "scope": "target",
+          "target": {
+            "type": "model",
+            "definitionIds": [
+              "high_elves_elven_steed",
+              "high_elves_ithilmar_barded_elven_steed",
+              "high_elves_malhandir"
+            ],
+            "modelLocations": [
+              "attachment"
+            ],
+            "attachmentRoles": [
+              "mount"
+            ]
+          },
+          "operator": "gte",
+          "value": 1
+        },
+        {
+          "type": "count",
+          "scope": "target",
+          "target": {
+            "type": "selection",
+            "definitionIds": [
+              "equipment_dragon_armour",
+              "magic_item_dragon_armour_of_aenarion"
+            ]
+          },
+          "operator": "gte",
+          "value": 1
+        }
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 3
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "high_elves_book_of_hoeth_each",
+    "name": "Book of Hoeth",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "magic_item_book_of_hoeth"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "high_elves_banner_of_the_world_dragon_each",
+    "name": "Banner of the World Dragon",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "magic_item_banner_of_the_world_dragon"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1,
+      "overrides": [
+        {
+          "condition": {
+            "type": "bearerRole",
+            "value": "standard_bearer"
+          },
+          "value": -3
+        }
+      ]
+    }
+  },
+  {
+    "id": "high_elves_banner_of_the_world_dragon_with_dragons_each",
+    "name": "Banner of the World Dragon with Dragons",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "magic_item_banner_of_the_world_dragon"
+      ]
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model",
+        "definitionIds": [
+          "high_elves_sun_dragon",
+          "high_elves_moon_dragon",
+          "high_elves_star_dragon"
+        ],
+        "modelLocations": [
+          "direct",
+          "attachment"
+        ],
+        "attachmentRoles": [
+          "mount"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "high_elves_characters_with_chariot_each",
+    "name": "Character on Chariot",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "unitCategory",
+              "value": "lord"
+            },
+            {
+              "type": "unitCategory",
+              "value": "hero"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "scope": "target",
+          "target": {
+            "type": "model",
+            "definitionIds": [
+              "high_elves_tiranoc_chariot",
+              "high_elves_lion_chariot",
+              "high_elves_skycutter"
+            ],
+            "modelLocations": [
+              "attachment"
+            ],
+            "attachmentRoles": [
+              "mount"
+            ]
+          },
+          "operator": "gte",
+          "value": 1
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "high_elves_characters_with_moon_dragon_each",
+    "name": "Character on Moon Dragon",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "unitCategory",
+              "value": "lord"
+            },
+            {
+              "type": "unitCategory",
+              "value": "hero"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "scope": "target",
+          "target": {
+            "type": "model",
+            "definitionIds": [
+              "high_elves_moon_dragon"
+            ],
+            "modelLocations": [
+              "attachment"
+            ],
+            "attachmentRoles": [
+              "mount"
+            ]
+          },
+          "operator": "gte",
+          "value": 1
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "high_elves_teclis_each",
+    "name": "Teclis",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_teclis"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -3
+    }
+  },
+  {
+    "id": "high_elves_alarielle_each",
+    "name": "Alarielle the Radiant",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_alarielle"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -3
+    }
+  },
+  {
+    "id": "high_elves_caradryan_with_ashtari_each",
+    "name": "Caradryan on Ashtari",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_caradryan"
+      ]
+    },
+    "condition": {
+      "type": "count",
+      "scope": "target",
+      "target": {
+        "type": "model",
+        "definitionIds": [
+          "high_elves_ashtari"
+        ],
+        "modelLocations": [
+          "attachment"
+        ],
+        "attachmentRoles": [
+          "mount"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "high_elves_tyrion_each",
+    "name": "Tyrion",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_tyrion"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "high_elves_alith_anar_each",
+    "name": "Alith Anar",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_alith_anar"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "high_elves_eltharion_with_stormwing_each",
+    "name": "Eltharion on Stormwing",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_eltharion"
+      ]
+    },
+    "condition": {
+      "type": "count",
+      "scope": "target",
+      "target": {
+        "type": "model",
+        "definitionIds": [
+          "high_elves_stormwing"
+        ],
+        "modelLocations": [
+          "attachment"
+        ],
+        "attachmentRoles": [
+          "mount"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  }
+]

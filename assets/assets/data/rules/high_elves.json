@@ -1,0 +1,308 @@
+[
+  {
+    "id": "martial_prowess",
+    "name": "Martial Prowess",
+    "summary": "Fight and shoot in an additional rank.",
+    "description": "Models with this special rule can make supporting attacks from one additional rank and shoot from one additional rank.",
+    "source": "High Elves"
+  },
+  {
+    "id": "valour_of_ages",
+    "name": "Valour of Ages",
+    "summary": "Re-roll certain failed Leadership tests against Dark Elves.",
+    "description": "When fighting against Dark Elves, models with this special rule re-roll failed Panic, Fear and Terror tests.",
+    "source": "High Elves"
+  },
+  {
+    "id": "blessings_of_asuryan",
+    "name": "Blessings of Asuryan",
+    "summary": "Grants a 6++ Ward save and Immunity to Psychology to the joined unit.",
+    "description": "A unit joined by an Anointed of Asuryan gains a 6++ Ward save and the Immune to Psychology special rule while he remains with the unit.",
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "6++"
+        },
+        "scope": "joinedUnit"
+      },
+      {
+        "ruleId": "immune_to_psychology",
+        "scope": "joinedUnit"
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "witness_to_destiny",
+    "name": "Witness to Destiny",
+    "summary": "4++ Ward save.",
+    "description": "Models with this special rule have a 4++ Ward save.",
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "4++"
+        }
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "blizzard_aura",
+    "name": "Blizzard Aura",
+    "summary": "Enemies in base contact suffer -1 Strength and Always Strikes Last.",
+    "description": "Enemy units in base contact with a Frostheart Phoenix suffer a -1 penalty to Strength and gain Always Strikes Last.",
+    "source": "High Elves"
+  },
+  {
+    "id": "lion_cloak",
+    "name": "Lion Cloak",
+    "summary": "+2 Armour save against non-magical shooting attacks.",
+    "description": "The wearer's Armour save is improved by two against non-magical shooting attacks.",
+    "source": "High Elves"
+  },
+  {
+    "id": "deflect_shots",
+    "name": "Deflect Shots",
+    "summary": "6++ Ward save against non-magical shooting attacks.",
+    "description": "Models with this special rule have a 6++ Ward save against non-magical shooting attacks that do not use a template.",
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "6++",
+          "against": "Non-magical shooting attacks that do not use a template"
+        }
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "merwyrm_parry",
+    "name": "Merwyrm Parry",
+    "summary": "4++ Parry save, including when using a magical weapon.",
+    "description": "The bearer receives a 4++ Parry save even when using a magical weapon, provided the weapon does not require two hands. All other normal restrictions on Parry saves apply.",
+    "source": "High Elves",
+    "grantedRules": [
+      {
+        "ruleId": "parry",
+        "parameters": {
+          "value": "4++",
+          "weaponRequirement": "oneHanded"
+        }
+      }
+    ]
+  },
+  {
+    "id": "arrows_of_isha",
+    "name": "Arrows of Isha",
+    "summary": "Magical shooting attacks with an additional armour save penalty against Forces of Destruction.",
+    "description": "Shooting attacks made with this weapon are magical. Wounds inflicted against models belonging to the Forces of Destruction impose an additional -1 modifier to armour saves.",
+    "source": "High Elves"
+  },
+  {
+    "id": "attuned_to_magic",
+    "name": "Attuned to Magic",
+    "summary": "5++ Ward save, magical close combat attacks and fluctuating abilities.",
+    "description": "The model has a 5++ Ward save and makes magical close combat attacks. In its controlling player's Magic phase, the highest Winds of Magic die determines a temporary effect: 1: Ward save becomes 6++; 2: -1 Strength; 3: +1 Initiative; 4: +1 Attack; 5: +1 Strength; 6: Ward save becomes 4++. The effect expires at the beginning of that player's next Magic phase.",
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "5++"
+        }
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "wake_of_fire",
+    "name": "Wake of Fire",
+    "summary": "Inflicts Flaming Attacks on an enemy unit flown over.",
+    "description": "During Remaining Moves, select one unengaged enemy unit that the Phoenix passed over. Resolve D6 Strength 4 Flaming hits against that unit, with D3 extra hits for every rank beyond its first.",
+    "source": "High Elves"
+  },
+  {
+    "id": "phoenix_reborn",
+    "name": "Phoenix Reborn",
+    "summary": "A slain Phoenix may return to battle, potentially resurrecting its rider.",
+    "description": "Mark the Phoenix's position when it dies. At each turn's end, roll D6 for its marker. On 1-2, remove the marker permanently. On 3-5, resolve Strength 4 Flaming hits against models beneath a large round template centred on the marker and retain it. On 6+, return the Phoenix with D3+2 Wounds, within 6 inches of the marker and at least 1 inch from other units. If placement is impossible, resolve the 3-5 result instead. A rider alive when the Phoenix died is removed with it and grants +1 to the roll. Successful resurrection also restores that rider to full starting Wounds. Previously slain riders cannot return. Remaining markers count as casualties at the end of the battle.",
+    "source": "High Elves"
+  },
+  {
+    "id": "swooping_strike",
+    "name": "Swooping Strike",
+    "source": "High Elves",
+    "summary": "+1 Strength when charging.",
+    "description": "The model gains +1 Strength during a turn in which it charges."
+  },
+  {
+    "id": "lileaths_blessing",
+    "name": "Lileath's Blessing",
+    "summary": "+1 to casting attempts using High Magic.",
+    "description": "A Wizard with this special rule adds +1 to casting attempts when using spells from the Lore of High Magic.",
+    "source": "High Elves"
+  },
+  {
+    "id": "loremaster_of_hoeth",
+    "name": "Loremaster of Hoeth",
+    "summary": "Knows the signature spells of all eight Battle Magic lores.",
+    "description": "A Loremaster of Hoeth is a Level 2 Wizard who knows the signature spells from the Lores of Fire, Beasts, Metal, Light, Life, Heavens, Shadow and Death instead of generating spells normally.",
+    "source": "High Elves"
+  },
+  {
+    "id": "naval_discipline",
+    "name": "Naval Discipline",
+    "summary": "Allows a joined unit to attempt a combat reform after being charged.",
+    "description": "A unit containing a Lothern Sea Helm may attempt a combat reform after the enemy has completed its charge moves, before close combat is resolved. The unit must pass the required Leadership test and follow the restrictions for combat reforms. This ability cannot be used if the unit has made a Stand and Shoot charge reaction.",
+    "source": "High Elves"
+  },
+  {
+    "id": "windrider",
+    "name": "Windrider",
+    "summary": "Grants a 4++ Ward save against shooting attacks when mounted on a Lothern Skycutter.",
+    "description": "A Lothern Sea Helm mounted on a Lothern Skycutter benefits from a 4++ Ward save against shooting attacks. The protection also applies to his Skycutter.",
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "4++",
+          "against": "shooting attacks"
+        }
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "quicksilver_shot",
+    "name": "Quicksilver Shot",
+    "summary": "Grants Quick to Fire to a joined unit of Sisters of Avelorn.",
+    "description": "A unit of Sisters of Avelorn joined by a Handmaiden of the Everqueen gains the Quick to Fire special rule while she remains with the unit.",
+    "source": "High Elves"
+  },
+  {
+    "id": "defender_of_ulthuan",
+    "name": "The Defender of Ulthuan",
+    "summary": "18-inch Inspiring Presence when appointed General.",
+    "description": "When Tyrion is appointed as the army's General, the range of his Inspiring Presence is increased to 18 inches.",
+    "source": "High Elves"
+  },
+  {
+    "id": "teclis_magic",
+    "name": "Teclis (Magic)",
+    "summary": "Knows all High Magic spells or one chosen spell from each of the eight Battle Magic lores.",
+    "description": "Teclis is naturally a Level 4 Wizard. Instead of generating spells normally, he either knows every spell from High Magic or selects one spell from each of the eight Battle Magic lores.",
+    "source": "High Elves"
+  },
+  {
+    "id": "boon_of_isha",
+    "name": "Boon of Isha",
+    "summary": "Magical Attacks and immunity to Fear and Terror for Alarielle and her unit.",
+    "description": "Alarielle and the models in her unit make magical attacks and are immune to Fear and Terror.",
+    "grantedRules": [
+      {
+        "ruleId": "magical_attacks"
+      },
+      {
+        "ruleId": "immune_to_fear"
+      },
+      {
+        "ruleId": "immune_to_terror"
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "chaos_bane",
+    "name": "Chaos Bane",
+    "summary": "Damages nearby Daemonic units but penalizes Alarielle's casting attempts.",
+    "description": "Before determining the Winds of Magic in each of Alarielle's Magic phases, every Daemonic unit within 12 inches takes D6 Strength 4 hits, allocated as shooting hits. If any Daemonic model is within that distance, Alarielle also suffers a D3 penalty to her casting attempts.",
+    "source": "High Elves"
+  },
+  {
+    "id": "touch_of_the_everqueen",
+    "name": "Touch of the Everqueen",
+    "summary": "Heroic Killing Blow against the Forces of Destruction.",
+    "description": "Alarielle gains Heroic Killing Blow for melee attacks directed against models belonging to the Forces of Destruction.",
+    "grantedRules": [
+      {
+        "ruleId": "heroic_killing_blow",
+        "parameters": {
+          "target": "Forces of Destruction"
+        }
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "heirloom_magic_items",
+    "name": "Heirloom Magic Items",
+    "summary": "Unlocks the Horn of Isha and Banner of Avelorn.",
+    "description": "Including Alarielle the Radiant in an army permits eligible models to purchase the Horn of Isha and Banner of Avelorn according to their respective army list restrictions.",
+    "source": "High Elves"
+  },
+  {
+    "id": "alarielle_magic",
+    "name": "Alarielle the Radiant (Magic)",
+    "summary": "May combine spells from High Magic, Light and Life.",
+    "description": "Alarielle is a Level 4 Wizard who may distribute her spells among High Magic, the Lore of Light and the Lore of Life in any combination. The allocation must be declared before generating her spells.",
+    "source": "High Elves"
+  },
+  {
+    "id": "blood_oath",
+    "name": "Blood Oath",
+    "summary": "+1 To Hit in close combat against Grom the Paunch.",
+    "description": "Eltharion receives a +1 modifier to his close combat To Hit rolls against Grom the Paunch of Misty Mountain.",
+    "source": "High Elves"
+  },
+  {
+    "id": "moonbow",
+    "name": "The Moonbow",
+    "summary": "Bolt thrower that can fire after moving. Casualties inflicted on Dark Elves reduce their Leadership by 1.",
+    "description": "The Moonbow follows the rules for bolt throwers, including rank penetration. Alith Anar may fire it after moving, but not after marching. A Dark Elf unit that suffers at least one casualty from the Moonbow receives a -1 Leadership modifier for the remainder of the phase.",
+    "source": "High Elves"
+  },
+  {
+    "id": "stone_of_midnight",
+    "name": "Stone of Midnight",
+    "summary": "-1 To Hit for enemy shooting against Alith Anar and his unit.",
+    "description": "Enemy shooting attacks targeting Alith Anar or a unit he has joined suffer a -1 modifier to their To Hit rolls.",
+    "source": "High Elves"
+  },
+  {
+    "id": "shadow_crown",
+    "name": "The Shadow Crown",
+    "summary": "Grants Swiftstride to Alith Anar and his unit.",
+    "description": "Alith Anar has the Swiftstride special rule. A unit he has joined also benefits from Swiftstride.",
+    "source": "High Elves"
+  },
+  {
+    "id": "mark_of_asuryan",
+    "name": "Mark of Asuryan",
+    "summary": "Inflicts D3 wounds without Armour saves when slain in close combat.",
+    "description": "When Caradryan dies in melee, his killer's unit immediately takes D3 wounds that bypass Armour saves. Allocate these as shooting wounds and include them in combat resolution. During a challenge, allocate them exclusively to his opponent, with excess wounds contributing to overkill.",
+    "source": "High Elves"
+  },
+  {
+    "id": "pelt_of_charandis",
+    "name": "Pelt of Charandis",
+    "summary": "+1 Armour save in close combat, +2 against non-magical shooting and protection against poison.",
+    "description": "Improves Korhil's Armour save by one against close combat attacks and by two against non-magical shooting attacks. Poisoned Attacks against Korhil cannot wound automatically and must instead roll To Wound.",
+    "source": "High Elves"
+  },
+  {
+    "id": "reckless",
+    "name": "Reckless",
+    "summary": "+2 to Lore of Fire casting attempts. No dispelling bonuses.",
+    "description": "The Dragon Mage receives a cumulative +2 modifier when casting spells from the Lore of Fire, but cannot benefit from modifiers that improve his dispelling attempts.",
+    "source": "High Elves"
+  },
+  {
+    "id": "warrior_mage",
+    "name": "Warrior Mage",
+    "summary": "Always generates Flaming Sword of Rhuin as his first spell.",
+    "description": "When generating spells before battle, the Dragon Mage automatically receives Flaming Sword of Rhuin as his first spell instead of the randomly determined result.",
+    "source": "High Elves"
+  }
+]

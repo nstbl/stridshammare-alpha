@@ -1,0 +1,47 @@
+[
+  {
+    "id": "relentless",
+    "replace": {
+      "summary": "A wholly Relentless unit may march up to three times Movement, except flyers.",
+      "description": "Units in which every model possesses Relentless can march without the enemy-proximity Leadership test and may march up to three times their Movement characteristic. Flying units do not receive the increased march distance.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 15
+    }
+  },
+  {
+    "id": "shieldbearers",
+    "replace": {
+      "summary": "+2 Wounds and +2 armour contribution; separate bearer attacks.",
+      "description": "A Dwarf Lord or Thane with Shieldbearers forms one infantry model with the bearers. Add two Wounds and improve the character’s armour save by two, capped at 1+. The character remains eligible for Look Out Sir! The bearers attack with their own characteristics and hand weapons, cannot be targeted independently and are removed with the character. Use the character’s Weapon Skill when attacks are directed at the combined model in combat.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 15
+    }
+  },
+  {
+    "id": "anvil_of_doom",
+    "replace": {
+      "summary": "Combined war machine; +2 Wounds and separate guard attacks. Not automatically destroyed by characteristic tests.",
+      "description": "The Runelord, Anvil and guards are a single war machine and cannot separate. Use the appropriate characteristics for each profile’s attacks; use the Runelord’s Weapon Skill against the combined model in combat. The guards are not separately targetable, have no independent Toughness or Wounds, and are removed with the Runelord. The combined model is not automatically destroyed merely because it must take a characteristic test.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 15
+    }
+  },
+  {
+    "id": "strike_the_runes",
+    "replace": {
+      "summary": "Three innate bound spells; repeat after successful casting without a miscast.",
+      "description": "In its own Magic phase the stationary Anvil can attempt to cast each of its three innate bound spells. A spell may be attempted again if the previous attempt was successfully cast, including if subsequently dispelled, and did not miscast. Pivoting before casting is permitted; measure ranges from the Anvil.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 15
+    }
+  },
+  {
+    "id": "throne_of_power",
+    "replace": {
+      "summary": "Combined infantry model; 4++ ward and Inspiring Presence of 18 inches.",
+      "description": "Thorgrim and the thronebearers follow the Shieldbearers rules except where specified. The four additional Wounds are included in Thorgrim’s profile; improve his armour save by two and grant a 4++ ward. His Inspiring Presence reaches 18 inches. He may benefit from Look Out Sir! rolls. The thronebearers attack with their own characteristics and cannot be targeted independently.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 15
+    }
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "lore_of_fire",
+    "name": "Lore of Fire",
+    "signatureSpellIds": [
+      "fireball"
+    ],
+    "source": "Rulebook"
+  },
+  {
+    "id": "lore_of_beasts",
+    "name": "Lore of Beasts",
+    "source": "Rulebook"
+  },
+  {
+    "id": "lore_of_metal",
+    "name": "Lore of Metal",
+    "source": "Rulebook"
+  },
+  {
+    "id": "lore_of_light",
+    "name": "Lore of Light",
+    "source": "Rulebook"
+  },
+  {
+    "id": "lore_of_life",
+    "name": "Lore of Life",
+    "source": "Rulebook"
+  },
+  {
+    "id": "lore_of_heavens",
+    "name": "Lore of Heavens",
+    "source": "Rulebook"
+  },
+  {
+    "id": "lore_of_shadow",
+    "name": "Lore of Shadow",
+    "source": "Rulebook"
+  },
+  {
+    "id": "lore_of_death",
+    "name": "Lore of Death",
+    "source": "Rulebook"
+  }
+]

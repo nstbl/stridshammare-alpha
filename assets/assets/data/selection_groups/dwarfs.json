@@ -1,0 +1,4622 @@
+[
+  {
+    "id": "dwarfs_veteran_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "veteran",
+        "selectionId": "command_dwarfs_veteran",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_longbeards_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "old_guard",
+        "selectionId": "command_dwarfs_old_guard",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_infantry_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 1,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "great_weapon",
+        "selectionId": "equipment_great_weapon",
+        "cost": 2,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_thunderers_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 1,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_thunderer_veteran_equipment",
+    "name": "Veteran Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "eligibility": {
+      "requiredRoles": [
+        "champion"
+      ]
+    },
+    "options": [
+      {
+        "id": "brace_of_dwarf_pistols",
+        "selectionId": "equipment_dwarfs_thunderer_pistols_replacement",
+        "cost": 0,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_hammerers_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "keeper_of_the_gate",
+        "selectionId": "command_dwarfs_keeper_of_the_gate",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_ironbreakers_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "ironbeard",
+        "selectionId": "command_dwarfs_ironbeard",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_miners_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "prospector",
+        "selectionId": "command_dwarfs_prospector",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_hammerers_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 1,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_ironbeard_equipment",
+    "name": "Ironbeard Equipment",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "eligibility": {
+      "requiredRoles": [
+        "champion"
+      ]
+    },
+    "options": [
+      {
+        "id": "brace_of_drakefire_pistols",
+        "selectionId": "equipment_dwarfs_ironbeard_pistols_replacement",
+        "cost": 0,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "cinderblast_bombs",
+        "selectionId": "equipment_cinderblast_bombs",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_miners_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "blasting_charges",
+        "selectionId": "equipment_blasting_charges",
+        "cost": 2,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_prospector_equipment",
+    "name": "Prospector Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "eligibility": {
+      "requiredRoles": [
+        "champion"
+      ]
+    },
+    "options": [
+      {
+        "id": "steam_drill",
+        "selectionId": "equipment_dwarfs_prospector_steam_drill_replacement",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_slayers_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "giant_slayer",
+        "selectionId": "command_dwarfs_giant_slayer",
+        "cost": 12,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_gyrocopter_weapon",
+    "name": "Weapon",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "brimstone_gun",
+        "selectionId": "equipment_dwarfs_brimstone_gun_replacement",
+        "cost": 0,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_gyrocopter_vanguard",
+    "name": "Vanguard Deployment",
+    "description": "Up to half of recruited Gyrocopters may take Vanguard, rounding up.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "maxUnitsPerArmyShare": {
+      "numerator": 1,
+      "denominator": 2
+    },
+    "options": [
+      {
+        "id": "vanguard",
+        "selectionId": "upgrade_dwarfs_gyrocopter_vanguard",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_irondrakes_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "ironwarden",
+        "selectionId": "command_dwarfs_ironwarden",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_ironwarden_weapon",
+    "name": "Ironwarden Weapon",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiredRoles": [
+        "champion"
+      ]
+    },
+    "options": [
+      {
+        "id": "brace_of_drakefire_pistols",
+        "selectionId": "equipment_dwarfs_ironwarden_pistols_replacement",
+        "cost": 0,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "trollhammer_torpedo",
+        "selectionId": "equipment_dwarfs_ironwarden_torpedo_replacement",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_ironwarden_equipment",
+    "name": "Ironwarden Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "eligibility": {
+      "requiredRoles": [
+        "champion"
+      ]
+    },
+    "options": [
+      {
+        "id": "cinderblast_bombs",
+        "selectionId": "equipment_cinderblast_bombs",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_rangers_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "ol_deadeye",
+        "selectionId": "command_dwarfs_ol_deadeye",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_rangers_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 1,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_hammerers_runic_standard",
+    "name": "Runic Standard",
+    "maxPoints": 75,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "eligibility": {
+      "requiredRoles": [
+        "standard_bearer"
+      ],
+      "requiredSelectionIds": [
+        "command_standard_bearer"
+      ]
+    },
+    "removeOnMissingRequiredSelections": true,
+    "options": [
+      {
+        "id": "rune_of_sanctuary",
+        "selectionId": "dwarfs_rune_of_sanctuary",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_battle",
+        "selectionId": "dwarfs_rune_of_battle",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 70,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_stoicism",
+        "selectionId": "dwarfs_rune_of_stoicism",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_groth_one_eye",
+        "selectionId": "dwarfs_master_rune_of_groth_one_eye",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_stromni_redbeard",
+        "selectionId": "dwarfs_master_rune_of_stromni_redbeard",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_valaya",
+        "selectionId": "dwarfs_master_rune_of_valaya",
+        "cost": 65,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_slowness",
+        "selectionId": "dwarfs_rune_of_slowness",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 80
+        }
+      },
+      {
+        "id": "strollaz_rune",
+        "selectionId": "dwarfs_strollaz_rune",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "ancestor_rune",
+        "selectionId": "dwarfs_ancestor_rune",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_courage",
+        "selectionId": "dwarfs_rune_of_courage",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_grudge_thrower_engineering_runes",
+    "name": "Engineering Runes",
+    "options": [
+      {
+        "id": "rune_of_burning",
+        "selectionId": "dwarfs_rune_of_burning",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "grudge_thrower"
+        ]
+      },
+      {
+        "id": "rune_of_penetrating",
+        "selectionId": "dwarfs_rune_of_penetrating",
+        "cost": 40,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50
+        },
+        "targetModelSlotIds": [
+          "grudge_thrower"
+        ]
+      },
+      {
+        "id": "master_rune_of_disguise",
+        "selectionId": "dwarfs_master_rune_of_disguise",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "grudge_thrower"
+        ]
+      },
+      {
+        "id": "master_rune_of_immolation",
+        "selectionId": "dwarfs_master_rune_of_immolation",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "grudge_thrower"
+        ]
+      },
+      {
+        "id": "rune_of_accuracy",
+        "selectionId": "dwarfs_rune_of_accuracy",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "grudge_thrower"
+        ]
+      },
+      {
+        "id": "rune_of_forging",
+        "selectionId": "dwarfs_rune_of_forging",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "grudge_thrower"
+        ]
+      },
+      {
+        "id": "stalwart_rune",
+        "selectionId": "dwarfs_stalwart_rune",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "grudge_thrower"
+        ]
+      }
+    ],
+    "maxPoints": 100
+  },
+  {
+    "id": "dwarfs_longbeards_runic_standard",
+    "name": "Runic Standard",
+    "maxPoints": 50,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "eligibility": {
+      "requiredRoles": [
+        "standard_bearer"
+      ],
+      "requiredSelectionIds": [
+        "command_standard_bearer"
+      ]
+    },
+    "removeOnMissingRequiredSelections": true,
+    "options": [
+      {
+        "id": "rune_of_sanctuary",
+        "selectionId": "dwarfs_rune_of_sanctuary",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_battle",
+        "selectionId": "dwarfs_rune_of_battle",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 70,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_stoicism",
+        "selectionId": "dwarfs_rune_of_stoicism",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_groth_one_eye",
+        "selectionId": "dwarfs_master_rune_of_groth_one_eye",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_stromni_redbeard",
+        "selectionId": "dwarfs_master_rune_of_stromni_redbeard",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_valaya",
+        "selectionId": "dwarfs_master_rune_of_valaya",
+        "cost": 65,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_slowness",
+        "selectionId": "dwarfs_rune_of_slowness",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 80
+        }
+      },
+      {
+        "id": "strollaz_rune",
+        "selectionId": "dwarfs_strollaz_rune",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "ancestor_rune",
+        "selectionId": "dwarfs_ancestor_rune",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_courage",
+        "selectionId": "dwarfs_rune_of_courage",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_thane_armament",
+    "name": "Armament",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "great_weapon",
+        "selectionId": "equipment_great_weapon",
+        "cost": 6,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "dwarf_crossbow",
+        "selectionId": "equipment_dwarf_crossbow",
+        "cost": 12,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "dwarf_handgun",
+        "selectionId": "equipment_dwarf_handgun",
+        "cost": 12,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_thane_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 3,
+    "replaceOnSelection": false,
+    "options": [
+      {
+        "id": "dwarf_pistol",
+        "selectionId": "equipment_dwarf_pistol",
+        "cost": 6,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 3,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "oath_stone",
+        "selectionId": "equipment_dwarfs_oath_stone",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_runesmith_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "replaceOnSelection": false,
+    "options": [
+      {
+        "id": "great_weapon",
+        "selectionId": "equipment_great_weapon",
+        "cost": 6,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 3,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_thane_runic_items",
+    "name": "Ancestral Heirlooms and Runes",
+    "description": "One shared allowance for ancestral heirlooms and runic weapons, armour and talismans.",
+    "minSelections": 0,
+    "maxPoints": 75,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "master_rune_of_skalf_blackhammer",
+        "selectionId": "dwarfs_master_rune_of_skalf_blackhammer",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_smiting",
+        "selectionId": "dwarfs_master_rune_of_smiting",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_alaric_the_mad",
+        "selectionId": "dwarfs_master_rune_of_alaric_the_mad",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_breaking",
+        "selectionId": "dwarfs_master_rune_of_breaking",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_dragon_slaying",
+        "selectionId": "dwarfs_master_rune_of_dragon_slaying",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_flight",
+        "selectionId": "dwarfs_master_rune_of_flight",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "grudge_rune",
+        "selectionId": "dwarfs_grudge_rune",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_snorri_spangelhelm",
+        "selectionId": "dwarfs_master_rune_of_snorri_spangelhelm",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_swiftness",
+        "selectionId": "dwarfs_master_rune_of_swiftness",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_daemon_slaying",
+        "selectionId": "dwarfs_rune_of_daemon_slaying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_fury",
+        "selectionId": "dwarfs_rune_of_fury",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60,
+          "3": 100
+        }
+      },
+      {
+        "id": "rune_of_might",
+        "selectionId": "dwarfs_rune_of_might",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60
+        }
+      },
+      {
+        "id": "rune_of_parrying",
+        "selectionId": "dwarfs_rune_of_parrying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_dismay",
+        "selectionId": "dwarfs_rune_of_dismay",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 80
+        }
+      },
+      {
+        "id": "rune_of_cleaving",
+        "selectionId": "dwarfs_rune_of_cleaving",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_fire",
+        "selectionId": "dwarfs_rune_of_fire",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_striking",
+        "selectionId": "dwarfs_rune_of_striking",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_speed",
+        "selectionId": "dwarfs_rune_of_speed",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_adamant",
+        "selectionId": "dwarfs_master_rune_of_adamant",
+        "cost": 100,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_fortitude",
+        "selectionId": "dwarfs_rune_of_fortitude",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 75
+        }
+      },
+      {
+        "id": "master_rune_of_gromril",
+        "selectionId": "dwarfs_master_rune_of_gromril",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_preservation",
+        "selectionId": "dwarfs_rune_of_preservation",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_shielding",
+        "selectionId": "dwarfs_rune_of_shielding",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_iron",
+        "selectionId": "dwarfs_rune_of_iron",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 70
+        }
+      },
+      {
+        "id": "rune_of_impact",
+        "selectionId": "dwarfs_rune_of_impact",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_stone",
+        "selectionId": "dwarfs_rune_of_stone",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_spite",
+        "selectionId": "dwarfs_master_rune_of_spite",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_luck",
+        "selectionId": "dwarfs_rune_of_luck",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_warding",
+        "selectionId": "dwarfs_rune_of_warding",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 45
+        }
+      },
+      {
+        "id": "master_rune_of_passage",
+        "selectionId": "dwarfs_master_rune_of_passage",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_the_furnace",
+        "selectionId": "dwarfs_rune_of_the_furnace",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "hammer_of_karak_drazh",
+        "selectionId": "magic_item_hammer_of_karak_drazh",
+        "cost": 65,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "red_axe_of_karak_eight_peaks",
+        "selectionId": "magic_item_red_axe_of_karak_eight_peaks",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "magnificent_armour_of_borek_beetlebrow",
+        "selectionId": "magic_item_magnificent_armour_of_borek_beetlebrow",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "silver_horn_of_vengeance",
+        "selectionId": "magic_item_silver_horn_of_vengeance",
+        "cost": 45,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "fiery_ring_of_thori",
+        "selectionId": "magic_item_fiery_ring_of_thori",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_runesmith_runic_items",
+    "name": "Ancestral Heirlooms and Runes",
+    "description": "One shared allowance for ancestral heirlooms and runic weapons, armour and talismans.",
+    "minSelections": 0,
+    "maxPoints": 75,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "master_rune_of_skalf_blackhammer",
+        "selectionId": "dwarfs_master_rune_of_skalf_blackhammer",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_smiting",
+        "selectionId": "dwarfs_master_rune_of_smiting",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_alaric_the_mad",
+        "selectionId": "dwarfs_master_rune_of_alaric_the_mad",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_breaking",
+        "selectionId": "dwarfs_master_rune_of_breaking",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_dragon_slaying",
+        "selectionId": "dwarfs_master_rune_of_dragon_slaying",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_flight",
+        "selectionId": "dwarfs_master_rune_of_flight",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "grudge_rune",
+        "selectionId": "dwarfs_grudge_rune",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_snorri_spangelhelm",
+        "selectionId": "dwarfs_master_rune_of_snorri_spangelhelm",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_swiftness",
+        "selectionId": "dwarfs_master_rune_of_swiftness",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_daemon_slaying",
+        "selectionId": "dwarfs_rune_of_daemon_slaying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_fury",
+        "selectionId": "dwarfs_rune_of_fury",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60,
+          "3": 100
+        }
+      },
+      {
+        "id": "rune_of_might",
+        "selectionId": "dwarfs_rune_of_might",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60
+        }
+      },
+      {
+        "id": "rune_of_parrying",
+        "selectionId": "dwarfs_rune_of_parrying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_dismay",
+        "selectionId": "dwarfs_rune_of_dismay",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 80
+        }
+      },
+      {
+        "id": "rune_of_cleaving",
+        "selectionId": "dwarfs_rune_of_cleaving",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_fire",
+        "selectionId": "dwarfs_rune_of_fire",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_striking",
+        "selectionId": "dwarfs_rune_of_striking",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_speed",
+        "selectionId": "dwarfs_rune_of_speed",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_adamant",
+        "selectionId": "dwarfs_master_rune_of_adamant",
+        "cost": 100,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_fortitude",
+        "selectionId": "dwarfs_rune_of_fortitude",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 75
+        }
+      },
+      {
+        "id": "master_rune_of_gromril",
+        "selectionId": "dwarfs_master_rune_of_gromril",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_preservation",
+        "selectionId": "dwarfs_rune_of_preservation",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_shielding",
+        "selectionId": "dwarfs_rune_of_shielding",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_iron",
+        "selectionId": "dwarfs_rune_of_iron",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 70
+        }
+      },
+      {
+        "id": "rune_of_impact",
+        "selectionId": "dwarfs_rune_of_impact",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_stone",
+        "selectionId": "dwarfs_rune_of_stone",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_balance",
+        "selectionId": "dwarfs_master_rune_of_balance",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_spite",
+        "selectionId": "dwarfs_master_rune_of_spite",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_spellbreaking",
+        "selectionId": "dwarfs_rune_of_spellbreaking",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45
+        }
+      },
+      {
+        "id": "rune_of_luck",
+        "selectionId": "dwarfs_rune_of_luck",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_warding",
+        "selectionId": "dwarfs_rune_of_warding",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 45
+        }
+      },
+      {
+        "id": "master_rune_of_passage",
+        "selectionId": "dwarfs_master_rune_of_passage",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_the_furnace",
+        "selectionId": "dwarfs_rune_of_the_furnace",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "hammer_of_karak_drazh",
+        "selectionId": "magic_item_hammer_of_karak_drazh",
+        "cost": 65,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "red_axe_of_karak_eight_peaks",
+        "selectionId": "magic_item_red_axe_of_karak_eight_peaks",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "magnificent_armour_of_borek_beetlebrow",
+        "selectionId": "magic_item_magnificent_armour_of_borek_beetlebrow",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "silver_horn_of_vengeance",
+        "selectionId": "magic_item_silver_horn_of_vengeance",
+        "cost": 45,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "fiery_ring_of_thori",
+        "selectionId": "magic_item_fiery_ring_of_thori",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_thane_battle_standard_bearer",
+    "name": "Battle Standard Bearer",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "battle_standard_bearer",
+        "selectionId": "command_battle_standard_bearer",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_thane_runic_standard",
+    "name": "Magical Standard",
+    "description": "The Battle Standard Bearer may carry a runic standard or the Banner of Lost Holds without a points limit, but may not combine it with other magical or runic items.",
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "eligibility": {
+      "requiresCharacter": true,
+      "requiredRoles": [
+        "battle_standard_bearer"
+      ],
+      "requiredSelectionIds": [
+        "command_battle_standard_bearer"
+      ],
+      "incompatibleSelectionSubcategories": [
+        "magic_weapon",
+        "magic_armour",
+        "talisman",
+        "enchanted_item",
+        "arcane_item"
+      ]
+    },
+    "removeOnMissingRequiredSelections": true,
+    "options": [
+      {
+        "id": "rune_of_sanctuary",
+        "selectionId": "dwarfs_rune_of_sanctuary",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_battle",
+        "selectionId": "dwarfs_rune_of_battle",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 70,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_stoicism",
+        "selectionId": "dwarfs_rune_of_stoicism",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_grungni",
+        "selectionId": "dwarfs_master_rune_of_grungni",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_groth_one_eye",
+        "selectionId": "dwarfs_master_rune_of_groth_one_eye",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_stromni_redbeard",
+        "selectionId": "dwarfs_master_rune_of_stromni_redbeard",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_valaya",
+        "selectionId": "dwarfs_master_rune_of_valaya",
+        "cost": 65,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_slowness",
+        "selectionId": "dwarfs_rune_of_slowness",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 80
+        }
+      },
+      {
+        "id": "strollaz_rune",
+        "selectionId": "dwarfs_strollaz_rune",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "ancestor_rune",
+        "selectionId": "dwarfs_ancestor_rune",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_courage",
+        "selectionId": "dwarfs_rune_of_courage",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "banner_of_lost_holds",
+        "selectionId": "magic_item_banner_of_lost_holds",
+        "cost": 100,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_dwarf_lord_armament",
+    "name": "Armament",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "great_weapon",
+        "selectionId": "equipment_great_weapon",
+        "cost": 6,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "dwarf_crossbow",
+        "selectionId": "equipment_dwarf_crossbow",
+        "cost": 12,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "dwarf_handgun",
+        "selectionId": "equipment_dwarf_handgun",
+        "cost": 12,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_dwarf_lord_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "replaceOnSelection": false,
+    "options": [
+      {
+        "id": "dwarf_pistol",
+        "selectionId": "equipment_dwarf_pistol",
+        "cost": 6,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 3,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_dwarf_lord_bearers",
+    "name": "Oath Stone or Shieldbearers",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "oath_stone",
+        "selectionId": "equipment_dwarfs_oath_stone",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "shieldbearers",
+        "selectionId": "equipment_dwarfs_shieldbearers",
+        "cost": 40,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_dwarf_lord_runic_items",
+    "name": "Ancestral Heirlooms and Runes",
+    "description": "One shared allowance for ancestral heirlooms and runic weapons, armour and talismans.",
+    "minSelections": 0,
+    "maxPoints": 125,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "master_rune_of_skalf_blackhammer",
+        "selectionId": "dwarfs_master_rune_of_skalf_blackhammer",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_smiting",
+        "selectionId": "dwarfs_master_rune_of_smiting",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_alaric_the_mad",
+        "selectionId": "dwarfs_master_rune_of_alaric_the_mad",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_breaking",
+        "selectionId": "dwarfs_master_rune_of_breaking",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_dragon_slaying",
+        "selectionId": "dwarfs_master_rune_of_dragon_slaying",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_flight",
+        "selectionId": "dwarfs_master_rune_of_flight",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "grudge_rune",
+        "selectionId": "dwarfs_grudge_rune",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_snorri_spangelhelm",
+        "selectionId": "dwarfs_master_rune_of_snorri_spangelhelm",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_swiftness",
+        "selectionId": "dwarfs_master_rune_of_swiftness",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_daemon_slaying",
+        "selectionId": "dwarfs_rune_of_daemon_slaying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_fury",
+        "selectionId": "dwarfs_rune_of_fury",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60,
+          "3": 100
+        }
+      },
+      {
+        "id": "rune_of_might",
+        "selectionId": "dwarfs_rune_of_might",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60
+        }
+      },
+      {
+        "id": "rune_of_parrying",
+        "selectionId": "dwarfs_rune_of_parrying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_dismay",
+        "selectionId": "dwarfs_rune_of_dismay",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 80
+        }
+      },
+      {
+        "id": "rune_of_cleaving",
+        "selectionId": "dwarfs_rune_of_cleaving",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_fire",
+        "selectionId": "dwarfs_rune_of_fire",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_striking",
+        "selectionId": "dwarfs_rune_of_striking",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_speed",
+        "selectionId": "dwarfs_rune_of_speed",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_adamant",
+        "selectionId": "dwarfs_master_rune_of_adamant",
+        "cost": 100,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_fortitude",
+        "selectionId": "dwarfs_rune_of_fortitude",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 75
+        }
+      },
+      {
+        "id": "master_rune_of_gromril",
+        "selectionId": "dwarfs_master_rune_of_gromril",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_preservation",
+        "selectionId": "dwarfs_rune_of_preservation",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_shielding",
+        "selectionId": "dwarfs_rune_of_shielding",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_iron",
+        "selectionId": "dwarfs_rune_of_iron",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 70
+        }
+      },
+      {
+        "id": "rune_of_impact",
+        "selectionId": "dwarfs_rune_of_impact",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_stone",
+        "selectionId": "dwarfs_rune_of_stone",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_spite",
+        "selectionId": "dwarfs_master_rune_of_spite",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_luck",
+        "selectionId": "dwarfs_rune_of_luck",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_warding",
+        "selectionId": "dwarfs_rune_of_warding",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 45
+        }
+      },
+      {
+        "id": "master_rune_of_passage",
+        "selectionId": "dwarfs_master_rune_of_passage",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_the_furnace",
+        "selectionId": "dwarfs_rune_of_the_furnace",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "hammer_of_karak_drazh",
+        "selectionId": "magic_item_hammer_of_karak_drazh",
+        "cost": 65,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "red_axe_of_karak_eight_peaks",
+        "selectionId": "magic_item_red_axe_of_karak_eight_peaks",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "magnificent_armour_of_borek_beetlebrow",
+        "selectionId": "magic_item_magnificent_armour_of_borek_beetlebrow",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "silver_horn_of_vengeance",
+        "selectionId": "magic_item_silver_horn_of_vengeance",
+        "cost": 45,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "fiery_ring_of_thori",
+        "selectionId": "magic_item_fiery_ring_of_thori",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_runelord_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "replaceOnSelection": false,
+    "options": [
+      {
+        "id": "great_weapon",
+        "selectionId": "equipment_great_weapon",
+        "cost": 6,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 3,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_runelord_anvil",
+    "name": "Anvil of Doom",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": false,
+    "options": [
+      {
+        "id": "anvil_of_doom",
+        "selectionId": "equipment_dwarfs_anvil_of_doom",
+        "cost": 170,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_runelord_runic_items",
+    "name": "Ancestral Heirlooms and Runes",
+    "description": "One shared allowance for ancestral heirlooms and runic weapons, armour and talismans.",
+    "minSelections": 0,
+    "maxPoints": 150,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "master_rune_of_skalf_blackhammer",
+        "selectionId": "dwarfs_master_rune_of_skalf_blackhammer",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_smiting",
+        "selectionId": "dwarfs_master_rune_of_smiting",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_alaric_the_mad",
+        "selectionId": "dwarfs_master_rune_of_alaric_the_mad",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_breaking",
+        "selectionId": "dwarfs_master_rune_of_breaking",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_dragon_slaying",
+        "selectionId": "dwarfs_master_rune_of_dragon_slaying",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_flight",
+        "selectionId": "dwarfs_master_rune_of_flight",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "grudge_rune",
+        "selectionId": "dwarfs_grudge_rune",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_snorri_spangelhelm",
+        "selectionId": "dwarfs_master_rune_of_snorri_spangelhelm",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_swiftness",
+        "selectionId": "dwarfs_master_rune_of_swiftness",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_daemon_slaying",
+        "selectionId": "dwarfs_rune_of_daemon_slaying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_fury",
+        "selectionId": "dwarfs_rune_of_fury",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60,
+          "3": 100
+        }
+      },
+      {
+        "id": "rune_of_might",
+        "selectionId": "dwarfs_rune_of_might",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60
+        }
+      },
+      {
+        "id": "rune_of_parrying",
+        "selectionId": "dwarfs_rune_of_parrying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_dismay",
+        "selectionId": "dwarfs_rune_of_dismay",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 80
+        }
+      },
+      {
+        "id": "rune_of_cleaving",
+        "selectionId": "dwarfs_rune_of_cleaving",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_fire",
+        "selectionId": "dwarfs_rune_of_fire",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_striking",
+        "selectionId": "dwarfs_rune_of_striking",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_speed",
+        "selectionId": "dwarfs_rune_of_speed",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_adamant",
+        "selectionId": "dwarfs_master_rune_of_adamant",
+        "cost": 100,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_fortitude",
+        "selectionId": "dwarfs_rune_of_fortitude",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 75
+        }
+      },
+      {
+        "id": "master_rune_of_gromril",
+        "selectionId": "dwarfs_master_rune_of_gromril",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_preservation",
+        "selectionId": "dwarfs_rune_of_preservation",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_shielding",
+        "selectionId": "dwarfs_rune_of_shielding",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_iron",
+        "selectionId": "dwarfs_rune_of_iron",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 70
+        }
+      },
+      {
+        "id": "rune_of_impact",
+        "selectionId": "dwarfs_rune_of_impact",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_stone",
+        "selectionId": "dwarfs_rune_of_stone",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_balance",
+        "selectionId": "dwarfs_master_rune_of_balance",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_spite",
+        "selectionId": "dwarfs_master_rune_of_spite",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_spellbreaking",
+        "selectionId": "dwarfs_rune_of_spellbreaking",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45
+        }
+      },
+      {
+        "id": "rune_of_luck",
+        "selectionId": "dwarfs_rune_of_luck",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_warding",
+        "selectionId": "dwarfs_rune_of_warding",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 45
+        }
+      },
+      {
+        "id": "master_rune_of_passage",
+        "selectionId": "dwarfs_master_rune_of_passage",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_the_furnace",
+        "selectionId": "dwarfs_rune_of_the_furnace",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "hammer_of_karak_drazh",
+        "selectionId": "magic_item_hammer_of_karak_drazh",
+        "cost": 65,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "red_axe_of_karak_eight_peaks",
+        "selectionId": "magic_item_red_axe_of_karak_eight_peaks",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "magnificent_armour_of_borek_beetlebrow",
+        "selectionId": "magic_item_magnificent_armour_of_borek_beetlebrow",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "silver_horn_of_vengeance",
+        "selectionId": "magic_item_silver_horn_of_vengeance",
+        "cost": 45,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "fiery_ring_of_thori",
+        "selectionId": "magic_item_fiery_ring_of_thori",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_daemon_slayer_runic_items",
+    "name": "Runic Weapon",
+    "description": "Weapon runes only.",
+    "minSelections": 0,
+    "maxPoints": 100,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 0,
+      "talisman": 0,
+      "enchanted_item": 0,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "master_rune_of_skalf_blackhammer",
+        "selectionId": "dwarfs_master_rune_of_skalf_blackhammer",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_smiting",
+        "selectionId": "dwarfs_master_rune_of_smiting",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_alaric_the_mad",
+        "selectionId": "dwarfs_master_rune_of_alaric_the_mad",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_breaking",
+        "selectionId": "dwarfs_master_rune_of_breaking",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_dragon_slaying",
+        "selectionId": "dwarfs_master_rune_of_dragon_slaying",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_flight",
+        "selectionId": "dwarfs_master_rune_of_flight",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "grudge_rune",
+        "selectionId": "dwarfs_grudge_rune",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_snorri_spangelhelm",
+        "selectionId": "dwarfs_master_rune_of_snorri_spangelhelm",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_swiftness",
+        "selectionId": "dwarfs_master_rune_of_swiftness",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_daemon_slaying",
+        "selectionId": "dwarfs_rune_of_daemon_slaying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_fury",
+        "selectionId": "dwarfs_rune_of_fury",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60,
+          "3": 100
+        }
+      },
+      {
+        "id": "rune_of_might",
+        "selectionId": "dwarfs_rune_of_might",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60
+        }
+      },
+      {
+        "id": "rune_of_parrying",
+        "selectionId": "dwarfs_rune_of_parrying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_dismay",
+        "selectionId": "dwarfs_rune_of_dismay",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 80
+        }
+      },
+      {
+        "id": "rune_of_cleaving",
+        "selectionId": "dwarfs_rune_of_cleaving",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_fire",
+        "selectionId": "dwarfs_rune_of_fire",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_striking",
+        "selectionId": "dwarfs_rune_of_striking",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_speed",
+        "selectionId": "dwarfs_rune_of_speed",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_dragon_slayer_runic_items",
+    "name": "Runic Weapon",
+    "description": "Weapon runes only.",
+    "minSelections": 0,
+    "maxPoints": 75,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 0,
+      "talisman": 0,
+      "enchanted_item": 0,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "master_rune_of_skalf_blackhammer",
+        "selectionId": "dwarfs_master_rune_of_skalf_blackhammer",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_smiting",
+        "selectionId": "dwarfs_master_rune_of_smiting",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_alaric_the_mad",
+        "selectionId": "dwarfs_master_rune_of_alaric_the_mad",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_breaking",
+        "selectionId": "dwarfs_master_rune_of_breaking",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_dragon_slaying",
+        "selectionId": "dwarfs_master_rune_of_dragon_slaying",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_flight",
+        "selectionId": "dwarfs_master_rune_of_flight",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "grudge_rune",
+        "selectionId": "dwarfs_grudge_rune",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_snorri_spangelhelm",
+        "selectionId": "dwarfs_master_rune_of_snorri_spangelhelm",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_swiftness",
+        "selectionId": "dwarfs_master_rune_of_swiftness",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_daemon_slaying",
+        "selectionId": "dwarfs_rune_of_daemon_slaying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_fury",
+        "selectionId": "dwarfs_rune_of_fury",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60,
+          "3": 100
+        }
+      },
+      {
+        "id": "rune_of_might",
+        "selectionId": "dwarfs_rune_of_might",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60
+        }
+      },
+      {
+        "id": "rune_of_parrying",
+        "selectionId": "dwarfs_rune_of_parrying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_dismay",
+        "selectionId": "dwarfs_rune_of_dismay",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 80
+        }
+      },
+      {
+        "id": "rune_of_cleaving",
+        "selectionId": "dwarfs_rune_of_cleaving",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_fire",
+        "selectionId": "dwarfs_rune_of_fire",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_striking",
+        "selectionId": "dwarfs_rune_of_striking",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_speed",
+        "selectionId": "dwarfs_rune_of_speed",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_master_engineer_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": false,
+    "options": [
+      {
+        "id": "great_weapon",
+        "selectionId": "equipment_great_weapon",
+        "cost": 6,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_master_engineer_pistols",
+    "name": "Pistols",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "dwarf_pistol",
+        "selectionId": "equipment_dwarf_pistol",
+        "cost": 6,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "brace_of_dwarf_pistols",
+        "selectionId": "equipment_brace_of_dwarf_pistols",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_master_engineer_runic_items",
+    "name": "Runic Items",
+    "description": "Shared allowance for weapon, armour and talisman runes.",
+    "minSelections": 0,
+    "maxPoints": 50,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "master_rune_of_skalf_blackhammer",
+        "selectionId": "dwarfs_master_rune_of_skalf_blackhammer",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_smiting",
+        "selectionId": "dwarfs_master_rune_of_smiting",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_alaric_the_mad",
+        "selectionId": "dwarfs_master_rune_of_alaric_the_mad",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_breaking",
+        "selectionId": "dwarfs_master_rune_of_breaking",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_dragon_slaying",
+        "selectionId": "dwarfs_master_rune_of_dragon_slaying",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_flight",
+        "selectionId": "dwarfs_master_rune_of_flight",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "grudge_rune",
+        "selectionId": "dwarfs_grudge_rune",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_snorri_spangelhelm",
+        "selectionId": "dwarfs_master_rune_of_snorri_spangelhelm",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_swiftness",
+        "selectionId": "dwarfs_master_rune_of_swiftness",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_daemon_slaying",
+        "selectionId": "dwarfs_rune_of_daemon_slaying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_fury",
+        "selectionId": "dwarfs_rune_of_fury",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60,
+          "3": 100
+        }
+      },
+      {
+        "id": "rune_of_might",
+        "selectionId": "dwarfs_rune_of_might",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60
+        }
+      },
+      {
+        "id": "rune_of_parrying",
+        "selectionId": "dwarfs_rune_of_parrying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_dismay",
+        "selectionId": "dwarfs_rune_of_dismay",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 80
+        }
+      },
+      {
+        "id": "rune_of_cleaving",
+        "selectionId": "dwarfs_rune_of_cleaving",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_fire",
+        "selectionId": "dwarfs_rune_of_fire",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_striking",
+        "selectionId": "dwarfs_rune_of_striking",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_speed",
+        "selectionId": "dwarfs_rune_of_speed",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_adamant",
+        "selectionId": "dwarfs_master_rune_of_adamant",
+        "cost": 100,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_fortitude",
+        "selectionId": "dwarfs_rune_of_fortitude",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 75
+        }
+      },
+      {
+        "id": "master_rune_of_gromril",
+        "selectionId": "dwarfs_master_rune_of_gromril",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_preservation",
+        "selectionId": "dwarfs_rune_of_preservation",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_shielding",
+        "selectionId": "dwarfs_rune_of_shielding",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_iron",
+        "selectionId": "dwarfs_rune_of_iron",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 70
+        }
+      },
+      {
+        "id": "rune_of_impact",
+        "selectionId": "dwarfs_rune_of_impact",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_stone",
+        "selectionId": "dwarfs_rune_of_stone",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_spite",
+        "selectionId": "dwarfs_master_rune_of_spite",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_luck",
+        "selectionId": "dwarfs_rune_of_luck",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_warding",
+        "selectionId": "dwarfs_rune_of_warding",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 45
+        }
+      },
+      {
+        "id": "master_rune_of_passage",
+        "selectionId": "dwarfs_master_rune_of_passage",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_the_furnace",
+        "selectionId": "dwarfs_rune_of_the_furnace",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_ironbreakers_runic_standard",
+    "name": "Runic Standard",
+    "maxPoints": 50,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "eligibility": {
+      "requiredRoles": [
+        "standard_bearer"
+      ],
+      "requiredSelectionIds": [
+        "command_standard_bearer"
+      ]
+    },
+    "removeOnMissingRequiredSelections": true,
+    "options": [
+      {
+        "id": "rune_of_sanctuary",
+        "selectionId": "dwarfs_rune_of_sanctuary",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_battle",
+        "selectionId": "dwarfs_rune_of_battle",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 70,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_stoicism",
+        "selectionId": "dwarfs_rune_of_stoicism",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_groth_one_eye",
+        "selectionId": "dwarfs_master_rune_of_groth_one_eye",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_stromni_redbeard",
+        "selectionId": "dwarfs_master_rune_of_stromni_redbeard",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_valaya",
+        "selectionId": "dwarfs_master_rune_of_valaya",
+        "cost": 65,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_slowness",
+        "selectionId": "dwarfs_rune_of_slowness",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 80
+        }
+      },
+      {
+        "id": "strollaz_rune",
+        "selectionId": "dwarfs_strollaz_rune",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "ancestor_rune",
+        "selectionId": "dwarfs_ancestor_rune",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_courage",
+        "selectionId": "dwarfs_rune_of_courage",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_slayers_runic_standard",
+    "name": "Runic Standard",
+    "maxPoints": 50,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "eligibility": {
+      "requiredRoles": [
+        "standard_bearer"
+      ],
+      "requiredSelectionIds": [
+        "command_standard_bearer"
+      ]
+    },
+    "removeOnMissingRequiredSelections": true,
+    "options": [
+      {
+        "id": "rune_of_sanctuary",
+        "selectionId": "dwarfs_rune_of_sanctuary",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_battle",
+        "selectionId": "dwarfs_rune_of_battle",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 70,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_stoicism",
+        "selectionId": "dwarfs_rune_of_stoicism",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_groth_one_eye",
+        "selectionId": "dwarfs_master_rune_of_groth_one_eye",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_stromni_redbeard",
+        "selectionId": "dwarfs_master_rune_of_stromni_redbeard",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_valaya",
+        "selectionId": "dwarfs_master_rune_of_valaya",
+        "cost": 65,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_slowness",
+        "selectionId": "dwarfs_rune_of_slowness",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 80
+        }
+      },
+      {
+        "id": "strollaz_rune",
+        "selectionId": "dwarfs_strollaz_rune",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "ancestor_rune",
+        "selectionId": "dwarfs_ancestor_rune",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_courage",
+        "selectionId": "dwarfs_rune_of_courage",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      }
+    ],
+    "armyPointsAllowance": {
+      "requiredGeneralUnitId": "dwarfs_ungrim_ironfist",
+      "maxPoints": 100,
+      "maxUnitsPerArmy": 1
+    }
+  },
+  {
+    "id": "dwarfs_giant_slayer_runic_weapon",
+    "name": "Runic Weapon",
+    "minSelections": 0,
+    "maxPoints": 25,
+    "subcategoryLimits": {
+      "magic_weapon": 1
+    },
+    "eligibility": {
+      "requiredRoles": [
+        "champion"
+      ],
+      "requiredSelectionIds": [
+        "command_dwarfs_giant_slayer"
+      ]
+    },
+    "removeOnMissingRequiredSelections": true,
+    "options": [
+      {
+        "id": "master_rune_of_skalf_blackhammer",
+        "selectionId": "dwarfs_master_rune_of_skalf_blackhammer",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_smiting",
+        "selectionId": "dwarfs_master_rune_of_smiting",
+        "cost": 60,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_alaric_the_mad",
+        "selectionId": "dwarfs_master_rune_of_alaric_the_mad",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_breaking",
+        "selectionId": "dwarfs_master_rune_of_breaking",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_dragon_slaying",
+        "selectionId": "dwarfs_master_rune_of_dragon_slaying",
+        "cost": 50,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_flight",
+        "selectionId": "dwarfs_master_rune_of_flight",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "grudge_rune",
+        "selectionId": "dwarfs_grudge_rune",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_snorri_spangelhelm",
+        "selectionId": "dwarfs_master_rune_of_snorri_spangelhelm",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_swiftness",
+        "selectionId": "dwarfs_master_rune_of_swiftness",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_daemon_slaying",
+        "selectionId": "dwarfs_rune_of_daemon_slaying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_fury",
+        "selectionId": "dwarfs_rune_of_fury",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60,
+          "3": 100
+        }
+      },
+      {
+        "id": "rune_of_might",
+        "selectionId": "dwarfs_rune_of_might",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 60
+        }
+      },
+      {
+        "id": "rune_of_parrying",
+        "selectionId": "dwarfs_rune_of_parrying",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_dismay",
+        "selectionId": "dwarfs_rune_of_dismay",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 45,
+          "3": 80
+        }
+      },
+      {
+        "id": "rune_of_cleaving",
+        "selectionId": "dwarfs_rune_of_cleaving",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_fire",
+        "selectionId": "dwarfs_rune_of_fire",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_striking",
+        "selectionId": "dwarfs_rune_of_striking",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 35,
+          "3": 60
+        }
+      },
+      {
+        "id": "rune_of_speed",
+        "selectionId": "dwarfs_rune_of_speed",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_irondrakes_runic_standard",
+    "name": "Runic Standard",
+    "maxPoints": 50,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "eligibility": {
+      "requiredRoles": [
+        "standard_bearer"
+      ],
+      "requiredSelectionIds": [
+        "command_standard_bearer"
+      ]
+    },
+    "removeOnMissingRequiredSelections": true,
+    "options": [
+      {
+        "id": "rune_of_sanctuary",
+        "selectionId": "dwarfs_rune_of_sanctuary",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_battle",
+        "selectionId": "dwarfs_rune_of_battle",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 70,
+          "3": 125
+        }
+      },
+      {
+        "id": "rune_of_stoicism",
+        "selectionId": "dwarfs_rune_of_stoicism",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_groth_one_eye",
+        "selectionId": "dwarfs_master_rune_of_groth_one_eye",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_stromni_redbeard",
+        "selectionId": "dwarfs_master_rune_of_stromni_redbeard",
+        "cost": 75,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "master_rune_of_valaya",
+        "selectionId": "dwarfs_master_rune_of_valaya",
+        "cost": 65,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_slowness",
+        "selectionId": "dwarfs_rune_of_slowness",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50,
+          "3": 80
+        }
+      },
+      {
+        "id": "strollaz_rune",
+        "selectionId": "dwarfs_strollaz_rune",
+        "cost": 35,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "ancestor_rune",
+        "selectionId": "dwarfs_ancestor_rune",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "rune_of_courage",
+        "selectionId": "dwarfs_rune_of_courage",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_bolt_thrower_engineering_runes",
+    "name": "Engineering Runes",
+    "maxPoints": 100,
+    "options": [
+      {
+        "id": "rune_of_burning",
+        "selectionId": "dwarfs_rune_of_burning",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "bolt_thrower"
+        ]
+      },
+      {
+        "id": "rune_of_penetrating",
+        "selectionId": "dwarfs_rune_of_penetrating",
+        "cost": 40,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50
+        },
+        "targetModelSlotIds": [
+          "bolt_thrower"
+        ]
+      },
+      {
+        "id": "master_rune_of_disguise",
+        "selectionId": "dwarfs_master_rune_of_disguise",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "bolt_thrower"
+        ]
+      },
+      {
+        "id": "master_rune_of_immolation",
+        "selectionId": "dwarfs_master_rune_of_immolation",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "bolt_thrower"
+        ]
+      },
+      {
+        "id": "rune_of_accuracy",
+        "selectionId": "dwarfs_rune_of_accuracy",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "bolt_thrower"
+        ]
+      },
+      {
+        "id": "rune_of_forging",
+        "selectionId": "dwarfs_rune_of_forging",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "bolt_thrower"
+        ]
+      },
+      {
+        "id": "flakksons_rune_of_seeking",
+        "selectionId": "dwarfs_flakksons_rune_of_seeking",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "bolt_thrower"
+        ]
+      },
+      {
+        "id": "stalwart_rune",
+        "selectionId": "dwarfs_stalwart_rune",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "bolt_thrower"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_cannon_engineering_runes",
+    "name": "Engineering Runes",
+    "maxPoints": 100,
+    "options": [
+      {
+        "id": "rune_of_burning",
+        "selectionId": "dwarfs_rune_of_burning",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "cannon"
+        ]
+      },
+      {
+        "id": "rune_of_penetrating",
+        "selectionId": "dwarfs_rune_of_penetrating",
+        "cost": 40,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50
+        },
+        "targetModelSlotIds": [
+          "cannon"
+        ]
+      },
+      {
+        "id": "master_rune_of_disguise",
+        "selectionId": "dwarfs_master_rune_of_disguise",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "cannon"
+        ]
+      },
+      {
+        "id": "master_rune_of_immolation",
+        "selectionId": "dwarfs_master_rune_of_immolation",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "cannon"
+        ]
+      },
+      {
+        "id": "rune_of_accuracy",
+        "selectionId": "dwarfs_rune_of_accuracy",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "cannon"
+        ]
+      },
+      {
+        "id": "rune_of_forging",
+        "selectionId": "dwarfs_rune_of_forging",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "cannon"
+        ]
+      },
+      {
+        "id": "stalwart_rune",
+        "selectionId": "dwarfs_stalwart_rune",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "cannon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_organ_gun_engineering_runes",
+    "name": "Engineering Runes",
+    "maxPoints": 50,
+    "options": [
+      {
+        "id": "rune_of_burning",
+        "selectionId": "dwarfs_rune_of_burning",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "organ_gun"
+        ]
+      },
+      {
+        "id": "rune_of_penetrating",
+        "selectionId": "dwarfs_rune_of_penetrating",
+        "cost": 40,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50
+        },
+        "targetModelSlotIds": [
+          "organ_gun"
+        ]
+      },
+      {
+        "id": "master_rune_of_disguise",
+        "selectionId": "dwarfs_master_rune_of_disguise",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "organ_gun"
+        ]
+      },
+      {
+        "id": "master_rune_of_immolation",
+        "selectionId": "dwarfs_master_rune_of_immolation",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "organ_gun"
+        ]
+      },
+      {
+        "id": "rune_of_accuracy",
+        "selectionId": "dwarfs_rune_of_accuracy",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "organ_gun"
+        ]
+      },
+      {
+        "id": "rune_of_forging",
+        "selectionId": "dwarfs_rune_of_forging",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "organ_gun"
+        ]
+      },
+      {
+        "id": "stalwart_rune",
+        "selectionId": "dwarfs_stalwart_rune",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "organ_gun"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_flame_cannon_engineering_runes",
+    "name": "Engineering Runes",
+    "maxPoints": 50,
+    "options": [
+      {
+        "id": "rune_of_burning",
+        "selectionId": "dwarfs_rune_of_burning",
+        "cost": 5,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "flame_cannon"
+        ]
+      },
+      {
+        "id": "rune_of_penetrating",
+        "selectionId": "dwarfs_rune_of_penetrating",
+        "cost": 40,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "totalCostByQuantity": {
+          "2": 50
+        },
+        "targetModelSlotIds": [
+          "flame_cannon"
+        ]
+      },
+      {
+        "id": "master_rune_of_disguise",
+        "selectionId": "dwarfs_master_rune_of_disguise",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "flame_cannon"
+        ]
+      },
+      {
+        "id": "master_rune_of_immolation",
+        "selectionId": "dwarfs_master_rune_of_immolation",
+        "cost": 30,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "flame_cannon"
+        ]
+      },
+      {
+        "id": "rune_of_accuracy",
+        "selectionId": "dwarfs_rune_of_accuracy",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "flame_cannon"
+        ]
+      },
+      {
+        "id": "rune_of_forging",
+        "selectionId": "dwarfs_rune_of_forging",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 3,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "flame_cannon"
+        ]
+      },
+      {
+        "id": "stalwart_rune",
+        "selectionId": "dwarfs_stalwart_rune",
+        "cost": 15,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 2,
+        "defaultQuantity": 0,
+        "targetModelSlotIds": [
+          "flame_cannon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_rangers_bugman_upgrade",
+    "name": "Ranger upgrades",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "bugmans_rangers",
+        "selectionId": "upgrade_dwarfs_bugmans_rangers",
+        "cost": 3,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  }
+]

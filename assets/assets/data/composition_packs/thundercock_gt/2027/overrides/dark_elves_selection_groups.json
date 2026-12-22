@@ -1,0 +1,9 @@
+[
+  {
+    "id": "dark_elves_morathi_magic_lore",
+    "replace": {
+      "minSelections": 0,
+      "description": "Optional lore declaration. Restrict Morathi to Death and/or Dark Magic on the army list to exclude her from the Shadow composition choice."
+    }
+  }
+]

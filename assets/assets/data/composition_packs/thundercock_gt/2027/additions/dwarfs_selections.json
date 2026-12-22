@@ -1,0 +1,69 @@
+[
+  {
+    "id": "thundercock_dwarfs_runelord_bound_spells",
+    "name": "Strike the Runes (without Anvil)",
+    "category": "magic",
+    "summary": "Three innate bound spells, each available once per phase.",
+    "source": "Thundercock GT 2027 Player Pack",
+    "sourcePage": 15,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "thundercock_dwarfs_strike_the_runes_without_anvil"
+        }
+      },
+      {
+        "type": "addSpell",
+        "spellId": "dwarfs_anvil_rune_of_hearth_and_home",
+        "boundPowerLevel": 3
+      },
+      {
+        "type": "addSpell",
+        "spellId": "dwarfs_anvil_rune_of_oath_and_steel",
+        "boundPowerLevel": 4
+      },
+      {
+        "type": "addSpell",
+        "spellId": "dwarfs_anvil_rune_of_wrath_and_ruin",
+        "boundPowerLevel": 5
+      }
+    ]
+  },
+  {
+    "id": "thundercock_dwarfs_lord_throne_of_power",
+    "name": "Throne of Power",
+    "category": "equipment",
+    "maxPerArmy": 1,
+    "summary": "One Dwarf Lord per army may use a Throne: +4 Wounds, +2 armour and 4++ ward.",
+    "source": "Thundercock GT 2027 Player Pack",
+    "sourcePage": 15,
+    "effects": [
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "w",
+        "modifier": 4
+      },
+      {
+        "type": "addArmour",
+        "armourId": "throne_of_power_armour"
+      },
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "thronebearers",
+          "modelDefinitionId": "dwarfs_thronebearers",
+          "role": "crew",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "thundercock_dwarfs_lord_throne_rule"
+        }
+      }
+    ]
+  }
+]

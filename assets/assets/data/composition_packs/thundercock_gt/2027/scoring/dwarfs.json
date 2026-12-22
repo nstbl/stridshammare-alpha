@@ -1,0 +1,288 @@
+[
+  {
+    "id": "dwarfs_spellbreaking_above_two_once",
+    "name": "More than two Runes of Spellbreaking in the army",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "selection",
+        "definitionIds": [
+          "dwarfs_rune_of_spellbreaking"
+        ]
+      },
+      "operator": "gt",
+      "value": 2
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "red",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dwarfs_four_war_machines_once",
+    "name": "More than three war machines in the army",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model",
+        "modelLocations": [
+          "direct",
+          "attachment"
+        ]
+      },
+      "operator": "gt",
+      "value": 3,
+      "condition": {
+        "type": "troopType",
+        "value": "warMachine"
+      }
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "red",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dwarfs_grimm_burloksson_each",
+    "name": "Grimm Burloksson",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_grimm_burloksson"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dwarfs_organ_gun_second",
+    "name": "Second Organ Gun",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_organ_gun"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 2,
+      "through": 2
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dwarfs_cannon_second",
+    "name": "Second Cannon",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_cannon"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 2,
+      "through": 2
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_stoicism_each",
+    "name": "Rune of Stoicism",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "dwarfs_rune_of_stoicism"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dwarfs_double_spellbreaking_each",
+    "name": "Model with two Runes of Spellbreaking",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "model"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "target",
+      "target": {
+        "type": "selection",
+        "definitionIds": [
+          "dwarfs_rune_of_spellbreaking"
+        ]
+      },
+      "operator": "gte",
+      "value": 2
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dwarfs_single_spellbreaking_each",
+    "name": "Model with one Rune of Spellbreaking",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "model"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "target",
+      "target": {
+        "type": "selection",
+        "definitionIds": [
+          "dwarfs_rune_of_spellbreaking"
+        ]
+      },
+      "operator": "eq",
+      "value": 1
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dwarfs_gyrocopters_after_second",
+    "name": "Gyrocopters after the second",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_gyrocopter"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 3
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dwarfs_irondrakes_each",
+    "name": "Irondrakes",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_irondrakes"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dwarfs_strollaz_present_once",
+    "name": "Strollaz' Rune present in the army",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "selection",
+        "definitionIds": [
+          "dwarfs_strollaz_rune"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  }
+]

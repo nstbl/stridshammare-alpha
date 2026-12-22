@@ -1,0 +1,175 @@
+[
+  {
+    "id": "doombolt",
+    "name": "Doombolt",
+    "summary": "Magic missile inflicting Strength 5 hits.",
+    "description": "A Dark Magic missile that inflicts a number of Strength 5 hits according to its casting variant.",
+    "source": "Dark Elves — Dark Magic",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 12,
+        "range": 18,
+        "summary": "2D6 Strength 5 hits.",
+        "description": "Inflicts 2D6 hits at Strength 5."
+      },
+      {
+        "id": "boosted",
+        "castingValue": 24,
+        "range": 18,
+        "summary": "4D6 Strength 5 hits.",
+        "description": "Inflicts 4D6 hits at Strength 5."
+      }
+    ]
+  },
+  {
+    "id": "power_of_darkness",
+    "name": "Power of Darkness",
+    "summary": "Augment: +1 Strength and D3 additional power dice.",
+    "description": "This augment affects the Wizard's own unit.",
+    "source": "Dark Elves — Dark Magic",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 8,
+        "summary": "+1 Strength and D3 power dice.",
+        "description": "Increase the unit's Strength by 1 through the beginning of the Wizard's next Magic phase. Add D3 dice to the power pool; on a result of 3 the Wizard also takes one Wound that bypasses armour.",
+        "rangeText": "Caster's unit"
+      }
+    ]
+  },
+  {
+    "id": "chillwind",
+    "name": "Chillwind",
+    "summary": "Magic missile: 2D6 Strength 2 hits and a possible BS penalty.",
+    "description": "A magic missile that can impair the target's shooting.",
+    "source": "Dark Elves — Dark Magic",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 5,
+        "range": 24,
+        "summary": "2D6 Strength 2 hits; −1 BS if wounded.",
+        "description": "Inflict 2D6 hits at Strength 2. If any wounds get through the target's saves, reduce the Ballistic Skill of its models by 1 until the Wizard's next Magic phase begins."
+      }
+    ]
+  },
+  {
+    "id": "word_of_pain",
+    "name": "Word of Pain",
+    "summary": "Hex: reduces WS and BS, with a variant that also reduces S and I.",
+    "description": "Roll a single D3 for the penalty to each affected characteristic. The effect lasts until the Wizard's next Magic phase begins; characteristics cannot fall below 1.",
+    "source": "Dark Elves — Dark Magic",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 9,
+        "range": 24,
+        "summary": "−D3 Weapon Skill and Ballistic Skill.",
+        "description": "Apply the penalty to both WS and BS of every model in the targeted unit."
+      },
+      {
+        "id": "boosted",
+        "castingValue": 12,
+        "range": 24,
+        "summary": "−D3 Weapon Skill, Ballistic Skill, Strength and Initiative.",
+        "description": "Apply the same rolled penalty to WS, BS, S and I of every model in the targeted unit."
+      }
+    ]
+  },
+  {
+    "id": "bladewind",
+    "name": "Bladewind",
+    "summary": "Direct damage: failed WS tests cause Strength 4 Armour Piercing hits.",
+    "description": "Each model in the target unit is tested individually.",
+    "source": "Dark Elves — Dark Magic",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 9,
+        "range": 24,
+        "summary": "Weapon Skill test or one Strength 4 Armour Piercing hit.",
+        "description": "A model that fails the Weapon Skill test suffers one Strength 4 hit with Armour Piercing."
+      }
+    ]
+  },
+  {
+    "id": "shroud_of_despair",
+    "name": "Shroud of Despair",
+    "summary": "Hex: disables command effects and compounds Leadership penalties.",
+    "description": "Affects every enemy unit within the spell's radius until the beginning of the caster's next Magic phase.",
+    "source": "Dark Elves — Dark Magic",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 10,
+        "range": 12,
+        "summary": "No Inspiring Presence or Hold Your Ground; cumulative −1 Leadership.",
+        "description": "Affected enemies cannot use either command benefit. Each failed Leadership test by any affected unit reduces the Leadership of every affected unit by one; successive failures stack.",
+        "rangeText": "All enemies within 12\""
+      }
+    ]
+  },
+  {
+    "id": "soul_stealer",
+    "name": "Soul Stealer",
+    "summary": "Direct damage: template hits can restore Wounds to the caster.",
+    "description": "Place the small circular template within the chosen range, then scatter it D6 inches. Models touched take one Strength 2 hit that bypasses armour. For every unsaved Wound caused, roll a D6: a result of 4 or more adds one Wound to the Wizard, capped at 10 Wounds.",
+    "source": "Dark Elves — Dark Magic",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 11,
+        "range": 18,
+        "summary": "Place a small template within 18 inches.",
+        "description": "Use the standard placement range."
+      },
+      {
+        "id": "boosted",
+        "castingValue": 14,
+        "range": 36,
+        "summary": "Place a small template within 36 inches.",
+        "description": "The increased casting value extends the placement range."
+      }
+    ]
+  },
+  {
+    "id": "arnzipals_black_horror",
+    "name": "Arnzipal's Black Horror",
+    "summary": "Remains-in-play magical vortex: failed Strength tests kill affected models.",
+    "description": "Choose a direction for the template after placement; multiply the artillery-die result by the caster's Wizard level to determine its travel distance. Models touched along its path must pass a Strength test or be removed, with no armour save; a successful single ward save prevents removal. If the first artillery roll misfires, centre the vortex on the caster and move it D6 inches in the scatter-die direction (use the arrow on a Hit). On later turns it moves in a random direction by the artillery-die result; a later misfire removes the vortex.",
+    "source": "Dark Elves — Dark Magic",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 15,
+        "summary": "Small circular template.",
+        "description": "Use the small round template.",
+        "rangeText": "Vortex"
+      },
+      {
+        "id": "boosted",
+        "castingValue": 25,
+        "summary": "Large circular template.",
+        "description": "Use the large round template instead.",
+        "rangeText": "Vortex"
+      }
+    ]
+  },
+  {
+    "id": "fury_of_khaine",
+    "name": "Fury of Khaine",
+    "summary": "Augment: grants Frenzy or increases its bonus to two attacks.",
+    "description": "Innate bound spell of the Cauldron of Blood (power level 3).",
+    "source": "Dark Elves",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 3,
+        "range": 12,
+        "summary": "Augment: grants Frenzy or increases its bonus to two attacks.",
+        "description": "Choose one unit in range. It gains Frenzy through the beginning of the Cauldron's next Magic phase. If it already has Frenzy, its bonus is two attacks per model rather than one for that period. This enhancement does not stack with Witchbrew."
+      }
+    ]
+  }
+]

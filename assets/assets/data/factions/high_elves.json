@@ -1,0 +1,49 @@
+[
+  {
+    "id": "high_elves",
+    "name": "High Elves",
+    "description": "The Asur of Ulthuan are an ancient race of skilled warriors and powerful mages.",
+    "unitIds": [
+      "high_elves_spearmen",
+      "high_elves_archers",
+      "high_elves_lothern_sea_guard",
+      "high_elves_silver_helms",
+      "high_elves_ellyrian_reavers",
+      "high_elves_sword_masters",
+      "high_elves_white_lions",
+      "high_elves_phoenix_guard",
+      "high_elves_shadow_warriors",
+      "high_elves_dragon_princes",
+      "high_elves_tiranoc_chariots",
+      "high_elves_lion_chariot",
+      "high_elves_lothern_skycutter",
+      "high_elves_great_eagles",
+      "high_elves_eagle_claw_bolt_thrower",
+      "high_elves_sisters_of_avelorn",
+      "high_elves_flamespyre_phoenix",
+      "high_elves_frostheart_phoenix",
+      "high_elves_prince",
+      "high_elves_noble",
+      "high_elves_archmage",
+      "high_elves_mage",
+      "high_elves_anointed_of_asuryan",
+      "high_elves_loremaster_of_hoeth",
+      "high_elves_lothern_sea_helm",
+      "high_elves_handmaiden_of_the_everqueen",
+      "high_elves_dragon_mage",
+      "high_elves_tyrion",
+      "high_elves_teclis",
+      "high_elves_alarielle",
+      "high_elves_eltharion",
+      "high_elves_alith_anar",
+      "high_elves_caradryan",
+      "high_elves_korhil"
+    ],
+    "rules": [],
+    "selectionIds": [
+      "equipment_dragon_armour",
+      "equipment_ithilmar_barding",
+      "equipment_lion_cloak"
+    ]
+  }
+]

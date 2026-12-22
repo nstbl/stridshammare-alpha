@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "magic_item_dragonbane_gem",
+    "name": "Dragonbane Gem",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "2++ Ward save against Flaming Attacks.",
+    "description": "The bearer has a 2++ Ward save against Flaming Attacks.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "2++",
+            "against": "Flaming Attacks"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_talisman_of_preservation",
+    "name": "Talisman of Preservation",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "4++ Ward save.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "4++"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_talisman_of_endurance",
+    "name": "Talisman of Endurance",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "5++ Ward save.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "5++"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_talisman_of_protection",
+    "name": "Talisman of Protection",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "6++ Ward save.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "6++"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_obsidian_lodestone",
+    "name": "Obsidian Lodestone",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "Magic Resistance (3).",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "magic_resistance",
+          "parameters": {
+            "value": "3"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_obsidian_amulet",
+    "name": "Obsidian Amulet",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "Magic Resistance (2).",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "magic_resistance",
+          "parameters": {
+            "value": "2"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_obsidian_trinket",
+    "name": "Obsidian Trinket",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "Magic Resistance (1).",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "magic_resistance",
+          "parameters": {
+            "value": "1"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_luckstone",
+    "name": "Luckstone",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "Re-roll one failed Armour save.",
+    "description": "One use only. The bearer may re-roll a single failed Armour save.",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_potion_of_foolhardiness",
+    "name": "Potion of Foolhardiness",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Temporarily grants Immune to Psychology and Devastating Charge.",
+    "description": "One use only. The bearer may drink the potion at the start of a turn, gaining Immune to Psychology and Devastating Charge until the end of that turn.",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_potion_of_strength",
+    "name": "Potion of Strength",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Temporarily increases Strength by 3.",
+    "description": "One use only. The bearer may drink the potion at the start of a turn, increasing Strength by 3 until the end of that turn.",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_potion_of_toughness",
+    "name": "Potion of Toughness",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Temporarily increases Toughness by 3.",
+    "description": "One use only. The bearer may drink the potion at the start of a turn, increasing Toughness by 3 until the end of that turn.",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_gleaming_pennant",
+    "name": "Gleaming Pennant",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "Re-roll the unit's first failed Leadership test.",
+    "description": "One use only. The unit may re-roll its first failed Leadership test.",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_dawnstone",
+    "name": "Dawnstone",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "Re-roll failed Armour saves.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "reroll_failed_armour_saves"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_opal_amulet",
+    "name": "Opal Amulet",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "One-use 4++ Ward save.",
+    "description": "One use only. The bearer has a 4++ Ward save against the first wound suffered.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_seed_of_rebirth",
+    "name": "Seed of Rebirth",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "Regeneration (6+).",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "regeneration",
+          "parameters": {
+            "value": "6+"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_pigeon_plucker_pendant",
+    "name": "Pigeon Plucker Pendant",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "5++ Ward save against flying models in close combat.",
+    "description": "The bearer has a 5++ Ward save against wounds caused in close combat by models with the Fly special rule.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "5++",
+            "against": "Close combat attacks from models with Fly"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_standard_of_discipline",
+    "name": "Standard of Discipline",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "+1 Leadership, with restrictions on Inspiring Presence.",
+    "description": "Models in the unit gain +1 Leadership but cannot use the General's Inspiring Presence.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "ld",
+        "modifier": 1,
+        "target": "unitModels"
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "no_inspiring_presence"
+        },
+        "target": "unitModels"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_banner_of_swiftness",
+    "name": "Banner of Swiftness",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "+1 Movement to the unit.",
+    "description": "Models in the unit gain +1 Movement.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "m",
+        "modifier": 1,
+        "target": "unitModels"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_razor_standard",
+    "name": "Razor Standard",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "Grants Armour Piercing to the unit.",
+    "description": "Models in the unit gain the Armour Piercing special rule.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "armour_piercing"
+        },
+        "target": "unitModels"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_biting_blade",
+    "name": "Biting Blade",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Armour Piercing.",
+    "description": "The Biting Blade has the Armour Piercing special rule.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "biting_blade"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_sword_of_striking",
+    "name": "Sword of Striking",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+1 To Hit in close combat.",
+    "description": "The bearer receives a +1 bonus to rolls To Hit in close combat.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "sword_of_striking"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_sword_of_might",
+    "name": "Sword of Might",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+1 Strength.",
+    "description": "Attacks made with the Sword of Might are resolved at +1 Strength.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "sword_of_might"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_sword_of_battle",
+    "name": "Sword of Battle",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+1 Attack.",
+    "description": "The bearer gains +1 Attack.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "sword_of_battle"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "magic_item_sword_of_swift_slaying",
+    "name": "Sword of Swift Slaying",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Always Strikes First.",
+    "description": "The bearer gains the Always Strikes First special rule.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "sword_of_swift_slaying"
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "always_strikes_first"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_spellthieving_sword",
+    "name": "Spellthieving Sword",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Removes spells from wounded Wizards.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "spellthieving_sword"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_berserker_sword",
+    "name": "Berserker Sword",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Permanent Frenzy.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "berserker_sword"
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "frenzy"
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "permanent_frenzy"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_gold_sigil_sword",
+    "name": "Gold Sigil Sword",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Weapon attacks at Initiative 10.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "gold_sigil_sword"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_relic_sword",
+    "name": "Relic Sword",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Wounds on 5+ or better.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "relic_sword"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_shrieking_blade",
+    "name": "Shrieking Blade",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Grants Fear.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "shrieking_blade"
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "fear"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_tormentor_sword",
+    "name": "Tormentor Sword",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Inflicts Stupidity on wounded characters and monsters.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "tormentor_sword"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_warrior_bane",
+    "name": "Warrior Bane",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Reduces Attacks of wounded characters and monsters.",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "warrior_bane"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_rangers_standard",
+    "name": "Ranger's Standard",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "Grants Strider to the unit.",
+    "description": "The unit benefits from Strider when moving through terrain.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "strider"
+        },
+        "target": "unitModels"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_wailing_banner",
+    "name": "Wailing Banner",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "The unit causes Terror.",
+    "description": "Enemies are subject to Terror caused by the unit.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "terror"
+        },
+        "target": "unitModels"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_war_banner",
+    "name": "War Banner",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "+1 combat resolution.",
+    "description": "Adds one point to the combat result of the unit carrying this standard.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_lichebone_pennant",
+    "name": "Lichebone Pennant",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "Grants Magic Resistance (1).",
+    "description": "Provides the models in the unit with Magic Resistance (1).",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "magic_resistance",
+          "parameters": {
+            "value": "1"
+          }
+        },
+        "target": "unitModels"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_banner_of_eternal_flame",
+    "name": "Banner of Eternal Flame",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "Grants Flaming Attacks.",
+    "description": "Provides Flaming Attacks to the models in the unit, subject to the normal restrictions of that special rule.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "flaming_attacks"
+        },
+        "target": "unitModels"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_scarecrow_banner",
+    "name": "Scarecrow Banner",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "Causes Fear against flyers.",
+    "description": "Enemies possessing Fly are subject to Fear caused by this unit.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "fear",
+          "parameters": {
+            "target": "models with Fly"
+          }
+        },
+        "target": "unitModels"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_armour_of_destiny",
+    "name": "Armour of Destiny",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Heavy Armour and a 4++ Ward save.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "armour_of_destiny"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_tricksters_helm",
+    "name": "Trickster's Helm",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "+1 Armour save. Successful wounds against wearer are rerolled.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "tricksters_helm"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_armour_of_silvered_steel",
+    "name": "Armour of Silvered Steel",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Fixed 2+ Armour save.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "armour_of_silvered_steel"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_armour_of_fortune",
+    "name": "Armour of Fortune",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Heavy Armour and a 5++ Ward save.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "armour_of_fortune"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_helm_of_discord",
+    "name": "Helm of Discord",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "+1 Armour save and conditional disruption of an enemy character.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "helm_of_discord"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_glittering_scales",
+    "name": "Glittering Scales",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Light Armour. Enemies suffer -1 To Hit in close combat against the wearer.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "glittering_scales"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_shield_of_ptolos",
+    "name": "Shield of Ptolos",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Shield. 1+ Armour save against shooting.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "shield_of_ptolos"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_spellshield",
+    "name": "Spellshield",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Shield and Magic Resistance (1).",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "spellshield"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_gamblers_armour",
+    "name": "Gambler's Armour",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Heavy Armour and a 6++ Ward save.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "gamblers_armour"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_dragonhelm",
+    "name": "Dragonhelm",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "+1 Armour save and 2++ Ward save against Flaming Attacks.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "dragonhelm"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_enchanted_shield",
+    "name": "Enchanted Shield",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "+2 Armour save.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "enchanted_shield"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_charmed_shield",
+    "name": "Charmed Shield",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Shield with one-use first-hit protection.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "charmed_shield"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_obsidian_blade",
+    "name": "Obsidian Blade",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Ignores Armour Saves.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "obsidian_blade"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_ogre_blade",
+    "name": "Ogre Blade",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+2 Strength when attacking with this weapon.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "ogre_blade"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_sword_of_strife",
+    "name": "Sword of Strife",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+2 Attacks.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "sword_of_strife"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 2
+      }
+    ]
+  },
+  {
+    "id": "magic_item_fencers_blades",
+    "name": "Fencer's Blades",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Paired Weapons. Weapon Skill 10.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "fencers_blades"
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "fixed_weapon_skill",
+          "parameters": {
+            "value": "10"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_sword_of_anti_heroes",
+    "name": "Sword of Anti-Heroes",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "Conditional Strength and Attack bonuses based on enemy characters in contact.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "sword_of_anti_heroes"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_giant_blade",
+    "name": "Giant Blade",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+3 Strength when attacking with this weapon.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "giant_blade"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_sword_of_bloodshed",
+    "name": "Sword of Bloodshed",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+3 Attacks.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "sword_of_bloodshed"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 3
+      }
+    ]
+  },
+  {
+    "id": "magic_item_crown_of_command",
+    "name": "Crown of Command",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Grants Stubborn.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "stubborn"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_arabyan_carpet",
+    "name": "Arabyan Carpet",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Grants Fly. The bearer cannot join units.",
+    "description": "Restricted to Infantry and Monstrous Infantry models on foot. The bearer gains Fly but cannot join other units.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "eligibility": {
+      "allowedTroopTypes": [
+        "infantry",
+        "monstrousInfantry"
+      ]
+    },
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "fly"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_ironcurse_icon",
+    "name": "Ironcurse Icon",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "6++ Ward save against war machine weapons.",
+    "description": "Provides the bearer and their joined unit with a 6++ Ward save against war machine weapons.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "6++",
+            "against": "War Machine Weapons"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_healing_potion",
+    "name": "Healing Potion",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Restores D6 lost Wounds.",
+    "description": "Single use, at the beginning of the bearer's controlling player's turn. Restores D6 previously lost Wounds.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_potion_of_speed",
+    "name": "Potion of Speed",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Temporarily increases Initiative by 3.",
+    "description": "One use only. May be consumed at the beginning of either player's turn, granting +3 Initiative for that turn.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_featherfoe_torc",
+    "name": "Featherfoe Torc",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Flying creatures and their riders re-roll successful close combat hits.",
+    "description": "Flying creatures, including their riders, must re-roll successful close combat hits directed against the bearer or the unit they have joined.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_the_other_tricksters_shard",
+    "name": "The Other Trickster's Shard",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Models in base contact re-roll successful Ward saves.",
+    "description": "Both friendly and enemy models touching the bearer must re-roll successful Ward saves.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_ruby_ring_of_ruin",
+    "name": "Ruby Ring of Ruin",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Bound Spell (Power Level 3): Fireball.",
+    "description": "Contains the Fireball spell from the Lore of Fire as a bound spell with power level 3.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addSpell",
+        "spellId": "fireball",
+        "boundPowerLevel": 3
+      }
+    ]
+  },
+  {
+    "id": "magic_item_fozzriks_folding_fortress",
+    "name": "Fozzrik's Folding Fortress",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Allows placement of a building in the deployment zone.",
+    "description": "Allows a suitable watchtower-sized building to be placed within the bearer's deployment zone before army deployment. A suitable terrain model is required.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_wizarding_hat",
+    "name": "Wizarding Hat",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Level 2 Wizard with a random Battle Magic lore and Stupidity.",
+    "description": "The wearer becomes a Level 2 Wizard using a randomly determined Battle Magic lore and gains Stupidity.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "setWizardLevel",
+        "level": 2
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "stupidity"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_terrifying_mask_of_eee",
+    "name": "The Terrifying Mask of Eee!",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Grants Terror. Other models cannot use the bearer's Leadership.",
+    "description": "The bearer gains Terror, but their Leadership cannot be used by other models.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "terror"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_rampagers_standard",
+    "name": "Rampager's Standard",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "Allows the unit to re-roll its charge distance dice.",
+    "description": "A unit carrying the Rampager's Standard may re-roll its charge distance dice.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_book_of_ashur",
+    "name": "Book of Ashur",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "+1 to casting and dispelling attempts.",
+    "description": "The bearer receives a +1 bonus to casting and dispelling attempts.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_feedback_scroll",
+    "name": "Feedback Scroll",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "May inflict wounds on an enemy Wizard after casting.",
+    "description": "One use only. Instead of attempting to dispel an enemy spell, the bearer may allow the spell to resolve and potentially inflict wounds on its caster based on the power dice used.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_scroll_of_leeching",
+    "name": "Scroll of Leeching",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Generates dispel dice from an enemy casting attempt.",
+    "description": "One use only. Instead of attempting to dispel an enemy spell, the bearer may allow the spell to resolve and add dispel dice based on the number of power dice used to cast it.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_sivejirs_hex_scroll",
+    "name": "Sivejir's Hex Scroll",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "May temporarily transform an enemy Wizard into a frog.",
+    "description": "One use only. Instead of attempting to dispel an enemy spell, the bearer may attempt to temporarily transform its caster into a frog.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_power_scroll",
+    "name": "Power Scroll",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Reduces the casting value of a spell.",
+    "description": "One use only. Reduces the casting value of an eligible spell, subject to the restrictions in the official rulebook update.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_wand_of_jet",
+    "name": "Wand of Jet",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Adds an additional D6 to a casting attempt.",
+    "description": "One use only. The bearer may add an additional D6 to a casting attempt, subject to the normal restrictions of the item.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_forbidden_rod",
+    "name": "Forbidden Rod",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Generates additional power dice at the cost of wounds.",
+    "description": "One use only. The bearer may generate additional power dice but suffers wounds as a consequence.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_tricksters_shard",
+    "name": "Trickster's Shard",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "May inflict wounds on enemy Wizards that dispel spells.",
+    "description": "One use only. During the affected magic phase, enemy Wizards that successfully dispel the bearer's spells risk suffering wounds.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_earthing_rod",
+    "name": "Earthing Rod",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Allows a re-roll on the Miscast table.",
+    "description": "One use only. The bearer may re-roll a result on the Miscast table and must accept the second result.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_dispel_scroll",
+    "name": "Dispel Scroll",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Automatically dispels an eligible enemy spell.",
+    "description": "One use only. The bearer may automatically dispel an enemy spell, subject to the normal restrictions on dispelling spells cast with Irresistible Force.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_power_stone",
+    "name": "Power Stone",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Adds two power dice to a casting attempt.",
+    "description": "One use only. The bearer may use two additional power dice when attempting to cast a spell.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_sceptre_of_stability",
+    "name": "Sceptre of Stability",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Adds an additional D6 to a dispel attempt.",
+    "description": "One use only. The bearer may add an additional D6 to a dispel attempt.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_channelling_staff",
+    "name": "Channelling Staff",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "+1 to channelling attempts.",
+    "description": "The bearer receives a +1 bonus to attempts to channel power and dispel dice.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_scroll_of_shielding",
+    "name": "Scroll of Shielding",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Provides a temporary Ward save against an enemy spell.",
+    "description": "One use only. Instead of attempting to dispel an enemy spell, the bearer may grant the spell's target a 4++ Ward save against wounds caused by that spell.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_staff_of_sorcery",
+    "name": "Staff of Sorcery",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "+1 to dispelling attempts.",
+    "description": "Improves the bearer's dispelling results by one.",
+    "source": "Rulebook",
+    "maxPerArmy": 1,
+    "effects": []
+  }
+]

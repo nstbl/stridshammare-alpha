@@ -1,0 +1,48 @@
+[
+  {
+    "id": "high_elves_bsb_magic_standards",
+    "replace": {
+      "description": "The Battle Standard Bearer may take a magical standard of any cost, or combine a magical standard with other magical items (including runic items where applicable) up to 50 points in total.",
+      "eligibility": {
+        "incompatibleSelectionSubcategories": []
+      },
+      "combinedPointsAllowance": {
+        "otherGroupIds": [
+          "high_elves_magic_items_50"
+        ],
+        "maxPoints": 50
+      }
+    }
+  },
+  {
+    "id": "dark_elves_bsb_magic_standards",
+    "replace": {
+      "description": "The Battle Standard Bearer may take a magical standard of any cost, or combine a magical standard with other magical items (including runic items where applicable) up to 50 points in total.",
+      "eligibility": {
+        "incompatibleSelectionSubcategories": []
+      },
+      "combinedPointsAllowance": {
+        "otherGroupIds": [
+          "dark_elves_magic_items_50",
+          "dark_elves_magic_weapons_50"
+        ],
+        "maxPoints": 50
+      }
+    }
+  },
+  {
+    "id": "dwarfs_thane_runic_standard",
+    "replace": {
+      "description": "The Battle Standard Bearer may take a magical standard of any cost, or combine a magical standard with other magical items (including runic items where applicable) up to 50 points in total.",
+      "eligibility": {
+        "incompatibleSelectionSubcategories": []
+      },
+      "combinedPointsAllowance": {
+        "otherGroupIds": [
+          "dwarfs_thane_runic_items"
+        ],
+        "maxPoints": 50
+      }
+    }
+  }
+]

@@ -1,0 +1,1382 @@
+[
+  {
+    "id": "equipment_dragon_armour",
+    "name": "Dragon Armour",
+    "category": "equipment",
+    "tags": [
+      "body_armour"
+    ],
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "dragon_armour"
+      }
+    ],
+    "eligibility": {
+      "incompatibleSelectionIds": [
+        "equipment_lion_cloak"
+      ]
+    }
+  },
+  {
+    "id": "equipment_ithilmar_barding",
+    "name": "Ithilmar Barding",
+    "category": "equipment",
+    "tags": [
+      "barding"
+    ],
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "ithilmar_barding"
+      }
+    ]
+  },
+  {
+    "id": "equipment_lion_cloak",
+    "name": "Lion Cloak",
+    "category": "equipment",
+    "tags": [
+      "cloak"
+    ],
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "lion_cloak"
+      }
+    ]
+  },
+  {
+    "id": "command_high_elves_sentinel",
+    "name": "Sentinel",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_high_elves_hawkeye",
+    "name": "Hawkeye",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "bs",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_high_elves_sea_master",
+    "name": "Sea Master",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_high_elves_high_helm",
+    "name": "High Helm",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_high_elves_harbinger",
+    "name": "Harbinger",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "bs",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "equipment_ellyrian_reavers_bow_replacement",
+    "name": "Replace spear with bow",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "removeSelection",
+        "selectionId": "equipment_spear"
+      },
+      {
+        "type": "addWeapon",
+        "weaponId": "bow"
+      }
+    ]
+  },
+  {
+    "id": "command_high_elves_bladelord",
+    "name": "Bladelord",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "magic_item_banner_of_the_world_dragon",
+    "name": "Banner of the World Dragon",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "Conditional 2++ Ward save for the unit. Nearby Dragons gain Stubborn.",
+    "description": "Models in the unit receive a 2++ Ward save against wounds inflicted by spells, magic weapons and magical attacks. Friendly and enemy Dragons within 12 inches of the banner benefit from Stubborn.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "2++",
+            "against": "wounds caused by spells, magic weapons and magical attacks"
+          }
+        },
+        "target": "unitModels"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_reaver_bow",
+    "name": "Reaver Bow",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "30\" range, Strength +1, Multiple Shots (3), Volley Fire.",
+    "description": "A magical ranged weapon that fires at one point above the wielder's Strength characteristic and has the Multiple Shots (3) and Volley Fire special rules.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "reaver_bow"
+      }
+    ]
+  },
+  {
+    "id": "command_high_elves_guardian",
+    "name": "Guardian",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_high_elves_keeper_of_the_flame",
+    "name": "Keeper of the Flame",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_high_elves_shadow_walker",
+    "name": "Shadow-walker",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "bs",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "command_high_elves_drakemaster",
+    "name": "Drakemaster",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "magic_item_armour_of_caledor",
+    "name": "Armour of Caledor",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Fixed 2+ Armour save, 6++ Ward save and Fireborn.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "armour_of_caledor"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_shadow_armour",
+    "name": "Shadow Armour",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "5+ Armour save, Scouts and Strider.",
+    "description": "Restricted to models on foot.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "eligibility": {
+      "allowedTroopTypes": [
+        "infantry"
+      ]
+    },
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "shadow_armour"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_shield_of_the_merwyrm",
+    "name": "Shield of the Merwyrm",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "summary": "Shield with a special 4++ Parry save.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "shield_of_the_merwyrm"
+      }
+    ]
+  },
+  {
+    "id": "equipment_eagle_eye_bolt_thrower",
+    "name": "Eagle Eye Bolt Thrower",
+    "category": "equipment",
+    "summary": "Exchange one Sea Guard Crew member for an Eagle Eye Bolt Thrower.",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "eagle_eye_bolt_thrower"
+      },
+      {
+        "type": "modifyAttachmentQuantity",
+        "attachmentPath": [
+          "crew"
+        ],
+        "modifier": -1
+      }
+    ]
+  },
+  {
+    "id": "upgrade_high_elves_swiftsense",
+    "name": "Swiftsense",
+    "category": "upgrade",
+    "source": "High Elves",
+    "summary": "Grants Always Strikes First.",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "always_strikes_first"
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_high_elves_shredding_talons",
+    "name": "Shredding Talons",
+    "category": "upgrade",
+    "source": "High Elves",
+    "summary": "Grants Armour Piercing.",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "armour_piercing"
+        }
+      }
+    ]
+  },
+  {
+    "id": "equipment_bow_of_avelorn",
+    "name": "Bow of Avelorn",
+    "category": "equipment",
+    "tags": [
+      "ranged_weapon"
+    ],
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "bow_of_avelorn"
+      }
+    ]
+  },
+  {
+    "id": "command_high_elves_high_sister",
+    "name": "High Sister",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "bs",
+        "modifier": 1
+      }
+    ]
+  },
+  {
+    "id": "magic_item_blade_of_leaping_gold",
+    "name": "Blade of Leaping Gold",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+3 Attacks. Rolls of 6 To Wound ignore Armour saves.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "blade_of_leaping_gold"
+      },
+      {
+        "type": "modifyCharacteristic",
+        "characteristic": "a",
+        "modifier": 3
+      }
+    ]
+  },
+  {
+    "id": "magic_item_star_lance",
+    "name": "Star Lance",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "summary": "+3 Strength and ignores Armour saves when charging.",
+    "description": "Mounted characters only. May only be used during a turn in which the bearer successfully charged. Otherwise, or if the mount has been slain, the bearer must fight with another weapon.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "eligibility": {
+      "requiresCharacter": true,
+      "allowedTroopTypes": [
+        "cavalry",
+        "monstrousCavalry",
+        "chariot",
+        "monster"
+      ]
+    },
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "star_lance"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_golden_crown_of_atrazar",
+    "name": "Golden Crown of Atrazar",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "summary": "One-use 2++ Ward save against the first wounding hit.",
+    "description": "One use only. Grants a 2++ Ward save against the first wounding hit suffered by the bearer, including protection against associated Killing Blow and Multiple Wounds effects.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_moranions_wayshard",
+    "name": "Moranion's Wayshard",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Grants Ambushers to the bearer and potentially an eligible infantry unit.",
+    "description": "Restricted to models on foot. The bearer gains Ambushers and may confer it upon a friendly High Elves Archers or Spearmen unit of no more than 30 models before deployment. The bearer must accompany that unit until the turn following its arrival.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "eligibility": {
+      "allowedTroopTypes": [
+        "infantry"
+      ]
+    },
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ambushers"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_khaines_ring_of_fury",
+    "name": "Khaine's Ring of Fury",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Bound Spell (Power Level 3): Soul Quench.",
+    "description": "Contains Soul Quench from the Lore of High Magic as a bound spell with power level 3.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addSpell",
+        "spellId": "soul_quench",
+        "boundPowerLevel": 3
+      }
+    ]
+  },
+  {
+    "id": "magic_item_gem_of_sunfire",
+    "name": "Gem of Sunfire",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "One-use +1 To Wound for attacks with Flaming Attacks.",
+    "description": "One use only. For the turn of activation, the bearer's spells, shooting and melee attacks, including those of their mount, gain +1 To Wound if they have Flaming Attacks. Natural rolls of 1 still fail.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "magic_item_cloak_of_beards",
+    "name": "Cloak of Beards",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "summary": "Causes Fear, or Terror against Dwarfs.",
+    "description": "The bearer causes Fear, replaced by Terror against models from Warhammer: Dwarfs. Dwarf models attacking the bearer gain Hatred. At the beginning of each Close Combat phase, eligible magical items carried by Dwarfs in base contact are individually destroyed on a D6 roll of 4+. Mount items and already expended single-use items or miscast bound-spell items are exempt.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "fear"
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "terror",
+          "parameters": {
+            "target": "Dwarfs"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_elven_steed",
+    "name": "Elven Steed",
+    "category": "mount",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_elven_steed",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_ithilmar_barded_elven_steed",
+    "name": "Ithilmar Barded Elven Steed",
+    "category": "mount",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_ithilmar_barded_elven_steed",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_great_eagle",
+    "name": "Great Eagle",
+    "category": "mount",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_great_eagle",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_high_elves_mounted_eagle_swiftsense",
+    "name": "Swiftsense",
+    "category": "upgrade",
+    "source": "High Elves",
+    "summary": "Grants Always Strikes First to the Great Eagle.",
+    "effects": [
+      {
+        "type": "addRule",
+        "target": "attachment",
+        "attachmentPath": [
+          "mount"
+        ],
+        "rule": {
+          "ruleId": "always_strikes_first"
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_high_elves_mounted_eagle_shredding_talons",
+    "name": "Shredding Talons",
+    "category": "upgrade",
+    "source": "High Elves",
+    "summary": "Grants Armour Piercing to the Great Eagle.",
+    "effects": [
+      {
+        "type": "addRule",
+        "target": "attachment",
+        "attachmentPath": [
+          "mount"
+        ],
+        "rule": {
+          "ruleId": "armour_piercing"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_griffon",
+    "name": "Griffon",
+    "category": "mount",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_griffon",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_high_elves_mounted_griffon_swiftsense",
+    "name": "Swiftsense",
+    "category": "upgrade",
+    "source": "High Elves",
+    "summary": "Grants Always Strikes First to the Griffon.",
+    "effects": [
+      {
+        "type": "addRule",
+        "target": "attachment",
+        "attachmentPath": [
+          "mount"
+        ],
+        "rule": {
+          "ruleId": "always_strikes_first"
+        }
+      }
+    ]
+  },
+  {
+    "id": "upgrade_high_elves_mounted_griffon_swooping_strike",
+    "name": "Swooping Strike",
+    "category": "upgrade",
+    "source": "High Elves",
+    "summary": "Grants Devastating Charge and +1 Strength when charging.",
+    "effects": [
+      {
+        "type": "addRule",
+        "target": "attachment",
+        "attachmentPath": [
+          "mount"
+        ],
+        "rule": {
+          "ruleId": "swooping_strike"
+        }
+      },
+      {
+        "type": "addRule",
+        "target": "attachment",
+        "attachmentPath": [
+          "mount"
+        ],
+        "rule": {
+          "ruleId": "devastating_charge"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_sun_dragon",
+    "name": "Sun Dragon",
+    "category": "mount",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_sun_dragon",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_moon_dragon",
+    "name": "Moon Dragon",
+    "category": "mount",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_moon_dragon",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_star_dragon",
+    "name": "Star Dragon",
+    "category": "mount",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_star_dragon",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_tiranoc_chariot",
+    "name": "Tiranoc Chariot",
+    "category": "mount",
+    "source": "High Elves",
+    "summary": "The character replaces one of the chariot's crew members.",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_tiranoc_chariot",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "modifyAttachmentQuantity",
+        "attachmentPath": [
+          "mount",
+          "crew"
+        ],
+        "modifier": -1
+      }
+    ]
+  },
+  {
+    "id": "magic_lore_high_magic",
+    "name": "High Magic",
+    "category": "magic",
+    "subcategory": "magic_lore",
+    "effects": [
+      {
+        "type": "setMagicLore",
+        "loreId": "high_magic"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_book_of_hoeth",
+    "name": "Book of Hoeth",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "summary": "Re-roll one eligible die per casting or dispelling attempt.",
+    "description": "The bearer may re-roll a single die in each casting or dispelling attempt. Results of 6 cannot be re-rolled using the Book of Hoeth.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "effects": []
+  },
+  {
+    "id": "mount_high_elves_frostheart_phoenix",
+    "name": "Frostheart Phoenix",
+    "category": "mount",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_frostheart_phoenix",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_flamespyre_phoenix",
+    "name": "Flamespyre Phoenix",
+    "category": "mount",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_flamespyre_phoenix",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_skycutter",
+    "name": "Lothern Skycutter",
+    "category": "mount",
+    "source": "High Elves",
+    "summary": "The Sea Helm replaces one crew member and gains the benefits of Windrider.",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_skycutter",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "modifyAttachmentQuantity",
+        "attachmentPath": [
+          "mount",
+          "crew"
+        ],
+        "modifier": -1
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "windrider"
+        }
+      },
+      {
+        "type": "addRule",
+        "target": "attachment",
+        "attachmentPath": [
+          "mount"
+        ],
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "4++",
+            "against": "shooting attacks"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_sunfang",
+    "name": "Sunfang",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "maxPerArmy": 1,
+    "summary": "+3 Strength, Flaming Attacks and a single-use Breath Weapon.",
+    "description": "In addition to its melee profile, Sunfang allows its bearer to unleash one magical Strength 4 Breath Weapon with Flaming Attacks during the battle.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "sunfang"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_dragon_armour_of_aenarion",
+    "name": "Dragon Armour of Aenarion",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "maxPerArmy": 1,
+    "summary": "Fixed 1+ Armour save, 4++ Ward save and Fireborn.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "dragon_armour_of_aenarion"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_heart_of_avelorn",
+    "name": "Heart of Avelorn",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "maxPerArmy": 1,
+    "summary": "Magic Resistance (2) and single-use protection from a fatal wound.",
+    "description": "The Heart grants Magic Resistance (2). When Tyrion suffers an otherwise fatal unsaved wound, a D6 roll of 2+ prevents that wound and destroys the Heart. This protection also applies to fatal wounds caused by Killing Blow, Heroic Killing Blow and Multiple Wounds.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "magic_resistance",
+          "parameters": {
+            "value": "2"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_sword_of_teclis",
+    "name": "Sword of Teclis",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "maxPerArmy": 1,
+    "summary": "Wounds on 2+ and ignores Armour saves.",
+    "description": "Hits inflicted with this weapon wound on a roll of 2 or higher, and the resulting wounds bypass Armour saves.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "sword_of_teclis"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_moon_staff_of_lileath",
+    "name": "Moon Staff of Lileath",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "maxPerArmy": 1,
+    "summary": "Single-use casting enhancement or miscast protection.",
+    "description": "Once per battle, Teclis may activate the staff at the beginning of his Magic phase to receive an additional power die for each casting attempt that phase, provided he uses at least one die from the power pool. Alternatively, he may activate it before determining the consequences of a miscast to negate its result. Either use reduces his Strength and Toughness to 1 for the remainder of the battle.",
+    "source": "High Elves",
+    "effects": []
+  },
+  {
+    "id": "magic_item_scroll_of_hoeth",
+    "name": "Scroll of Hoeth",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "maxPerArmy": 1,
+    "summary": "Single-use automatic dispel with a chance to erase the enemy spell.",
+    "description": "Once per battle, Teclis may use the scroll to automatically dispel an enemy spell that was not cast with Irresistible Force. Afterwards, Teclis and the enemy caster each roll a D6. If Teclis rolls higher, the enemy caster loses knowledge of that spell.",
+    "source": "High Elves",
+    "effects": []
+  },
+  {
+    "id": "magic_item_war_crown_of_saphery",
+    "name": "War Crown of Saphery",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "maxPerArmy": 1,
+    "summary": "Increases Teclis' Wizard Level from 4 to 5.",
+    "description": "The crown increases Teclis' natural Wizard Level by one while he possesses it.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "setWizardLevel",
+        "level": 5
+      }
+    ]
+  },
+  {
+    "id": "magic_lore_teclis_battle_magic",
+    "name": "Battle Magic",
+    "category": "magic",
+    "subcategory": "magic_lore",
+    "summary": "One chosen spell from each of the eight Battle Magic lores.",
+    "description": "Teclis chooses one spell from each of the Lores of Fire, Beasts, Metal, Light, Life, Heavens, Shadow and Death.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_fire"
+      },
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_beasts"
+      },
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_metal"
+      },
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_light"
+      },
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_life"
+      },
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_heavens"
+      },
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_shadow"
+      },
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_death"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_shieldstone_of_isha",
+    "name": "The Shieldstone of Isha",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "maxPerArmy": 1,
+    "summary": "5++ Ward save against non-magical attacks for Alarielle and her unit.",
+    "description": "Alarielle and the models in her unit receive a 5++ Ward save against attacks that are not magical.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "5++",
+            "against": "non-magical attacks"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_stave_of_avelorn",
+    "name": "Stave of Avelorn",
+    "category": "magicItem",
+    "subcategory": "arcane_item",
+    "maxPerArmy": 1,
+    "summary": "Single-use ability to attempt to cast a spell again.",
+    "description": "Once per battle during the Magic phase, Alarielle may immediately repeat a casting attempt for a spell she has already attempted that phase, regardless of whether the earlier attempt succeeded, failed or resulted in a miscast. Normal casting rules apply to the repeated attempt.",
+    "source": "High Elves",
+    "effects": []
+  },
+  {
+    "id": "magic_item_star_of_avelorn",
+    "name": "Star of Avelorn",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "maxPerArmy": 1,
+    "summary": "Restores one lost Wound to a nearby friendly character.",
+    "description": "At the beginning of each friendly Movement phase, Alarielle selects a friendly character within 12 inches to recover one previously lost Wound. She may heal herself only when no other eligible target is within range.",
+    "source": "High Elves",
+    "effects": []
+  },
+  {
+    "id": "magic_item_fangsword_of_eltharion",
+    "name": "Fangsword of Eltharion",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "maxPerArmy": 1,
+    "summary": "+2 Strength and ignores Armour saves.",
+    "description": "The Fangsword increases the Strength of attacks made with it by 2 and prevents Armour saves against the resulting wounds.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "fangsword_of_eltharion"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_helm_of_yvresse",
+    "name": "Helm of Yvresse",
+    "category": "magicItem",
+    "subcategory": "magic_armour",
+    "maxPerArmy": 1,
+    "summary": "+1 Armour save and a 5++ Ward save for Eltharion and his mount.",
+    "description": "The Helm improves Eltharion's Armour save by one and provides a 5++ Ward save to both Eltharion and Stormwing, if present.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addArmour",
+        "armourId": "helm_of_yvresse"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_talisman_of_hoeth",
+    "name": "Talisman of Hoeth",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "maxPerArmy": 1,
+    "summary": "Wizard Level 2 and Magic Resistance (1).",
+    "description": "The Talisman grants Eltharion Magic Resistance (1) and makes him a Level 2 Wizard using one of the eight Battle Magic lores.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "setWizardLevel",
+        "level": 2
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "magic_resistance",
+          "parameters": {
+            "value": "1"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_stormwing",
+    "name": "Stormwing",
+    "category": "mount",
+    "summary": "Mounts Eltharion on Stormwing and grants a lance.",
+    "description": "Eltharion rides his named Griffon, Stormwing, and carries a lance. Stormwing benefits from the Helm of Yvresse's 5++ Ward save.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_stormwing",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "addWeapon",
+        "weaponId": "lance"
+      },
+      {
+        "type": "addRule",
+        "target": "attachment",
+        "attachmentPath": [
+          "mount"
+        ],
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "5++"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_moonbow",
+    "name": "The Moonbow",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "maxPerArmy": 1,
+    "summary": "36\" range, Strength 7, bolt thrower.",
+    "description": "A magical ranged weapon that follows the bolt thrower rules and may be fired after ordinary movement. Dark Elf units suffering casualties from the Moonbow receive a temporary Leadership penalty.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "moonbow"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_stone_of_midnight",
+    "name": "Stone of Midnight",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "maxPerArmy": 1,
+    "summary": "4++ Ward save and -1 To Hit for enemy shooting.",
+    "description": "Grants Alith Anar a 4++ Ward save. Enemy shooting attacks against him or a unit he has joined suffer a -1 To Hit modifier.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "ward_save",
+          "parameters": {
+            "value": "4++"
+          }
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "stone_of_midnight"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_shadow_crown",
+    "name": "The Shadow Crown",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "maxPerArmy": 1,
+    "summary": "Grants Swiftstride to Alith Anar and his unit.",
+    "description": "Alith Anar and any unit he has joined benefit from the Swiftstride special rule.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "swiftstride"
+        }
+      },
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "shadow_crown"
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_phoenix_blade",
+    "name": "The Phoenix Blade",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "maxPerArmy": 1,
+    "summary": "+1 Strength, Flaming Attacks and Multiple Wounds (D3).",
+    "description": "Attacks made with the Phoenix Blade gain one point of Strength, are flaming and inflict D3 wounds per unsaved wound.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "phoenix_blade"
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_ashtari",
+    "name": "Ashtari",
+    "category": "mount",
+    "source": "High Elves",
+    "summary": "Mounts Caradryan on Ashtari, his named Frostheart Phoenix.",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_ashtari",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "magic_item_chayal",
+    "name": "Chayal",
+    "category": "magicItem",
+    "subcategory": "magic_weapon",
+    "maxPerArmy": 1,
+    "summary": "+2 Strength, Killing Blow and Paired Weapons.",
+    "description": "Korhil wields Chayal together with his hand weapon, gaining increased Strength, Killing Blow and an additional Attack.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addWeapon",
+        "weaponId": "chayal"
+      }
+    ]
+  },
+  {
+    "id": "magic_item_pelt_of_charandis",
+    "name": "Pelt of Charandis",
+    "category": "magicItem",
+    "subcategory": "talisman",
+    "maxPerArmy": 1,
+    "summary": "Conditional Armour save bonuses and protection against Poisoned Attacks.",
+    "description": "Provides additional protection against close combat and non-magical shooting attacks, and prevents Poisoned Attacks from wounding Korhil automatically.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addRule",
+        "rule": {
+          "ruleId": "pelt_of_charandis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount_high_elves_lion_chariot",
+    "name": "Lion Chariot",
+    "category": "mount",
+    "summary": "Korhil replaces one of the Lion Chariot's crew members.",
+    "source": "High Elves",
+    "effects": [
+      {
+        "type": "addAttachment",
+        "attachment": {
+          "id": "mount",
+          "modelDefinitionId": "high_elves_lion_chariot",
+          "role": "mount",
+          "quantity": 1,
+          "costIncluded": true
+        }
+      },
+      {
+        "type": "modifyAttachmentQuantity",
+        "attachmentPath": [
+          "mount",
+          "crew"
+        ],
+        "modifier": -1
+      }
+    ]
+  },
+  {
+    "id": "magic_item_horn_of_isha",
+    "name": "Horn of Isha",
+    "category": "magicItem",
+    "subcategory": "enchanted_item",
+    "maxPerArmy": 1,
+    "summary": "One use only. Grants the bearer's unit +1 To Hit for a turn.",
+    "description": "May be activated at the beginning of a friendly Movement phase. Until the turn ends, models in the bearer's unit gain +1 To Hit with shooting and close combat attacks.",
+    "source": "High Elves",
+    "requiredArmyUnitIds": [
+      "high_elves_alarielle"
+    ],
+    "effects": []
+  },
+  {
+    "id": "magic_item_banner_of_avelorn",
+    "name": "Banner of Avelorn",
+    "category": "magicItem",
+    "subcategory": "magic_standard",
+    "summary": "+4 to eligible friendly Light and Life casting attempts.",
+    "description": "Friendly Wizards receive a +4 casting modifier when casting spells from the Lore of Light or Lore of Life that target the unit carrying this banner. This benefit ends if Alarielle is slain.",
+    "source": "High Elves",
+    "maxPerArmy": 1,
+    "requiredArmyUnitIds": [
+      "high_elves_alarielle"
+    ],
+    "effects": []
+  }
+]

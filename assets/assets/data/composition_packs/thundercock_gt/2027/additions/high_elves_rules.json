@@ -1,0 +1,10 @@
+[
+  {
+    "id": "thundercock_high_magic_lore_attribute",
+    "name": "High Magic — Lore Attribute",
+    "summary": "Improves general and conditional Ward saves.",
+    "description": "When the High Magic lore attribute improves a model’s Ward save, it improves both its general Ward save and all its conditional Ward saves. A model that has only conditional Ward saves also gains a general 6++ Ward save. Apply the normal duration and other restrictions of the lore attribute.",
+    "source": "Thundercock GT 2027 Player Pack",
+    "sourcePage": 15
+  }
+]

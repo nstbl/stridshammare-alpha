@@ -1,0 +1,1413 @@
+[
+  {
+    "id": "dwarfs_warrior",
+    "name": "Dwarf Warrior",
+    "baseCost": 8,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 4,
+      "bs": 3,
+      "s": 3,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "shieldwall"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_heavy_armour"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_veteran_command"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_longbeard",
+    "name": "Longbeard",
+    "baseCost": 12,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 5,
+      "bs": 3,
+      "s": 4,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "shieldwall"
+      },
+      {
+        "ruleId": "immune_to_psychology"
+      },
+      {
+        "ruleId": "old_grumblers"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_heavy_armour"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_longbeards_runic_standard",
+      "dwarfs_longbeards_command"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_quarreller",
+    "name": "Quarreller",
+    "baseCost": 12,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 4,
+      "bs": 3,
+      "s": 3,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "shieldwall"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_heavy_armour",
+      "equipment_dwarf_crossbow"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_veteran_command"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_thunderer",
+    "name": "Thunderer",
+    "baseCost": 12,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 4,
+      "bs": 3,
+      "s": 3,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "shieldwall"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_heavy_armour",
+      "equipment_dwarf_handgun"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_veteran_command",
+      "dwarfs_thunderer_veteran_equipment"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_hammerer",
+    "name": "Hammerer",
+    "baseCost": 14,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 5,
+      "bs": 3,
+      "s": 4,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "shieldwall"
+      },
+      {
+        "ruleId": "stubborn"
+      },
+      {
+        "ruleId": "kingsguard"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_heavy_armour",
+      "equipment_great_weapon"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_hammerers_runic_standard",
+      "dwarfs_hammerers_command"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_ironbreaker",
+    "name": "Ironbreaker",
+    "baseCost": 14,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 5,
+      "bs": 3,
+      "s": 4,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 1,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "shieldwall_of_gromril"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_gromril_armour",
+      "equipment_shield"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_ironbreakers_command",
+      "dwarfs_ironbeard_equipment",
+      "dwarfs_ironbreakers_runic_standard"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_miner",
+    "name": "Miner",
+    "baseCost": 10,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 4,
+      "bs": 3,
+      "s": 3,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "underground_advance"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_heavy_armour",
+      "equipment_great_weapon"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_miners_command",
+      "dwarfs_prospector_equipment"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_slayer",
+    "name": "Slayer",
+    "baseCost": 12,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 4,
+      "bs": 3,
+      "s": 3,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 1,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "deathblow"
+      },
+      {
+        "ruleId": "slayer"
+      },
+      {
+        "ruleId": "slayer_axes"
+      },
+      {
+        "ruleId": "slayer_cult"
+      },
+      {
+        "ruleId": "unbreakable"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_array_of_axes"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_slayers_command",
+      "dwarfs_slayers_runic_standard",
+      "dwarfs_giant_slayer_runic_weapon"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_war_machine_crew",
+    "name": "Dwarf Crew",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 4,
+      "bs": 3,
+      "s": 3,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "stubborn"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_bolt_thrower",
+    "name": "Bolt Thrower",
+    "baseCost": 55,
+    "troopType": "warMachine",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": null,
+      "t": 7,
+      "w": 3,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [],
+    "defaultSelectionIds": [
+      "equipment_bolt_thrower"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "dwarfs_war_machine_crew",
+        "role": "crew",
+        "quantity": 3,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_grudge_thrower",
+    "name": "Grudge Thrower",
+    "baseCost": 80,
+    "troopType": "warMachine",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": null,
+      "t": 7,
+      "w": 3,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [],
+    "defaultSelectionIds": [
+      "equipment_stone_thrower"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "dwarfs_war_machine_crew",
+        "role": "crew",
+        "quantity": 3,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_cannon",
+    "name": "Cannon",
+    "baseCost": 120,
+    "troopType": "warMachine",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": null,
+      "t": 7,
+      "w": 3,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [],
+    "defaultSelectionIds": [
+      "equipment_cannon"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "dwarfs_war_machine_crew",
+        "role": "crew",
+        "quantity": 3,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_organ_gun",
+    "name": "Organ Gun",
+    "baseCost": 120,
+    "troopType": "warMachine",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": null,
+      "t": 7,
+      "w": 3,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "organ_fire"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_organ_gun"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "dwarfs_war_machine_crew",
+        "role": "crew",
+        "quantity": 3,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_flame_cannon",
+    "name": "Flame Cannon",
+    "baseCost": 140,
+    "troopType": "warMachine",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": null,
+      "t": 7,
+      "w": 3,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "sheet_of_fire"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_flame_cannon"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "dwarfs_war_machine_crew",
+        "role": "crew",
+        "quantity": 3,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_gyrocopter",
+    "name": "Gyrocopter",
+    "baseCost": 80,
+    "troopType": "unique",
+    "stats": {
+      "m": 1,
+      "ws": 4,
+      "bs": 3,
+      "s": 4,
+      "t": 5,
+      "w": 3,
+      "i": 2,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "dive_bomb"
+      },
+      {
+        "ruleId": "fly"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_copter_armour",
+      "equipment_dwarf_steam_gun"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_gyrocopter_weapon",
+      "dwarfs_gyrocopter_vanguard"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_gyrobomber",
+    "name": "Gyrobomber",
+    "baseCost": 125,
+    "troopType": "unique",
+    "stats": {
+      "m": 1,
+      "ws": 4,
+      "bs": 3,
+      "s": 4,
+      "t": 5,
+      "w": 3,
+      "i": 2,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "bombing_run"
+      },
+      {
+        "ruleId": "fly"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_copter_armour",
+      "equipment_clattergun"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_irondrake",
+    "name": "Irondrake",
+    "baseCost": 15,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 5,
+      "bs": 3,
+      "s": 4,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 1,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_drakegun",
+      "equipment_forge_proven_gromril_armour"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_irondrakes_command",
+      "dwarfs_ironwarden_weapon",
+      "dwarfs_ironwarden_equipment",
+      "dwarfs_irondrakes_runic_standard"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_ranger",
+    "name": "Ranger",
+    "baseCost": 14,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 4,
+      "bs": 3,
+      "s": 3,
+      "t": 4,
+      "w": 1,
+      "i": 2,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "scouts"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_great_weapon",
+      "equipment_throwing_axes",
+      "equipment_dwarf_crossbow",
+      "equipment_heavy_armour"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_rangers_command"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_thane",
+    "name": "Thane",
+    "baseCost": 65,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 6,
+      "bs": 4,
+      "s": 4,
+      "t": 5,
+      "w": 2,
+      "i": 3,
+      "a": 3,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "shieldwall"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_gromril_armour"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_thane_armament",
+      "dwarfs_thane_equipment",
+      "dwarfs_thane_runic_items",
+      "dwarfs_thane_battle_standard_bearer",
+      "dwarfs_thane_runic_standard"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_runesmith",
+    "name": "Runesmith",
+    "baseCost": 60,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 5,
+      "bs": 4,
+      "s": 4,
+      "t": 4,
+      "w": 2,
+      "i": 2,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "shieldwall"
+      },
+      {
+        "ruleId": "armour_piercing"
+      },
+      {
+        "ruleId": "forgefire"
+      },
+      {
+        "ruleId": "magic_resistance",
+        "parameters": {
+          "value": "1"
+        }
+      },
+      {
+        "ruleId": "rune_lore"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_gromril_armour"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_runesmith_equipment",
+      "dwarfs_runesmith_runic_items"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_shieldbearers",
+    "name": "Shieldbearers",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 5,
+      "bs": 3,
+      "s": 4,
+      "t": null,
+      "w": null,
+      "i": 3,
+      "a": 2,
+      "ld": null
+    },
+    "rules": [],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_anvil_guards",
+    "name": "Anvil Guards",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 5,
+      "bs": 3,
+      "s": 4,
+      "t": null,
+      "w": null,
+      "i": 2,
+      "a": 2,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "armour_piercing"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_dwarf_lord",
+    "name": "Dwarf Lord",
+    "baseCost": 145,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 7,
+      "bs": 4,
+      "s": 4,
+      "t": 5,
+      "w": 3,
+      "i": 4,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "shieldwall"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_gromril_armour"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_dwarf_lord_armament",
+      "dwarfs_dwarf_lord_equipment",
+      "dwarfs_dwarf_lord_bearers",
+      "dwarfs_dwarf_lord_runic_items"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_runelord",
+    "name": "Runelord",
+    "baseCost": 120,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 6,
+      "bs": 4,
+      "s": 4,
+      "t": 5,
+      "w": 3,
+      "i": 3,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "shieldwall"
+      },
+      {
+        "ruleId": "armour_piercing"
+      },
+      {
+        "ruleId": "forgefire"
+      },
+      {
+        "ruleId": "magic_resistance",
+        "parameters": {
+          "value": "2"
+        }
+      },
+      {
+        "ruleId": "rune_lore"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_gromril_armour"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_runelord_equipment",
+      "dwarfs_runelord_anvil",
+      "dwarfs_runelord_runic_items"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_daemon_slayer",
+    "name": "Daemon Slayer",
+    "baseCost": 120,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 7,
+      "bs": 3,
+      "s": 4,
+      "t": 5,
+      "w": 3,
+      "i": 5,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "deathblow"
+      },
+      {
+        "ruleId": "slayer"
+      },
+      {
+        "ruleId": "slayer_axes"
+      },
+      {
+        "ruleId": "slayer_cult"
+      },
+      {
+        "ruleId": "unbreakable"
+      },
+      {
+        "ruleId": "dragon_slayer"
+      },
+      {
+        "ruleId": "daemon_slayer"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_array_of_axes"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_daemon_slayer_runic_items"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_dragon_slayer",
+    "name": "Dragon Slayer",
+    "baseCost": 70,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 6,
+      "bs": 3,
+      "s": 4,
+      "t": 5,
+      "w": 2,
+      "i": 4,
+      "a": 3,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "deathblow"
+      },
+      {
+        "ruleId": "slayer"
+      },
+      {
+        "ruleId": "slayer_axes"
+      },
+      {
+        "ruleId": "slayer_cult"
+      },
+      {
+        "ruleId": "unbreakable"
+      },
+      {
+        "ruleId": "dragon_slayer"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_array_of_axes"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_dragon_slayer_runic_items"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_master_engineer",
+    "name": "Master Engineer",
+    "baseCost": 70,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 4,
+      "bs": 4,
+      "s": 4,
+      "t": 4,
+      "w": 2,
+      "i": 2,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "artillery_master"
+      },
+      {
+        "ruleId": "entrenchment"
+      },
+      {
+        "ruleId": "stand_back_sir"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_gromril_armour"
+    ],
+    "selectionGroupIds": [
+      "dwarfs_master_engineer_equipment",
+      "dwarfs_master_engineer_pistols",
+      "dwarfs_master_engineer_runic_items"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_belegar_ironhammer",
+    "isSpecialCharacter": true,
+    "name": "Belegar Ironhammer",
+    "baseCost": 305,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 8,
+      "bs": 4,
+      "s": 4,
+      "t": 5,
+      "w": 3,
+      "i": 4,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "revenge_incarnate"
+      },
+      {
+        "ruleId": "stubborn"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_gromril_armour",
+      "equipment_dwarfs_oath_stone",
+      "magic_item_hammer_of_angrund",
+      "magic_item_shield_of_defiance"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_grimm_burloksson",
+    "isSpecialCharacter": true,
+    "name": "Grimm Burloksson",
+    "baseCost": 165,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 4,
+      "bs": 5,
+      "s": 6,
+      "t": 4,
+      "w": 2,
+      "i": 2,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "entrenchment"
+      },
+      {
+        "ruleId": "master_of_accuracy"
+      },
+      {
+        "ruleId": "stand_back_sir"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_gromril_armour",
+      "equipment_brace_of_dwarf_pistols",
+      "magic_item_cog_axe",
+      "magic_item_grudge_raker"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_thorgrim_grudgebearer",
+    "isSpecialCharacter": true,
+    "name": "Thorgrim Grudgebearer",
+    "baseCost": 650,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 7,
+      "bs": 6,
+      "s": 4,
+      "t": 5,
+      "w": 7,
+      "i": 4,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "high_king"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_dwarfs_throne_of_power",
+      "magic_item_axe_of_grimnir",
+      "magic_item_armour_of_skaldour",
+      "magic_item_dragon_crown_of_karaz",
+      "magic_item_great_book_of_grudges"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_thronebearers",
+    "name": "Thronebearers",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 5,
+      "bs": 3,
+      "s": 4,
+      "t": null,
+      "w": null,
+      "i": 3,
+      "a": 4,
+      "ld": null
+    },
+    "rules": [],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_thorek_ironbrow",
+    "isSpecialCharacter": true,
+    "name": "Thorek Ironbrow",
+    "baseCost": 435,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 6,
+      "bs": 4,
+      "s": 4,
+      "t": 5,
+      "w": 3,
+      "i": 3,
+      "a": 2,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "armour_piercing"
+      },
+      {
+        "ruleId": "magic_resistance",
+        "parameters": {
+          "value": "3"
+        }
+      },
+      {
+        "ruleId": "rune_lore"
+      },
+      {
+        "ruleId": "kraggi_assistant_at_the_forge"
+      },
+      {
+        "ruleId": "master_of_ancient_lore"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_dwarfs_anvil_of_doom",
+      "magic_item_klad_brakak",
+      "magic_item_thoreks_rune_armour"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_ungrim_ironfist",
+    "isSpecialCharacter": true,
+    "name": "Ungrim Ironfist",
+    "baseCost": 350,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 9,
+      "bs": 4,
+      "s": 4,
+      "t": 6,
+      "w": 3,
+      "i": 5,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "daemon_slayer"
+      },
+      {
+        "ruleId": "deathblow"
+      },
+      {
+        "ruleId": "dragon_slayer"
+      },
+      {
+        "ruleId": "slayer"
+      },
+      {
+        "ruleId": "slayer_king"
+      },
+      {
+        "ruleId": "unbreakable"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_gromril_armour",
+      "magic_item_axe_of_dargo",
+      "magic_item_slayer_crown",
+      "magic_item_dragon_cloak_of_fyrskar"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "dwarfs_josef_bugman",
+    "isSpecialCharacter": true,
+    "name": "Josef Bugman",
+    "baseCost": 165,
+    "troopType": "infantry",
+    "stats": {
+      "m": 3,
+      "ws": 6,
+      "bs": 5,
+      "s": 5,
+      "t": 5,
+      "w": 2,
+      "i": 4,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "ancestral_grudge"
+      },
+      {
+        "ruleId": "relentless"
+      },
+      {
+        "ruleId": "resolute_dwarfs"
+      },
+      {
+        "ruleId": "bugmans_rangers"
+      },
+      {
+        "ruleId": "liquid_fortification"
+      },
+      {
+        "ruleId": "scouts"
+      },
+      {
+        "ruleId": "stout_courage"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_gromril_armour",
+      "equipment_shield",
+      "equipment_dwarf_crossbow",
+      "magic_item_ol_trustworthy",
+      "magic_item_bugmans_tankard"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  }
+]

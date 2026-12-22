@@ -1,0 +1,426 @@
+[
+  {
+    "id": "dark_elves_morathi_each",
+    "name": "Morathi",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_morathi"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "red",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_cloak_of_twilight_each",
+    "name": "Cloak of Twilight",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "magic_item_cloak_of_twilight"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "red",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_mounted_armoured_characters_after_first",
+    "name": "Mounted character with a 2+ or better armour save after the first",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "model"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "unitCategory",
+              "value": "lord"
+            },
+            {
+              "type": "unitCategory",
+              "value": "hero"
+            }
+          ]
+        },
+        {
+          "type": "isMounted",
+          "value": true
+        },
+        {
+          "type": "armourSave",
+          "operator": "lte",
+          "value": 2
+        },
+        {
+          "type": "not",
+          "condition": {
+            "type": "count",
+            "scope": "target",
+            "target": {
+              "type": "model",
+              "definitionIds": [
+                "dark_elves_morathi"
+              ]
+            },
+            "operator": "gte",
+            "value": 1
+          }
+        }
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 2
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_large_witch_elves_each",
+    "name": "Witch Elves: 25 or more models",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_witch_elves"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "gte",
+      "value": 25
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_bolt_throwers_amber_once",
+    "name": "Three or more Reaper Bolt Throwers",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "unit",
+        "definitionIds": [
+          "dark_elves_reaper_bolt_thrower"
+        ]
+      },
+      "operator": "gte",
+      "value": 3
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_cauldron_of_blood_each",
+    "name": "Cauldron of Blood",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "dark_elves_cauldron_of_blood"
+      ],
+      "modelLocations": [
+        "attachment"
+      ],
+      "attachmentRoles": [
+        "mount"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_warlocks_above_eleven_once",
+    "name": "More than 11 Doomfire Warlocks across the army",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model",
+        "definitionIds": [
+          "dark_elves_doomfire_warlock"
+        ]
+      },
+      "operator": "gt",
+      "value": 11
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_executioners_each",
+    "name": "Har Ganeth Executioners",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_har_ganeth_executioners"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_ring_of_hotek_each",
+    "name": "Ring of Hotek",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "magic_item_ring_of_hotek"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_four_monsters_once",
+    "name": "Four or more Monsters in the army",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model",
+        "modelLocations": [
+          "direct",
+          "attachment"
+        ]
+      },
+      "operator": "gte",
+      "value": 4,
+      "condition": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "troopType",
+            "value": "monster"
+          },
+          {
+            "type": "not",
+            "condition": {
+              "type": "count",
+              "scope": "target",
+              "target": {
+                "type": "model",
+                "modelLocations": [
+                  "attachment"
+                ],
+                "attachmentRoles": [
+                  "mount"
+                ]
+              },
+              "operator": "gte",
+              "value": 1,
+              "condition": {
+                "type": "troopType",
+                "value": "monster"
+              },
+              "includeTarget": false
+            }
+          }
+        ]
+      }
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_small_witch_elves_each",
+    "name": "Witch Elves: 24 or fewer models",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dark_elves_witch_elves"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "lte",
+      "value": 24
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_bolt_throwers_green_once",
+    "name": "One or two Reaper Bolt Throwers",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "count",
+          "scope": "army",
+          "target": {
+            "type": "unit",
+            "definitionIds": [
+              "dark_elves_reaper_bolt_thrower"
+            ]
+          },
+          "operator": "gte",
+          "value": 1
+        },
+        {
+          "type": "count",
+          "scope": "army",
+          "target": {
+            "type": "unit",
+            "definitionIds": [
+              "dark_elves_reaper_bolt_thrower"
+            ]
+          },
+          "operator": "lte",
+          "value": 2
+        }
+      ]
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "dark_elves_warlocks_present_once",
+    "name": "Doomfire Warlocks present in the army",
+    "factionIds": [
+      "dark_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model",
+        "definitionIds": [
+          "dark_elves_doomfire_warlock"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  }
+]

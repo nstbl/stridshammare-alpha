@@ -1,0 +1,412 @@
+[
+  {
+    "id": "generic_limited_magic_once",
+    "name": "Magic present without a level 3+ wizard",
+    "factionIds": [
+      "high_elves",
+      "dark_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "count",
+              "scope": "army",
+              "target": {
+                "type": "model",
+                "modelLocations": [
+                  "direct",
+                  "attachment"
+                ]
+              },
+              "condition": {
+                "type": "hasMagic",
+                "value": true
+              },
+              "operator": "gte",
+              "value": 1
+            },
+            {
+              "type": "count",
+              "scope": "army",
+              "target": {
+                "type": "unit"
+              },
+              "condition": {
+                "type": "hasMagic",
+                "value": true
+              },
+              "operator": "gte",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "type": "not",
+          "condition": {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "count",
+                "scope": "army",
+                "target": {
+                  "type": "model",
+                  "modelLocations": [
+                    "direct",
+                    "attachment"
+                  ]
+                },
+                "condition": {
+                  "type": "wizardLevel",
+                  "operator": "gte",
+                  "value": 3
+                },
+                "operator": "gte",
+                "value": 1
+              },
+              {
+                "type": "count",
+                "scope": "army",
+                "target": {
+                  "type": "unit"
+                },
+                "condition": {
+                  "type": "wizardLevel",
+                  "operator": "gte",
+                  "value": 3
+                },
+                "operator": "gte",
+                "value": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "generic_without_magic_once",
+    "name": "No magic users, spells or bound items",
+    "factionIds": [
+      "high_elves",
+      "dark_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "not",
+      "condition": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "count",
+            "scope": "army",
+            "target": {
+              "type": "model",
+              "modelLocations": [
+                "direct",
+                "attachment"
+              ]
+            },
+            "condition": {
+              "type": "hasMagic",
+              "value": true
+            },
+            "operator": "gte",
+            "value": 1
+          },
+          {
+            "type": "count",
+            "scope": "army",
+            "target": {
+              "type": "unit"
+            },
+            "condition": {
+              "type": "hasMagic",
+              "value": true
+            },
+            "operator": "gte",
+            "value": 1
+          }
+        ]
+      }
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "score",
+      "value": 3
+    }
+  },
+  {
+    "id": "generic_without_battle_standard_bearer_once",
+    "name": "No Battle Standard Bearer",
+    "factionIds": [
+      "high_elves",
+      "dark_elves",
+      "dwarfs"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model"
+      },
+      "condition": {
+        "type": "role",
+        "value": "battle_standard_bearer"
+      },
+      "operator": "eq",
+      "value": 0
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "score",
+      "value": 2
+    }
+  },
+  {
+    "id": "generic_fire_or_beasts_wizards_each",
+    "name": "Level 3+ wizard using Fire or Beasts",
+    "target": {
+      "type": "model",
+      "modelLocations": [
+        "direct",
+        "attachment"
+      ]
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "isSpecialCharacter",
+          "value": false
+        },
+        {
+          "type": "wizardLevel",
+          "operator": "gte",
+          "value": 3
+        },
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "magicLore",
+              "value": "lore_of_fire"
+            },
+            {
+              "type": "magicLore",
+              "value": "lore_of_beasts"
+            }
+          ]
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "generic_death_life_or_shadow_wizards_each",
+    "name": "Level 3+ wizard using Death, Life or Shadow",
+    "target": {
+      "type": "model",
+      "modelLocations": [
+        "direct",
+        "attachment"
+      ]
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "isSpecialCharacter",
+          "value": false
+        },
+        {
+          "type": "wizardLevel",
+          "operator": "gte",
+          "value": 3
+        },
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "magicLore",
+              "value": "lore_of_death"
+            },
+            {
+              "type": "magicLore",
+              "value": "lore_of_life"
+            },
+            {
+              "type": "magicLore",
+              "value": "lore_of_shadow"
+            }
+          ]
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "generic_light_magic_users_after_second",
+    "name": "Additional models with Lore of Light access",
+    "target": {
+      "type": "model",
+      "modelLocations": [
+        "direct",
+        "attachment"
+      ]
+    },
+    "condition": {
+      "type": "any",
+      "conditions": [
+        {
+          "type": "magicLore",
+          "value": "lore_of_light"
+        },
+        {
+          "type": "count",
+          "scope": "target",
+          "target": {
+            "type": "model",
+            "definitionIds": [
+              "high_elves_loremaster_of_hoeth"
+            ]
+          },
+          "operator": "gte",
+          "value": 1
+        }
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 3
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "generic_expensive_multi_model_units_each",
+    "name": "Expensive non-character units",
+    "target": {
+      "type": "unit"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "unitSize",
+          "operator": "gte",
+          "value": 2
+        },
+        {
+          "type": "unitPoints",
+          "operator": "gte",
+          "value": 450
+        },
+        {
+          "type": "not",
+          "condition": {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "unitCategory",
+                "value": "lord"
+              },
+              {
+                "type": "unitCategory",
+                "value": "hero"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1,
+      "overrides": [
+        {
+          "condition": {
+            "type": "all",
+            "conditions": [
+              {
+                "type": "unitPoints",
+                "operator": "gte",
+                "value": 600
+              },
+              {
+                "type": "unitPoints",
+                "operator": "lt",
+                "value": 750
+              }
+            ]
+          },
+          "value": -3
+        },
+        {
+          "condition": {
+            "type": "unitPoints",
+            "operator": "gte",
+            "value": 750
+          },
+          "value": -5
+        }
+      ]
+    }
+  },
+  {
+    "id": "generic_giant_each",
+    "name": "Giant",
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "dalaslaget_giant"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  }
+]

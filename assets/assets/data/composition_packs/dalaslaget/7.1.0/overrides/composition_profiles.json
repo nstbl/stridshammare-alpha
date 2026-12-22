@@ -1,0 +1,18 @@
+[
+  {
+    "id": "custom_tournament",
+    "append": {
+      "prohibitedSelectionIds": [
+        "magic_item_crown_of_command",
+        "magic_item_fozzriks_folding_fortress"
+      ],
+      "referenceRuleIds": [
+        "dalaslaget_disruption",
+        "dalaslaget_buildings",
+        "dalaslaget_template_weapons",
+        "dalaslaget_irresistible_force",
+        "dalaslaget_scoring_units"
+      ]
+    }
+  }
+]

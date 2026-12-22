@@ -1,0 +1,409 @@
+[
+  {
+    "id": "high_elves_teclis_battle_magic_each",
+    "name": "Teclis using Battle Magic",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "high_elves_teclis"
+      ]
+    },
+    "condition": {
+      "type": "count",
+      "scope": "target",
+      "target": {
+        "type": "selection",
+        "definitionIds": [
+          "magic_lore_teclis_battle_magic"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "red",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_alarielle_each",
+    "name": "Alarielle",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_alarielle"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "red",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_frostheart_phoenix_second_once",
+    "name": "Two or more Frostheart Phoenixes (including mounts and Ashtari)",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model",
+        "definitionIds": [
+          "high_elves_frostheart_phoenix",
+          "high_elves_ashtari"
+        ],
+        "modelLocations": [
+          "direct",
+          "attachment"
+        ],
+        "attachmentRoles": [
+          "mount"
+        ]
+      },
+      "operator": "gte",
+      "value": 2
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "red",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_frostheart_phoenix_first",
+    "name": "First Frostheart Phoenix (including mounts and Ashtari)",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "high_elves_frostheart_phoenix",
+        "high_elves_ashtari"
+      ],
+      "modelLocations": [
+        "direct",
+        "attachment"
+      ],
+      "attachmentRoles": [
+        "mount"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 1,
+      "through": 1
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_teclis_high_magic_each",
+    "name": "Teclis using High Magic",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "high_elves_teclis"
+      ]
+    },
+    "condition": {
+      "type": "count",
+      "scope": "target",
+      "target": {
+        "type": "selection",
+        "definitionIds": [
+          "magic_lore_high_magic"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_bolt_throwers_amber_once",
+    "name": "Three or more Eagle Claw Bolt Throwers",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "unit",
+        "definitionIds": [
+          "high_elves_eagle_claw_bolt_thrower"
+        ]
+      },
+      "operator": "gte",
+      "value": 3
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_book_of_hoeth_each",
+    "name": "Book of Hoeth",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "magic_item_book_of_hoeth"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_banner_of_world_dragon_each",
+    "name": "Banner of the World Dragon",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "magic_item_banner_of_the_world_dragon"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_white_lions_each",
+    "name": "White Lions",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_white_lions"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_phoenix_guard_each",
+    "name": "Phoenix Guard",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_phoenix_guard"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_ashtari_each",
+    "name": "Caradryan on Ashtari",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "high_elves_ashtari"
+      ],
+      "modelLocations": [
+        "attachment"
+      ],
+      "attachmentRoles": [
+        "mount"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_teclis_each",
+    "name": "Teclis",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "model",
+      "definitionIds": [
+        "high_elves_teclis"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_tyrion_each",
+    "name": "Tyrion",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_tyrion"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_bolt_throwers_green_once",
+    "name": "One or two Eagle Claw Bolt Throwers",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "count",
+          "scope": "army",
+          "target": {
+            "type": "unit",
+            "definitionIds": [
+              "high_elves_eagle_claw_bolt_thrower"
+            ]
+          },
+          "operator": "gte",
+          "value": 1
+        },
+        {
+          "type": "count",
+          "scope": "army",
+          "target": {
+            "type": "unit",
+            "definitionIds": [
+              "high_elves_eagle_claw_bolt_thrower"
+            ]
+          },
+          "operator": "lte",
+          "value": 2
+        }
+      ]
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "high_elves_anointed_each",
+    "name": "Anointed of Asuryan",
+    "factionIds": [
+      "high_elves"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "high_elves_anointed_of_asuryan"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  }
+]

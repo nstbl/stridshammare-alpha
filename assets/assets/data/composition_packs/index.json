@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "dalaslaget",
+      "version": "7.1.0",
+      "name": "Dalaslaget",
+      "supportedFactionIds": [
+        "high_elves",
+        "dark_elves",
+        "dwarfs"
+      ]
+    },
+    {
+      "id": "thundercock_gt",
+      "version": "2027",
+      "name": "Thundercock GT",
+      "supportedFactionIds": [
+        "high_elves",
+        "dark_elves",
+        "dwarfs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+[
+  {
+    "id": "biting_blade",
+    "name": "Biting Blade",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "armour_piercing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sword_of_striking",
+    "name": "Sword of Striking",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "bonus_to_hit"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sword_of_might",
+    "name": "Sword of Might",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 1
+      }
+    ]
+  },
+  {
+    "id": "sword_of_battle",
+    "name": "Sword of Battle",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee"
+      }
+    ]
+  },
+  {
+    "id": "sword_of_swift_slaying",
+    "name": "Sword of Swift Slaying",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee"
+      }
+    ]
+  },
+  {
+    "id": "spellthieving_sword",
+    "name": "Spellthieving Sword",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "spellthieving"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "berserker_sword",
+    "name": "Berserker Sword",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee"
+      }
+    ]
+  },
+  {
+    "id": "gold_sigil_sword",
+    "name": "Gold Sigil Sword",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "attack_at_initiative",
+            "parameters": {
+              "value": "10"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "relic_sword",
+    "name": "Relic Sword",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "wound_on_or_better",
+            "parameters": {
+              "value": "5+"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shrieking_blade",
+    "name": "Shrieking Blade",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee"
+      }
+    ]
+  },
+  {
+    "id": "tormentor_sword",
+    "name": "Tormentor Sword",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "inflict_stupidity"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "warrior_bane",
+    "name": "Warrior Bane",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "reduce_attacks_on_wound"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obsidian_blade",
+    "name": "Obsidian Blade",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "ignores_armour_saves"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ogre_blade",
+    "name": "Ogre Blade",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 2
+      }
+    ]
+  },
+  {
+    "id": "sword_of_strife",
+    "name": "Sword of Strife",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee"
+      }
+    ]
+  },
+  {
+    "id": "fencers_blades",
+    "name": "Fencer's Blades",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "paired_weapons"
+          },
+          {
+            "ruleId": "requires_two_hands"
+          },
+          {
+            "ruleId": "extra_attack"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sword_of_anti_heroes",
+    "name": "Sword of Anti-Heroes",
+    "type": "magical",
+    "source": "Rulebook",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "sword_of_anti_heroes"
+          }
+        ]
+      }
+    ]
+  }
+]

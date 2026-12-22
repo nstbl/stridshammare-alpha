@@ -1,0 +1,407 @@
+[
+  {
+    "id": "ancestral_grudge",
+    "name": "Ancestral Grudge",
+    "summary": "Hatred of Orcs & Goblins and Skaven; further hatred may be determined before battle.",
+    "description": "The bearer always has Hatred against the Orcs & Goblins and Skaven factions. After deployment, before Vanguard moves, roll one D6 for the Dwarf army: 1–2 grants the Dwarf General Hatred of the opposing General; 3–4 extends Hatred to opposing characters for friendly characters with Ancestral Grudge; 5–6 grants all friendly bearers of Ancestral Grudge Hatred of the whole opposing army.",
+    "relatedRuleIds": [
+      "hatred"
+    ],
+    "grantedRules": [
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "Orcs & Goblins"
+        }
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "Skaven"
+        }
+      }
+    ],
+    "source": "Dwarfs"
+  },
+  {
+    "id": "relentless",
+    "name": "Relentless",
+    "summary": "A wholly Relentless unit may march without the enemy-proximity test.",
+    "description": "Nearby enemies do not force a Leadership test for marching when every model in the moving unit possesses Relentless.",
+    "source": "Dwarfs"
+  },
+  {
+    "id": "resolute_dwarfs",
+    "name": "Resolute",
+    "summary": "Strength increases by 1 when the bearer charges.",
+    "description": "During the turn in which the bearer charges into close combat, its Strength is increased by one. This is a situational bonus, not a change to its normal characteristic.",
+    "source": "Dwarfs",
+    "sourcePage": 32
+  },
+  {
+    "id": "shieldwall",
+    "name": "Shieldwall",
+    "summary": "Improves eligible Parry saves by 1 in a turn the unit is charged.",
+    "description": "If the bearer's unit receives a charge, improve its available Parry save by one for that turn. This also applies if the unit was already fighting before the charge. Shieldwall does not grant Parry to an otherwise ineligible model.",
+    "relatedRuleIds": [
+      "parry"
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 32
+  },
+  {
+    "id": "dwarf_crafted",
+    "name": "Dwarf-crafted",
+    "summary": "Ignores the shooting accuracy penalty for Stand and Shoot.",
+    "description": "Weapons with this rule ignore the usual one-point To Hit reduction when used in a Stand and Shoot charge reaction.",
+    "source": "Dwarfs",
+    "sourcePage": 32
+  },
+  {
+    "id": "natural_resistance",
+    "name": "Natural Resistance",
+    "summary": "The Dwarf army receives +2 when dispelling, unless a friendly Wizard is present.",
+    "description": "Add two to the Dwarf army's dispel rolls. If its side includes a Wizard, including an allied Wizard, it loses this benefit. This is an army-level dispelling rule, not the Magic Resistance special rule.",
+    "source": "Dwarfs"
+  },
+  {
+    "id": "old_grumblers",
+    "name": "Old Grumblers",
+    "summary": "Nearby friendly Dwarf units can re-roll failed Panic tests.",
+    "description": "A unit of Longbeards that is not fleeing lets friendly Dwarf units within 6 inches re-roll unsuccessful Panic tests.",
+    "source": "Dwarfs",
+    "sourcePage": 40
+  },
+  {
+    "id": "kingsguard",
+    "name": "Kingsguard",
+    "summary": "Hammerers can accept challenges while the Dwarf General is in their unit.",
+    "description": "While the army's Dwarf General is part of this unit, any Hammerer in the unit is permitted to accept a challenge. The permission ends when the General is no longer with the unit.",
+    "source": "Dwarfs",
+    "sourcePage": 41
+  },
+  {
+    "id": "shieldwall_of_gromril",
+    "name": "Shieldwall of Gromril",
+    "summary": "Improves eligible Parry saves by 1 throughout combat.",
+    "description": "An Ironbreaker's eligible Parry save is improved by one in every combat round, rather than only when charged. With an ordinary hand weapon and shield the resulting save is 5+. This rule does not enable Parry without the required equipment.",
+    "relatedRuleIds": [
+      "parry"
+    ],
+    "grantedRules": [
+      {
+        "ruleId": "parry",
+        "parameters": {
+          "value": "5++"
+        }
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 42
+  },
+  {
+    "id": "underground_advance",
+    "name": "Underground Advance",
+    "summary": "May deploy as Ambushers and gains soft cover on arrival.",
+    "description": "The unit may choose to enter play using Ambushers instead of deploying normally. During its arrival turn, treat it as being in soft cover.",
+    "relatedRuleIds": [
+      "ambushers"
+    ],
+    "grantedRules": [
+      {
+        "ruleId": "ambushers"
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 46
+  },
+  {
+    "id": "deathblow",
+    "name": "Deathblow",
+    "summary": "A slain Slayer can deliver a final attack in close combat.",
+    "description": "If close combat attacks or Stomps reduce the bearer to zero Wounds, it may make one final normal close combat attack before being removed. Impact Hits do not trigger this ability. The attack targets an enemy in base contact, or specifically the opposing model if the bearer was slain in a challenge.",
+    "relatedRuleIds": [
+      "stomp",
+      "impact_hits"
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 44
+  },
+  {
+    "id": "slayer",
+    "name": "Slayer",
+    "summary": "Ignores Strength penalties and never needs worse than 4+ to wound.",
+    "description": "Strength reductions do not apply to a Slayer. Its To Wound roll is at worst 4+, but it can use a better target number if the normal Strength and Toughness comparison allows it. Armour save modifiers still depend on the Slayer's Strength with applicable bonuses.",
+    "relatedRuleIds": [
+      "resolute_dwarfs"
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 44
+  },
+  {
+    "id": "slayer_axes",
+    "name": "Slayer Axes",
+    "summary": "Chooses either a great axe or a pair of axes at the start of combat.",
+    "description": "At the beginning of each combat, the unit chooses between the great weapon profile and the additional hand weapon profile. The two profiles are alternatives, not cumulative. A Slayer carrying a runic weapon no longer benefits from this rule.",
+    "source": "Dwarfs",
+    "sourcePage": 44
+  },
+  {
+    "id": "slayer_cult",
+    "name": "Slayer Cult",
+    "summary": "Only Slayers may join Slayer units, and Slayer characters cannot be the General.",
+    "description": "A unit of Slayers may be joined only by models that have the Slayer rule. A Slayer character may join only a Slayer unit and cannot be appointed as the army's General.",
+    "prohibitsGeneral": true,
+    "relatedRuleIds": [
+      "slayer"
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 44
+  },
+  {
+    "id": "organ_fire",
+    "name": "Organ Fire",
+    "summary": "Uses two artillery dice to determine shot count, without a Multiple Shots accuracy penalty.",
+    "description": "Add the numerical results of two artillery dice to determine the number of shots. If exactly one die misfires, use the other result and impose a -1 To Hit modifier for this firing. A double misfire produces no shots and uses the Black Powder Misfire table. Resolve the shots with the crew's Ballistic Skill and other applicable shooting modifiers, but without an accuracy penalty for the number of shots.",
+    "source": "Dwarfs"
+  },
+  {
+    "id": "sheet_of_fire",
+    "name": "Sheet of Fire",
+    "summary": "May choose a normal or extended-range flame shot, with an increased misfire risk for the latter.",
+    "description": "Choose one of the Flame Cannon's two firing profiles each time it shoots. For a normal shot, use the fire thrower template procedure; its starting point is the muzzle. For the supercharged version, choose a visible point up to 12 inches from the machine, then advance the template from there by the result of the artillery die. Hits are automatic under the template, and a unit that takes casualties must test for Panic. Neither firing mode may risk hitting friendly units or enemies in close combat with them. Use the Black Powder Misfire table for a misfire; subtract one from the roll for a supercharged shot.",
+    "source": "Dwarfs"
+  },
+  {
+    "id": "armoured_copter",
+    "name": "Armoured Copter",
+    "summary": "Provides a 4+ armour save.",
+    "description": "The flying machine has an armour save of 4+.",
+    "source": "Dwarfs"
+  },
+  {
+    "id": "dive_bomb",
+    "name": "Dive Bomb",
+    "summary": "Once per battle, the Gyrocopter can bomb a unit it flew over.",
+    "description": "In Remaining Moves, a Gyrocopter that is not fleeing and did not declare a charge may make one bombing attack per battle against an unengaged enemy unit it passed over that turn. Use the artillery die for the number of automatic Strength 3 hits with Armour Piercing. A misfire instead causes the Gyrocopter one wound that cannot be prevented by armour. Using this attack prevents other shooting by the Gyrocopter that turn.",
+    "source": "Dwarfs"
+  },
+  {
+    "id": "bombing_run",
+    "name": "Bombing Run",
+    "summary": "Drops a grudgebuster bomb on an enemy unit passed over during movement.",
+    "description": "During Remaining Moves, if the Gyrobomber is not fleeing and did not declare a charge, it may bomb an unengaged enemy unit it moved over. Use the 5-inch round template, initially avoiding friendly models, and resolve scatter as for a stone thrower. Hits have Armour Piercing: the centre is Strength 6 with Multiple Wounds (D3), and the rest are Strength 3. On 4+ after resolving the initial bomb, scatter the 3-inch template D6 inches from its landing point (a Hit result stays in place) and resolve it the same way. There can be only one bounce. On an artillery misfire use the Bomb Misfire Chart: 1, the Gyrobomber takes a Strength 6 hit with Multiple Wounds (D3); 2–3, scatter the small template from the bomber itself with no bounce; 4–6, only the model beneath the centre is hit at Strength 4.",
+    "source": "Dwarfs"
+  },
+  {
+    "id": "oath_stones",
+    "name": "Oath Stones",
+    "summary": "Steadfast defence on an oath stone.",
+    "description": "A unit with an oath stone cannot elect to flee from a charge or suffer disruption. Its hand-weapon-and-shield wielders can parry attacks from the flank or rear. The stone’s bearer must accept a challenge; if there are several eligible bearers, choose one.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "forgefire",
+    "name": "Forgefire",
+    "summary": "Grants Armour Piercing to friendly infantry in the unit joined by the smith.",
+    "description": "Friendly infantry in a unit containing a Runesmith or Runelord gain Armour Piercing until the smith leaves that unit or is slain.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "rune_lore",
+    "name": "Rune Lore",
+    "summary": "The bearer can channel dispel dice.",
+    "description": "The bearer can attempt to channel dispel dice using the normal wizard channeling procedure.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "shieldbearers",
+    "name": "Shieldbearers",
+    "summary": "+2 Wounds and +2 armour contribution; separate bearer attacks.",
+    "description": "The Lord and his bearers are one infantry model, including during challenges, and cannot separate. Add two Wounds and improve the Lord’s armour save by two, capped at 1+. The Lord remains eligible for Look Out Sir! The bearers attack using their own profile and hand weapons, not the Lord’s equipment; they cannot be targeted independently and are removed with him. Against the combined model in melee, use the Lord’s Weapon Skill.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "anvil_of_doom",
+    "name": "Anvil of Doom",
+    "summary": "+2 Wounds; war machine with a separate guard attack profile.",
+    "description": "The Runelord, Anvil and guards form one war machine which cannot be separated. Use each profile for its own attacks. The guards have Armour Piercing but do not use the Runelord’s weapons; they have no independent Toughness or Wounds and are removed with him. Attacks directed at the model in combat use the Runelord’s Weapon Skill.",
+    "relatedRuleIds": [
+      "unbreakable",
+      "armour_piercing"
+    ],
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "ancestral_shield",
+    "name": "Ancestral Shield",
+    "summary": "5+ ward save.",
+    "description": "The combined Anvil of Doom model has a 5+ ward save.",
+    "relatedRuleIds": [
+      "ward_save"
+    ],
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "5++"
+        }
+      }
+    ],
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "locus_of_power",
+    "name": "Locus of Power",
+    "summary": "One extra power die and dispel die from the Anvils.",
+    "description": "At the beginning of each Magic phase, add one die to each pool if at least one friendly Anvil of Doom is on the battlefield. Additional Anvils do not increase the bonus.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "strike_the_runes",
+    "name": "Strike the Runes",
+    "summary": "Three innate bound spells available while stationary.",
+    "description": "In its own Magic phase the Anvil can attempt each of its three bound spells once, provided it has not moved in that turn. Pivoting before casting is permitted. Measure spell ranges from the Anvil.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "dragon_slayer",
+    "name": "Dragon Slayer",
+    "summary": "Multiple Wounds (D3) when attacking monsters.",
+    "description": "The Slayer’s attacks against monsters cause Multiple Wounds (D3). This does not apply against other targets.",
+    "relatedRuleIds": [
+      "multiple_wounds"
+    ],
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "daemon_slayer",
+    "name": "Daemon Slayer",
+    "summary": "Successful enemy ward saves must be rerolled.",
+    "description": "An opponent must reroll successful ward saves against this Slayer’s attacks.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "artillery_master",
+    "name": "Artillery Master",
+    "summary": "Supports one nearby war machine with BS and an artillery die reroll.",
+    "description": "A non-fleeing engineer can nominate one war machine within 3 inches at the start of the Shooting phase, before those machines fire. It may use his Ballistic Skill and reroll one artillery die, except the die for cannonball bounce or flame travel. The engineer cannot shoot his own missile weapon that phase.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "entrenchment",
+    "name": "Entrenchment",
+    "summary": "Each engineer can entrench one war machine.",
+    "description": "For every Master Engineer, one friendly war machine may be entrenched. It counts as being in hard cover against shooting; charging enemies have a −1 To Hit modifier in combat. Pivoting to fire is allowed, but other movement or destruction removes the entrenchment. A machine cannot be entrenched twice.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "stand_back_sir",
+    "name": "Stand Back Sir!",
+    "summary": "Nearby artillery can protect the engineer with Look Out Sir!",
+    "description": "Within 3 inches of a war machine the engineer may attempt Look Out Sir! as though near a qualifying friendly unit. If successful, the nearest friendly war machine takes the hit instead.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "revenge_incarnate",
+    "name": "Revenge Incarnate",
+    "summary": "Once per battle, doubles Attacks temporarily.",
+    "description": "Belegar may invoke this ability at the beginning of a Close Combat phase, once per battle. Double his Attacks characteristic until the current turn ends.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "master_of_accuracy",
+    "name": "Master of Accuracy",
+    "summary": "Can enhance the shooting of a nearby friendly unit.",
+    "description": "At the beginning of each friendly Shooting phase, provided Grimm is not fleeing, roll a D6. On 2+, choose one friendly unit within 3 inches and one benefit for that phase. Artillery Adjustment lets a war machine use his Ballistic Skill and re-roll an artillery die, including the bounce or flame-distance die. Increased Range extends Dwarf crossbow and handgun range by 2D6 inches. Superior Volley lets the unit re-roll missed shots. On a 1 none of these bonuses apply. Grimm himself never receives these benefits and may fire his own weapons in either case.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "weaponsnapper",
+    "name": "Weaponsnapper",
+    "summary": "Can destroy an enemy magic weapon after hitting its wielder.",
+    "description": "If Grimm lands at least one close combat hit on a model using a magic weapon, roll a D6. On 5+, that item is lost for the remainder of the battle.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "high_king",
+    "name": "High King",
+    "summary": "Must be appointed General. His death enrages the Dwarf army.",
+    "description": "Thorgrim must be the General whenever recruited. If he is removed as a casualty, friendly Dwarf models immediately gain Frenzy.",
+    "source": "Dwarfs Army Book (2014)",
+    "requiresGeneral": true
+  },
+  {
+    "id": "throne_of_power",
+    "name": "Throne of Power",
+    "summary": "Combined infantry model; 4++ ward and Inspiring Presence of 18 inches.",
+    "description": "The throne and its bearers follow the Shieldbearers rules except where specified here. The four extra Wounds are already included in Thorgrim’s profile; improve his armour save by two and grant a 4++ ward. His Inspiring Presence extends to 18 inches. He cannot benefit from Look Out Sir! when accompanying a unit. The bearers attack with their own characteristics and are never independently targeted.",
+    "source": "Dwarfs Army Book (2014)",
+    "relatedRuleIds": [
+      "shieldbearers",
+      "ward_save"
+    ],
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "4++"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kraggi_assistant_at_the_forge",
+    "name": "Kraggi, Assistant at the Forge",
+    "summary": "One failed Anvil casting die may be re-rolled per turn, with a risk.",
+    "description": "Kraggi is a decorative attendant with no independent combat profile. Once per turn Thorek may re-roll one die from an unsuccessful attempt to cast an Anvil bound spell. If that die shows a 1, Thorek suffers a Strength 10 hit, Kraggi is removed and this ability cannot be used again. Kraggi also leaves play if Thorek is slain.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "master_of_ancient_lore",
+    "name": "Master of Ancient Lore",
+    "summary": "+1 on Anvil bound-spell casting attempts.",
+    "description": "Apply a one-point bonus to Thorek’s casting rolls for the innate spells of his Anvil.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "slayer_king",
+    "name": "Slayer King",
+    "summary": "May be General; one Slayer unit can spend up to 100 pts on its runic standard when he is General.",
+    "description": "Ungrim may only accompany Slayers. Unlike other Slayer characters he may lead the army as its General, using the normal Inspiring Presence rules. If appointed, one Slayer unit is permitted a runic standard worth at most 100 points.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "bugmans_rangers",
+    "name": "Bugman’s Rangers",
+    "summary": "One Ranger unit can be upgraded for +3 pts per model.",
+    "description": "Recruiting Bugman unlocks an upgrade for one unit of Rangers: improve Weapon Skill, Ballistic Skill and Strength by one. If the upgrade is taken, Bugman must deploy with that unit and remain with it throughout the battle.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "liquid_fortification",
+    "name": "Liquid Fortification",
+    "summary": "A random effect each friendly turn benefits or affects Bugman and his unit.",
+    "description": "While Bugman survives, roll 2D6 at the beginning of each friendly turn. On 2 (Bad Brew), the models gain Flammable; on 3–9 (Belligerent), the unit gains Stubborn; on 10–12 (Leathered), increase the models’ Toughness by one. These effects last until the next friendly turn.",
+    "source": "Dwarfs Army Book (2014)",
+    "relatedRuleIds": [
+      "flammable",
+      "stubborn"
+    ]
+  },
+  {
+    "id": "stout_courage",
+    "name": "Stout Courage",
+    "summary": "Immunity to Fear and Terror for Bugman and his unit.",
+    "description": "Bugman and any unit he currently accompanies ignore Fear and Terror. That unit loses the protection if he leaves it or is slain.",
+    "source": "Dwarfs Army Book (2014)",
+    "grantedRules": [
+      {
+        "ruleId": "immune_to_fear"
+      },
+      {
+        "ruleId": "immune_to_terror"
+      }
+    ]
+  }
+]

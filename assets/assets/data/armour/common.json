@@ -1,0 +1,106 @@
+[
+  {
+    "id": "light_armour",
+    "name": "Light Armour",
+    "type": "bodyArmour",
+    "armourSave": 6
+  },
+  {
+    "id": "heavy_armour",
+    "name": "Heavy Armour",
+    "type": "bodyArmour",
+    "armourSave": 5
+  },
+  {
+    "id": "full_plate_armour",
+    "name": "Full Plate Armour",
+    "type": "bodyArmour",
+    "armourSave": 4
+  },
+  {
+    "id": "shield",
+    "name": "Shield",
+    "type": "shield",
+    "armourModifier": 1,
+    "description": "Improves the bearer's armour save by one. May provide a Parry save when used with a hand weapon by an eligible model."
+  },
+  {
+    "id": "barding",
+    "name": "Barding",
+    "type": "barding",
+    "armourModifier": 1,
+    "description": "Improves the armour save of the mounted model by one. Normally reduces the mount's Movement by one."
+  },
+  {
+    "id": "natural_armour_6",
+    "name": "Natural Armour",
+    "type": "naturalArmour",
+    "armourSave": 6
+  },
+  {
+    "id": "natural_armour_5",
+    "name": "Natural Armour",
+    "type": "naturalArmour",
+    "armourSave": 5
+  },
+  {
+    "id": "natural_armour_4",
+    "name": "Natural Armour",
+    "type": "naturalArmour",
+    "armourSave": 4
+  },
+  {
+    "id": "natural_armour_3",
+    "name": "Natural Armour",
+    "type": "naturalArmour",
+    "armourSave": 3
+  },
+  {
+    "id": "natural_armour_2",
+    "name": "Natural Armour",
+    "type": "naturalArmour",
+    "armourSave": 2
+  },
+  {
+    "id": "natural_armour_1",
+    "name": "Natural Armour",
+    "type": "naturalArmour",
+    "armourSave": 1
+  },
+  {
+    "id": "chariot_armour_5",
+    "name": "Chariot Armour",
+    "type": "other",
+    "armourSave": 5,
+    "isFixedSave": true,
+    "description": "The chariot has a fixed armour save of 5+.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "chariot_armour_4",
+    "name": "Chariot Armour",
+    "type": "other",
+    "armourSave": 4,
+    "isFixedSave": true,
+    "description": "The chariot has a fixed armour save of 4+.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "chariot_armour_3",
+    "name": "Chariot Armour",
+    "type": "other",
+    "armourSave": 3,
+    "isFixedSave": true,
+    "description": "The chariot has a fixed armour save of 3+.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "chariot_armour_6",
+    "name": "Chariot Armour",
+    "type": "other",
+    "armourSave": 6,
+    "isFixedSave": true,
+    "description": "The chariot has a fixed armour save of 6+.",
+    "source": "Rulebook"
+  }
+]

@@ -1,0 +1,231 @@
+[
+  {
+    "id": "common_champion_magic_weapons_25",
+    "name": "Magic Weapon",
+    "description": "The champion may select a magic weapon worth up to 25 points.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "maxPoints": 25,
+    "eligibility": {
+      "requiredRoles": [
+        "champion"
+      ]
+    },
+    "replaceOnSelection": true,
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 0,
+      "talisman": 0,
+      "enchanted_item": 0,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "common_champion_magic_items_25",
+    "name": "Magic Items",
+    "description": "The champion may select magic items worth up to 25 points.",
+    "minSelections": 0,
+    "maxSelections": null,
+    "maxPoints": 25,
+    "eligibility": {
+      "requiredRoles": [
+        "champion"
+      ]
+    },
+    "replaceOnSelection": false,
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "dragonbane_gem",
+        "selectionId": "magic_item_dragonbane_gem",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "luckstone",
+        "selectionId": "magic_item_luckstone",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "potion_of_foolhardiness",
+        "selectionId": "magic_item_potion_of_foolhardiness",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "potion_of_strength",
+        "selectionId": "magic_item_potion_of_strength",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "potion_of_toughness",
+        "selectionId": "magic_item_potion_of_toughness",
+        "cost": 20,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "common_magic_standard_50",
+    "name": "Magic Standard",
+    "description": "The standard bearer may select a magic standard worth up to 50 points.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "maxPoints": 50,
+    "eligibility": {
+      "requiredRoles": [
+        "standard_bearer"
+      ]
+    },
+    "replaceOnSelection": true,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "options": [
+      {
+        "id": "gleaming_pennant",
+        "selectionId": "magic_item_gleaming_pennant",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "standard_of_discipline",
+        "selectionId": "magic_item_standard_of_discipline",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_swiftness",
+        "selectionId": "magic_item_banner_of_swiftness",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "razor_standard",
+        "selectionId": "magic_item_razor_standard",
+        "cost": 45,
+        "costType": "fixed"
+      },
+      {
+        "id": "rangers_standard",
+        "selectionId": "magic_item_rangers_standard",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "wailing_banner",
+        "selectionId": "magic_item_wailing_banner",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "war_banner",
+        "selectionId": "magic_item_war_banner",
+        "cost": 35,
+        "costType": "fixed"
+      },
+      {
+        "id": "lichebone_pennant",
+        "selectionId": "magic_item_lichebone_pennant",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_eternal_flame",
+        "selectionId": "magic_item_banner_of_eternal_flame",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "scarecrow_banner",
+        "selectionId": "magic_item_scarecrow_banner",
+        "cost": 5,
+        "costType": "fixed"
+      }
+    ]
+  }
+]

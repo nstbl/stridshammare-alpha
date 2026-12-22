@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dark_magic",
+    "name": "Dark Magic",
+    "signatureSpellIds": [
+      "power_of_darkness",
+      "doombolt"
+    ],
+    "source": "Dark Elves",
+    "summary": "Two signature spells and six numbered spells.",
+    "description": "During spell generation a Wizard can exchange a generated Dark Magic spell for one of its signature spells. If the Wizard knows at least two Dark Magic spells, two generated spells may instead be exchanged for both signatures.",
+    "spellIds": [
+      "chillwind",
+      "word_of_pain",
+      "bladewind",
+      "shroud_of_despair",
+      "soul_stealer",
+      "arnzipals_black_horror"
+    ],
+    "loreAttributes": [
+      {
+        "ruleId": "spiteful_conjuration"
+      }
+    ]
+  }
+]

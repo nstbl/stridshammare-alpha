@@ -1,0 +1,8 @@
+[
+  {
+    "id": "throne_of_power_armour",
+    "replace": {
+      "summary": "Improves the bearer’s armour save by two, to a maximum of 1+."
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "high_elves",
+    "append": {
+      "unitIds": [
+        "dalaslaget_giant"
+      ]
+    }
+  },
+  {
+    "id": "dark_elves",
+    "append": {
+      "unitIds": [
+        "dalaslaget_giant"
+      ]
+    }
+  },
+  {
+    "id": "dwarfs",
+    "append": {
+      "unitIds": [
+        "dalaslaget_giant"
+      ]
+    }
+  }
+]

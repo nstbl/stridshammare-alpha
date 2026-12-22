@@ -1,0 +1,157 @@
+[
+  {
+    "id": "armour_of_destiny",
+    "name": "Armour of Destiny",
+    "type": "bodyArmour",
+    "armourSave": 5,
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "4++"
+        }
+      }
+    ],
+    "source": "Rulebook"
+  },
+  {
+    "id": "tricksters_helm",
+    "name": "Trickster's Helm",
+    "type": "other",
+    "armourModifier": 1,
+    "rules": [
+      {
+        "ruleId": "tricksters_helm"
+      }
+    ],
+    "source": "Rulebook"
+  },
+  {
+    "id": "armour_of_silvered_steel",
+    "name": "Armour of Silvered Steel",
+    "type": "bodyArmour",
+    "armourSave": 2,
+    "isFixedSave": true,
+    "source": "Rulebook"
+  },
+  {
+    "id": "armour_of_fortune",
+    "name": "Armour of Fortune",
+    "type": "bodyArmour",
+    "armourSave": 5,
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "5++"
+        }
+      }
+    ],
+    "source": "Rulebook"
+  },
+  {
+    "id": "helm_of_discord",
+    "name": "Helm of Discord",
+    "type": "other",
+    "armourModifier": 1,
+    "rules": [
+      {
+        "ruleId": "helm_of_discord"
+      }
+    ],
+    "source": "Rulebook"
+  },
+  {
+    "id": "glittering_scales",
+    "name": "Glittering Scales",
+    "type": "bodyArmour",
+    "armourSave": 6,
+    "rules": [
+      {
+        "ruleId": "glittering_scales"
+      }
+    ],
+    "source": "Rulebook"
+  },
+  {
+    "id": "shield_of_ptolos",
+    "name": "Shield of Ptolos",
+    "type": "shield",
+    "allowsParry": false,
+    "armourModifier": 1,
+    "rules": [
+      {
+        "ruleId": "shield_of_ptolos"
+      }
+    ],
+    "source": "Rulebook"
+  },
+  {
+    "id": "spellshield",
+    "name": "Spellshield",
+    "type": "shield",
+    "allowsParry": false,
+    "armourModifier": 1,
+    "rules": [
+      {
+        "ruleId": "magic_resistance",
+        "parameters": {
+          "value": "1"
+        }
+      }
+    ],
+    "source": "Rulebook"
+  },
+  {
+    "id": "gamblers_armour",
+    "name": "Gambler's Armour",
+    "type": "bodyArmour",
+    "armourSave": 5,
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "6++"
+        }
+      }
+    ],
+    "source": "Rulebook"
+  },
+  {
+    "id": "dragonhelm",
+    "name": "Dragonhelm",
+    "type": "other",
+    "armourModifier": 1,
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "2++",
+          "against": "Flaming Attacks"
+        }
+      }
+    ],
+    "source": "Rulebook"
+  },
+  {
+    "id": "enchanted_shield",
+    "name": "Enchanted Shield",
+    "type": "shield",
+    "allowsParry": false,
+    "armourModifier": 2,
+    "source": "Rulebook"
+  },
+  {
+    "id": "charmed_shield",
+    "name": "Charmed Shield",
+    "type": "shield",
+    "allowsParry": false,
+    "armourModifier": 1,
+    "rules": [
+      {
+        "ruleId": "charmed_shield"
+      }
+    ],
+    "source": "Rulebook"
+  }
+]

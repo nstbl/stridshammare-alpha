@@ -1,0 +1,317 @@
+[
+  {
+    "id": "generic_ranged_model_limit",
+    "name": "Maximum 70 qualifying ranged models",
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model",
+        "modelLocations": [
+          "direct",
+          "attachment"
+        ]
+      },
+      "operator": "gt",
+      "value": 70,
+      "condition": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "rangedWeapon",
+            "minimumRange": 24
+          },
+          {
+            "type": "all",
+            "conditions": [
+              {
+                "type": "rangedWeapon"
+              },
+              {
+                "type": "any",
+                "conditions": [
+                  {
+                    "type": "hasRule",
+                    "value": "skirmishers"
+                  },
+                  {
+                    "type": "count",
+                    "scope": "ownerUnit",
+                    "target": {
+                      "type": "unit"
+                    },
+                    "condition": {
+                      "type": "hasRule",
+                      "value": "skirmishers"
+                    },
+                    "operator": "gte",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "restriction",
+      "message": "An army may include at most 70 qualifying ranged models (Skirmishers with a ranged weapon, or models with a ranged weapon of at least 24 inches)."
+    }
+  },
+  {
+    "id": "generic_war_machine_limit",
+    "name": "Maximum five war machines",
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model",
+        "modelLocations": [
+          "direct",
+          "attachment"
+        ]
+      },
+      "operator": "gt",
+      "value": 5,
+      "condition": {
+        "type": "troopType",
+        "value": "warMachine"
+      }
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "restriction",
+      "message": "An army may include at most five war machines."
+    }
+  },
+  {
+    "id": "generic_fast_cavalry_unit_limit",
+    "name": "Maximum four Fast Cavalry units",
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "unit"
+      },
+      "operator": "gt",
+      "value": 4,
+      "condition": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "hasRule",
+            "value": "fast_cavalry"
+          },
+          {
+            "type": "count",
+            "scope": "target",
+            "target": {
+              "type": "model"
+            },
+            "operator": "gte",
+            "value": 1,
+            "condition": {
+              "type": "hasRule",
+              "value": "fast_cavalry"
+            }
+          }
+        ]
+      }
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "restriction",
+      "message": "An army may include at most four Fast Cavalry units."
+    }
+  },
+  {
+    "id": "generic_fast_cavalry_size_limit",
+    "name": "Maximum ten models per Fast Cavalry unit",
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "unit"
+      },
+      "operator": "gt",
+      "value": 0,
+      "condition": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "hasRule",
+                "value": "fast_cavalry"
+              },
+              {
+                "type": "count",
+                "scope": "target",
+                "target": {
+                  "type": "model"
+                },
+                "operator": "gte",
+                "value": 1,
+                "condition": {
+                  "type": "hasRule",
+                  "value": "fast_cavalry"
+                }
+              }
+            ]
+          },
+          {
+            "type": "unitSize",
+            "operator": "gt",
+            "value": 10
+          }
+        ]
+      }
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "restriction",
+      "message": "A Fast Cavalry unit may include at most ten models."
+    }
+  },
+  {
+    "id": "generic_fast_cavalry_large_unit_limit",
+    "name": "Maximum one Fast Cavalry unit above five models",
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "unit"
+      },
+      "operator": "gt",
+      "value": 1,
+      "condition": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "hasRule",
+                "value": "fast_cavalry"
+              },
+              {
+                "type": "count",
+                "scope": "target",
+                "target": {
+                  "type": "model"
+                },
+                "operator": "gte",
+                "value": 1,
+                "condition": {
+                  "type": "hasRule",
+                  "value": "fast_cavalry"
+                }
+              }
+            ]
+          },
+          {
+            "type": "unitSize",
+            "operator": "gt",
+            "value": 5
+          }
+        ]
+      }
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "restriction",
+      "message": "Only one Fast Cavalry unit may include more than five models."
+    }
+  },
+  {
+    "id": "generic_flying_monster_limit",
+    "name": "Maximum three flying monsters",
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model",
+        "modelLocations": [
+          "direct",
+          "attachment"
+        ]
+      },
+      "operator": "gt",
+      "value": 3,
+      "condition": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "troopType",
+            "value": "monster"
+          },
+          {
+            "type": "hasRule",
+            "value": "fly"
+          },
+          {
+            "type": "not",
+            "condition": {
+              "type": "count",
+              "scope": "target",
+              "target": {
+                "type": "model",
+                "modelLocations": [
+                  "attachment"
+                ],
+                "attachmentRoles": [
+                  "mount"
+                ]
+              },
+              "operator": "gte",
+              "value": 1,
+              "condition": {
+                "type": "troopType",
+                "value": "monster"
+              },
+              "includeTarget": false
+            }
+          }
+        ]
+      }
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "restriction",
+      "message": "An army may include at most three flying monsters, including mounts."
+    }
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "id": "whfb_8th",
+  "version": "0.2.0",
+  "schemaVersion": 1,
+  "name": "Warhammer Fantasy Battles 8th Edition",
+  "description": "Base game catalog for Stridshammare.",
+  "files": {
+    "rules": [
+      "rules/universal.json",
+      "rules/high_elves.json",
+      "rules/dark_elves.json",
+      "rules/dwarfs.json"
+    ],
+    "weapons": [
+      "weapons/common.json",
+      "weapons/common_magic_weapons.json",
+      "weapons/high_elves.json",
+      "weapons/dark_elves.json",
+      "weapons/dwarfs.json"
+    ],
+    "armour": [
+      "armour/common.json",
+      "armour/common_magic_armour.json",
+      "armour/high_elves.json",
+      "armour/dark_elves.json",
+      "armour/dwarfs.json"
+    ],
+    "selections": [
+      "selections/common_equipment.json",
+      "selections/common_magic.json",
+      "selections/common_magic_items.json",
+      "selections/common_command.json",
+      "selections/high_elves.json",
+      "selections/dark_elves.json",
+      "selections/dwarfs.json"
+    ],
+    "selectionGroups": [
+      "selection_groups/high_elves.json",
+      "selection_groups/common_magic_items.json",
+      "selection_groups/dark_elves.json",
+      "selection_groups/dwarfs.json"
+    ],
+    "factions": [
+      "factions/high_elves.json",
+      "factions/dark_elves.json",
+      "factions/dwarfs.json"
+    ],
+    "models": [
+      "models/high_elves.json",
+      "models/dark_elves.json",
+      "models/dwarfs.json"
+    ],
+    "units": [
+      "units/high_elves.json",
+      "units/dark_elves.json",
+      "units/dwarfs.json"
+    ],
+    "magicLores": [
+      "magic_lores/common.json",
+      "magic_lores/high_elves.json",
+      "magic_lores/dark_elves.json"
+    ],
+    "spells": [
+      "spells/common.json",
+      "spells/high_elves.json",
+      "spells/dark_elves.json",
+      "spells/dwarfs.json"
+    ],
+    "compositionProfiles": [
+      "composition_profiles/standard.json",
+      "composition_profiles/custom.json",
+      "composition_profiles/unrestricted.json"
+    ]
+  }
+}

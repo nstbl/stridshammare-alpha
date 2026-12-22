@@ -1,0 +1,701 @@
+[
+  {
+    "id": "high_elves_spearmen",
+    "name": "Spearmen",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "spearmen",
+        "modelDefinitionId": "high_elves_spearman",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_archers",
+    "name": "Archers",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "archers",
+        "modelDefinitionId": "high_elves_archer",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "high_elves_archers_equipment"
+    ]
+  },
+  {
+    "id": "high_elves_lothern_sea_guard",
+    "name": "Lothern Sea Guard",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "sea_guard",
+        "modelDefinitionId": "high_elves_sea_guard",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "high_elves_lothern_sea_guard_equipment"
+    ]
+  },
+  {
+    "id": "high_elves_silver_helms",
+    "name": "Silver Helms",
+    "category": "core",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "silver_helms",
+        "modelDefinitionId": "high_elves_silver_helm",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "high_elves_silver_helms_equipment"
+    ]
+  },
+  {
+    "id": "high_elves_ellyrian_reavers",
+    "name": "Ellyrian Reavers",
+    "category": "core",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "ellyrian_reavers",
+        "modelDefinitionId": "high_elves_ellyrian_reaver",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "high_elves_ellyrian_reavers_equipment"
+    ]
+  },
+  {
+    "id": "high_elves_sword_masters",
+    "name": "Sword Masters of Hoeth",
+    "category": "special",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "sword_masters",
+        "modelDefinitionId": "high_elves_sword_master",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_white_lions",
+    "name": "White Lions of Chrace",
+    "category": "special",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "white_lions",
+        "modelDefinitionId": "high_elves_white_lion",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_phoenix_guard",
+    "name": "Phoenix Guard",
+    "category": "special",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "phoenix_guard",
+        "modelDefinitionId": "high_elves_phoenix_guard",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_shadow_warriors",
+    "name": "Shadow Warriors",
+    "category": "special",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "shadow_warriors",
+        "modelDefinitionId": "high_elves_shadow_warrior",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_dragon_princes",
+    "name": "Dragon Princes of Caledor",
+    "category": "special",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "dragon_princes",
+        "modelDefinitionId": "high_elves_dragon_prince",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_tiranoc_chariots",
+    "name": "Tiranoc Chariots",
+    "category": "special",
+    "minModels": 1,
+    "maxModels": 3,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "chariots",
+        "modelDefinitionId": "high_elves_tiranoc_chariot",
+        "minQuantity": 1,
+        "maxQuantity": 3,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_lion_chariot",
+    "name": "Lion Chariot of Chrace",
+    "category": "special",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "chariot",
+        "modelDefinitionId": "high_elves_lion_chariot",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_lothern_skycutter",
+    "name": "Lothern Skycutter",
+    "category": "special",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "chariot",
+        "modelDefinitionId": "high_elves_skycutter",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_great_eagles",
+    "name": "Great Eagles",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "eagles",
+        "modelDefinitionId": "high_elves_great_eagle",
+        "minQuantity": 1,
+        "maxQuantity": null,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "high_elves_great_eagles_upgrades"
+    ]
+  },
+  {
+    "id": "high_elves_eagle_claw_bolt_thrower",
+    "name": "Eagle Claw Bolt Thrower",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "duplicateLimitOverride": 4,
+    "grandArmyDuplicateLimitOverride": 8,
+    "modelSlots": [
+      {
+        "id": "bolt_thrower",
+        "modelDefinitionId": "high_elves_eagle_claw_bolt_thrower",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_sisters_of_avelorn",
+    "name": "Sisters of Avelorn",
+    "category": "rare",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "sisters",
+        "modelDefinitionId": "high_elves_sister_of_avelorn",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_flamespyre_phoenix",
+    "name": "Flamespyre Phoenix",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "phoenix",
+        "modelDefinitionId": "high_elves_flamespyre_phoenix",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_frostheart_phoenix",
+    "name": "Frostheart Phoenix",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "phoenix",
+        "modelDefinitionId": "high_elves_frostheart_phoenix",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_prince",
+    "name": "Prince",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "prince",
+        "modelDefinitionId": "high_elves_prince",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_noble",
+    "name": "Noble",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "noble",
+        "modelDefinitionId": "high_elves_noble",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_mage",
+    "name": "Mage",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "mage",
+        "modelDefinitionId": "high_elves_mage",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_archmage",
+    "name": "Archmage",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "archmage",
+        "modelDefinitionId": "high_elves_archmage",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_anointed_of_asuryan",
+    "name": "Anointed of Asuryan",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "anointed",
+        "modelDefinitionId": "high_elves_anointed_of_asuryan",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_loremaster_of_hoeth",
+    "name": "Loremaster of Hoeth",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "loremaster",
+        "modelDefinitionId": "high_elves_loremaster_of_hoeth",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_lothern_sea_helm",
+    "name": "Lothern Sea Helm",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "sea_helm",
+        "modelDefinitionId": "high_elves_lothern_sea_helm",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_handmaiden_of_the_everqueen",
+    "name": "Handmaiden of the Everqueen",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "handmaiden",
+        "modelDefinitionId": "high_elves_handmaiden_of_the_everqueen",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_tyrion",
+    "isSpecialCharacter": true,
+    "name": "Tyrion",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "tyrion",
+        "modelDefinitionId": "high_elves_tyrion",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_teclis",
+    "isSpecialCharacter": true,
+    "name": "Teclis",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "teclis",
+        "modelDefinitionId": "high_elves_teclis",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_alarielle",
+    "isSpecialCharacter": true,
+    "name": "Alarielle the Radiant",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "alarielle",
+        "modelDefinitionId": "high_elves_alarielle",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_eltharion",
+    "isSpecialCharacter": true,
+    "name": "Eltharion the Grim",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "eltharion",
+        "modelDefinitionId": "high_elves_eltharion",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_alith_anar",
+    "isSpecialCharacter": true,
+    "name": "Alith Anar",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "alith_anar",
+        "modelDefinitionId": "high_elves_alith_anar",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_caradryan",
+    "isSpecialCharacter": true,
+    "name": "Caradryan",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "caradryan",
+        "modelDefinitionId": "high_elves_caradryan",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_korhil",
+    "isSpecialCharacter": true,
+    "name": "Korhil",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "korhil",
+        "modelDefinitionId": "high_elves_korhil",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "high_elves_dragon_mage",
+    "name": "Dragon Mage of Caledor",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "dragon_mage",
+        "modelDefinitionId": "high_elves_dragon_mage",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  }
+]

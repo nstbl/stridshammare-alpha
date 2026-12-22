@@ -1,0 +1,10 @@
+[
+  {
+    "id": "high_magic",
+    "name": "High Magic",
+    "signatureSpellIds": [
+      "soul_quench"
+    ],
+    "source": "High Elves"
+  }
+]

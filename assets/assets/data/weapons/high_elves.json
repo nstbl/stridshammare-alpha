@@ -1,0 +1,277 @@
+[
+  {
+    "id": "reaver_bow",
+    "name": "Reaver Bow",
+    "type": "magical",
+    "source": "High Elves",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 30,
+        "strengthModifier": 1,
+        "rules": [
+          {
+            "ruleId": "volley_fire"
+          },
+          {
+            "ruleId": "multiple_shots",
+            "parameters": {
+              "value": "3"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eagle_eye_bolt_thrower",
+    "name": "Eagle Eye Bolt Thrower",
+    "type": "special",
+    "source": "High Elves",
+    "summary": "A crew-operated bolt thrower that can fire after moving.",
+    "description": "One of the Skycutter's remaining crew members may operate the bolt thrower instead of shooting his bow. The weapon follows the rules for bolt throwers, but may be fired even if the Skycutter has moved.",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 24,
+        "strength": 5,
+        "rules": [
+          {
+            "ruleId": "ignores_armour_saves"
+          },
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D3"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bow_of_avelorn",
+    "name": "Bow of Avelorn",
+    "type": "special",
+    "source": "High Elves",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 24,
+        "strength": 4,
+        "rules": [
+          {
+            "ruleId": "arrows_of_isha"
+          },
+          {
+            "ruleId": "flaming_attacks"
+          },
+          {
+            "ruleId": "volley_fire"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "star_lance",
+    "name": "Star Lance",
+    "type": "magical",
+    "description": "A magical lance restricted to mounted characters.",
+    "source": "High Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "chargeOnly": true,
+        "strengthText": "+3 on charge",
+        "usageNote": "Used following a successful charge. Otherwise, or if the mount has been slain, the bearer must use another weapon.",
+        "eligibility": {
+          "allowedTroopTypes": [
+            "cavalry",
+            "monstrousCavalry",
+            "chariot",
+            "monster"
+          ]
+        },
+        "rules": [
+          {
+            "ruleId": "ignores_armour_saves"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blade_of_leaping_gold",
+    "name": "Blade of Leaping Gold",
+    "type": "magical",
+    "description": "Wound rolls of 6 made with this weapon ignore Armour saves.",
+    "source": "High Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "ignores_armour_saves",
+            "parameters": {
+              "condition": "On rolls of 6 To Wound"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sunfang",
+    "name": "Sunfang",
+    "type": "magical",
+    "source": "High Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 3,
+        "rules": [
+          {
+            "ruleId": "flaming_attacks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sword_of_teclis",
+    "name": "Sword of Teclis",
+    "type": "magical",
+    "source": "High Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "rules": [
+          {
+            "ruleId": "wound_on_or_better",
+            "parameters": {
+              "value": "2+"
+            }
+          },
+          {
+            "ruleId": "ignores_armour_saves"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fangsword_of_eltharion",
+    "name": "Fangsword of Eltharion",
+    "type": "magical",
+    "source": "High Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 2,
+        "rules": [
+          {
+            "ruleId": "ignores_armour_saves"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moonbow",
+    "name": "The Moonbow",
+    "type": "magical",
+    "summary": "A magical bow that fires as a bolt thrower.",
+    "description": "The Moonbow fires a single bolt using the bolt thrower rules. It may be fired after ordinary movement but not after marching.",
+    "source": "High Elves",
+    "profiles": [
+      {
+        "id": "ranged",
+        "usage": "ranged",
+        "range": 36,
+        "strength": 7,
+        "rules": [
+          {
+            "ruleId": "ignores_armour_saves"
+          },
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D3"
+            }
+          },
+          {
+            "ruleId": "quick_to_fire"
+          },
+          {
+            "ruleId": "moonbow"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phoenix_blade",
+    "name": "The Phoenix Blade",
+    "type": "magical",
+    "source": "High Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 1,
+        "rules": [
+          {
+            "ruleId": "flaming_attacks"
+          },
+          {
+            "ruleId": "multiple_wounds",
+            "parameters": {
+              "value": "D3"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chayal",
+    "name": "Chayal",
+    "type": "magical",
+    "summary": "+2 Strength, Killing Blow and Paired Weapons.",
+    "description": "Chayal is wielded together with Korhil's hand weapon as a pair of magical weapons.",
+    "source": "High Elves",
+    "profiles": [
+      {
+        "id": "melee",
+        "usage": "melee",
+        "strengthModifier": 2,
+        "rules": [
+          {
+            "ruleId": "killing_blow"
+          },
+          {
+            "ruleId": "paired_weapons"
+          },
+          {
+            "ruleId": "requires_two_hands"
+          },
+          {
+            "ruleId": "extra_attack",
+            "parameters": {
+              "value": "1"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

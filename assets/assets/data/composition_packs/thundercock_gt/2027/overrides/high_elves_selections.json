@@ -1,0 +1,24 @@
+[
+  {
+    "id": "magic_item_banner_of_the_world_dragon",
+    "replace": {
+      "summary": "Conditional 3++ Ward save for the unit. Nearby Dragons gain Stubborn.",
+      "description": "Models in the unit have a 3++ Ward save against wounds from spells, magic weapons and magical attacks. Friendly and enemy Dragons within 12 inches of the banner gain Stubborn. Any otherwise eligible standard bearer may carry the banner.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 15,
+      "effects": [
+        {
+          "type": "addRule",
+          "rule": {
+            "ruleId": "ward_save",
+            "parameters": {
+              "value": "3++",
+              "against": "wounds caused by spells, magic weapons and magical attacks"
+            }
+          },
+          "target": "unitModels"
+        }
+      ]
+    }
+  }
+]

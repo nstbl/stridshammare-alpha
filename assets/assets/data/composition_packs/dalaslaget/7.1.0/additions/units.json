@@ -1,0 +1,22 @@
+[
+  {
+    "id": "dalaslaget_giant",
+    "name": "Giant",
+    "description": "A pack-exclusive Giant available to every supported faction under Dalaslaget.",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": 1,
+    "modelSlots": [
+      {
+        "id": "giant",
+        "modelDefinitionId": "dalaslaget_giant",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  }
+]

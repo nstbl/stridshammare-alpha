@@ -1,0 +1,3692 @@
+[
+  {
+    "id": "high_elves_spearmen_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "sentinel",
+        "selectionId": "command_high_elves_sentinel",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_archers_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "hawkeye",
+        "selectionId": "command_high_elves_hawkeye",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_archers_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "light_armour",
+        "selectionId": "equipment_light_armour",
+        "cost": 1,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_lothern_sea_guard_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "sea_master",
+        "selectionId": "command_high_elves_sea_master",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_lothern_sea_guard_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 1,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_silver_helms_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "high_helm",
+        "selectionId": "command_high_elves_high_helm",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_silver_helms_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 2,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_ellyrian_reavers_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "harbinger",
+        "selectionId": "command_high_elves_harbinger",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_ellyrian_reavers_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "replace_spears_with_bows",
+        "selectionId": "equipment_ellyrian_reavers_bow_replacement",
+        "cost": 1,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "additional_bows",
+        "selectionId": "equipment_bow",
+        "cost": 3,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_sword_masters_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "bladelord",
+        "selectionId": "command_high_elves_bladelord",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_magic_standard_50",
+    "name": "Magic Standard",
+    "description": "The standard bearer may select a magic standard worth up to 50 points.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "maxPoints": 50,
+    "eligibility": {
+  "requiredRoles": ["standard_bearer"]
+},
+    "replaceOnSelection": true,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "options": [
+      {
+        "id": "rangers_standard",
+        "selectionId": "magic_item_rangers_standard",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "wailing_banner",
+        "selectionId": "magic_item_wailing_banner",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "razor_standard",
+        "selectionId": "magic_item_razor_standard",
+        "cost": 45,
+        "costType": "fixed"
+      },
+      {
+        "id": "war_banner",
+        "selectionId": "magic_item_war_banner",
+        "cost": 35,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_swiftness",
+        "selectionId": "magic_item_banner_of_swiftness",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "lichebone_pennant",
+        "selectionId": "magic_item_lichebone_pennant",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "standard_of_discipline",
+        "selectionId": "magic_item_standard_of_discipline",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_eternal_flame",
+        "selectionId": "magic_item_banner_of_eternal_flame",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "gleaming_pennant",
+        "selectionId": "magic_item_gleaming_pennant",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "scarecrow_banner",
+        "selectionId": "magic_item_scarecrow_banner",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_the_world_dragon",
+        "selectionId": "magic_item_banner_of_the_world_dragon",
+        "cost": 50,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "high_elves_magic_weapons_25",
+    "name": "Magic Weapon",
+    "description": "The champion may select a magic weapon worth up to 25 points.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "maxPoints": 25,
+    "eligibility": {
+  "requiredRoles": ["champion"]
+},
+    "replaceOnSelection": true,
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 0,
+      "talisman": 0,
+      "enchanted_item": 0,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "reaver_bow",
+        "selectionId": "magic_item_reaver_bow",
+        "cost": 25,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "high_elves_white_lions_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "guardian",
+        "selectionId": "command_high_elves_guardian",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_phoenix_guard_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "keeper_of_the_flame",
+        "selectionId": "command_high_elves_keeper_of_the_flame",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_shadow_warriors_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "shadow_walker",
+        "selectionId": "command_high_elves_shadow_walker",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_dragon_princes_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "drakemaster",
+        "selectionId": "command_high_elves_drakemaster",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+
+  {
+    "id": "high_elves_magic_weapon_armour_50",
+    "name": "Magic Items",
+    "description": "The champion may select magic weapons and magic armour worth a combined total of up to 50 points.",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "maxPoints": 50,
+    "eligibility": {
+  "requiredRoles": ["champion"]
+},
+    "replaceOnSelection": false,
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 0,
+      "enchanted_item": 0,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "obsidian_blade",
+        "selectionId": "magic_item_obsidian_blade",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "ogre_blade",
+        "selectionId": "magic_item_ogre_blade",
+        "cost": 40,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_strife",
+        "selectionId": "magic_item_sword_of_strife",
+        "cost": 40,
+        "costType": "fixed"
+      },
+      {
+        "id": "fencers_blades",
+        "selectionId": "magic_item_fencers_blades",
+        "cost": 35,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_anti_heroes",
+        "selectionId": "magic_item_sword_of_anti_heroes",
+        "cost": 30,
+        "costType": "fixed"
+      },
+      {
+        "id": "reaver_bow",
+        "selectionId": "magic_item_reaver_bow",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "armour_of_destiny",
+        "selectionId": "magic_item_armour_of_destiny",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "tricksters_helm",
+        "selectionId": "magic_item_tricksters_helm",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "armour_of_caledor",
+        "selectionId": "magic_item_armour_of_caledor",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "armour_of_silvered_steel",
+        "selectionId": "magic_item_armour_of_silvered_steel",
+        "cost": 45,
+        "costType": "fixed"
+      },
+      {
+        "id": "armour_of_fortune",
+        "selectionId": "magic_item_armour_of_fortune",
+        "cost": 35,
+        "costType": "fixed"
+      },
+      {
+        "id": "helm_of_discord",
+        "selectionId": "magic_item_helm_of_discord",
+        "cost": 30,
+        "costType": "fixed"
+      },
+      {
+        "id": "glittering_scales",
+        "selectionId": "magic_item_glittering_scales",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "shield_of_ptolos",
+        "selectionId": "magic_item_shield_of_ptolos",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "spellshield",
+        "selectionId": "magic_item_spellshield",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "gamblers_armour",
+        "selectionId": "magic_item_gamblers_armour",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "shield_of_the_merwyrm",
+        "selectionId": "magic_item_shield_of_the_merwyrm",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "dragonhelm",
+        "selectionId": "magic_item_dragonhelm",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "enchanted_shield",
+        "selectionId": "magic_item_enchanted_shield",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "charmed_shield",
+        "selectionId": "magic_item_charmed_shield",
+        "cost": 5,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "high_elves_skycutter_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "eagle_eye_bolt_thrower",
+        "selectionId": "equipment_eagle_eye_bolt_thrower",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_great_eagles_upgrades",
+    "name": "Upgrades",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "replaceOnSelection": false,
+    "options": [
+      {
+        "id": "swiftsense",
+        "selectionId": "upgrade_high_elves_swiftsense",
+        "cost": 10,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "shredding_talons",
+        "selectionId": "upgrade_high_elves_shredding_talons",
+        "cost": 5,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_sisters_of_avelorn_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "high_sister",
+        "selectionId": "command_high_elves_high_sister",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_prince_weapons",
+    "name": "Weapons",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "additional_hand_weapon",
+        "selectionId": "equipment_additional_hand_weapon",
+        "cost": 3,
+        "costType": "fixed"
+      },
+      {
+        "id": "halberd",
+        "selectionId": "equipment_halberd",
+        "cost": 3,
+        "costType": "fixed"
+      },
+      {
+        "id": "lance",
+        "selectionId": "equipment_lance",
+        "cost": 7,
+        "costType": "fixed"
+      },
+      {
+        "id": "spear",
+        "selectionId": "equipment_spear",
+        "cost": 3,
+        "costType": "fixed"
+      },
+      {
+        "id": "great_weapon",
+        "selectionId": "equipment_great_weapon",
+        "cost": 6,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "high_elves_prince_armour",
+    "name": "Armour",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "heavy_armour",
+        "selectionId": "equipment_heavy_armour",
+        "cost": 6,
+        "costType": "fixed"
+      },
+      {
+        "id": "dragon_armour",
+        "selectionId": "equipment_dragon_armour",
+        "cost": 20,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "high_elves_prince_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 3,
+    "replaceOnSelection": false,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 3,
+        "costType": "fixed"
+      },
+      {
+        "id": "longbow",
+        "selectionId": "equipment_longbow",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "lion_cloak",
+        "selectionId": "equipment_lion_cloak",
+        "cost": 6,
+        "costType": "fixed"
+      }
+    ]
+  },
+
+  {
+    "id": "high_elves_magic_items_100",
+    "name": "Magic Items",
+    "minSelections": 0,
+    "maxPoints": 100,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "blade_of_leaping_gold",
+        "selectionId": "magic_item_blade_of_leaping_gold",
+        "cost": 70
+      },
+      {
+        "id": "giant_blade",
+        "selectionId": "magic_item_giant_blade",
+        "cost": 60
+      },
+      {
+        "id": "sword_of_bloodshed",
+        "selectionId": "magic_item_sword_of_bloodshed",
+        "cost": 60
+      },
+      {
+        "id": "obsidian_blade",
+        "selectionId": "magic_item_obsidian_blade",
+        "cost": 50
+      },
+      {
+        "id": "ogre_blade",
+        "selectionId": "magic_item_ogre_blade",
+        "cost": 40
+      },
+      {
+        "id": "sword_of_strife",
+        "selectionId": "magic_item_sword_of_strife",
+        "cost": 40
+      },
+      {
+        "id": "fencers_blades",
+        "selectionId": "magic_item_fencers_blades",
+        "cost": 35
+      },
+      {
+        "id": "sword_of_anti_heroes",
+        "selectionId": "magic_item_sword_of_anti_heroes",
+        "cost": 30
+      },
+      {
+        "id": "star_lance",
+        "selectionId": "magic_item_star_lance",
+        "cost": 30
+      },
+      {
+        "id": "reaver_bow",
+        "selectionId": "magic_item_reaver_bow",
+        "cost": 25
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15
+      },
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5
+      },
+      {
+        "id": "armour_of_destiny",
+        "selectionId": "magic_item_armour_of_destiny",
+        "cost": 50
+      },
+      {
+        "id": "tricksters_helm",
+        "selectionId": "magic_item_tricksters_helm",
+        "cost": 50
+      },
+      {
+        "id": "armour_of_caledor",
+        "selectionId": "magic_item_armour_of_caledor",
+        "cost": 50
+      },
+      {
+        "id": "armour_of_silvered_steel",
+        "selectionId": "magic_item_armour_of_silvered_steel",
+        "cost": 45
+      },
+      {
+        "id": "armour_of_fortune",
+        "selectionId": "magic_item_armour_of_fortune",
+        "cost": 35
+      },
+      {
+        "id": "helm_of_discord",
+        "selectionId": "magic_item_helm_of_discord",
+        "cost": 30
+      },
+      {
+        "id": "glittering_scales",
+        "selectionId": "magic_item_glittering_scales",
+        "cost": 25
+      },
+      {
+        "id": "shield_of_ptolos",
+        "selectionId": "magic_item_shield_of_ptolos",
+        "cost": 25
+      },
+      {
+        "id": "shadow_armour",
+        "selectionId": "magic_item_shadow_armour",
+        "cost": 25
+      },
+      {
+        "id": "spellshield",
+        "selectionId": "magic_item_spellshield",
+        "cost": 20
+      },
+      {
+        "id": "gamblers_armour",
+        "selectionId": "magic_item_gamblers_armour",
+        "cost": 20
+      },
+      {
+        "id": "shield_of_the_merwyrm",
+        "selectionId": "magic_item_shield_of_the_merwyrm",
+        "cost": 15
+      },
+      {
+        "id": "dragonhelm",
+        "selectionId": "magic_item_dragonhelm",
+        "cost": 10
+      },
+      {
+        "id": "enchanted_shield",
+        "selectionId": "magic_item_enchanted_shield",
+        "cost": 5
+      },
+      {
+        "id": "charmed_shield",
+        "selectionId": "magic_item_charmed_shield",
+        "cost": 5
+      },
+      {
+        "id": "talisman_of_preservation",
+        "selectionId": "magic_item_talisman_of_preservation",
+        "cost": 45
+      },
+      {
+        "id": "obsidian_lodestone",
+        "selectionId": "magic_item_obsidian_lodestone",
+        "cost": 45
+      },
+      {
+        "id": "talisman_of_endurance",
+        "selectionId": "magic_item_talisman_of_endurance",
+        "cost": 30
+      },
+      {
+        "id": "obsidian_amulet",
+        "selectionId": "magic_item_obsidian_amulet",
+        "cost": 30
+      },
+      {
+        "id": "dawnstone",
+        "selectionId": "magic_item_dawnstone",
+        "cost": 25
+      },
+      {
+        "id": "talisman_of_protection",
+        "selectionId": "magic_item_talisman_of_protection",
+        "cost": 15
+      },
+      {
+        "id": "obsidian_trinket",
+        "selectionId": "magic_item_obsidian_trinket",
+        "cost": 15
+      },
+      {
+        "id": "opal_amulet",
+        "selectionId": "magic_item_opal_amulet",
+        "cost": 15
+      },
+      {
+        "id": "seed_of_rebirth",
+        "selectionId": "magic_item_seed_of_rebirth",
+        "cost": 10
+      },
+      {
+        "id": "golden_crown_of_atrazar",
+        "selectionId": "magic_item_golden_crown_of_atrazar",
+        "cost": 10
+      },
+      {
+        "id": "dragonbane_gem",
+        "selectionId": "magic_item_dragonbane_gem",
+        "cost": 5
+      },
+      {
+        "id": "luckstone",
+        "selectionId": "magic_item_luckstone",
+        "cost": 5
+      },
+      {
+        "id": "pigeon_plucker_pendant",
+        "selectionId": "magic_item_pigeon_plucker_pendant",
+        "cost": 5
+      },
+      {
+        "id": "wizarding_hat",
+        "selectionId": "magic_item_wizarding_hat",
+        "cost": 100
+      },
+      {
+        "id": "fozzriks_folding_fortress",
+        "selectionId": "magic_item_fozzriks_folding_fortress",
+        "cost": 100
+      },
+      {
+        "id": "arabyan_carpet",
+        "selectionId": "magic_item_arabyan_carpet",
+        "cost": 50
+      },
+      {
+        "id": "moranions_wayshard",
+        "selectionId": "magic_item_moranions_wayshard",
+        "cost": 50
+      },
+      {
+        "id": "crown_of_command",
+        "selectionId": "magic_item_crown_of_command",
+        "cost": 35
+      },
+      {
+        "id": "healing_potion",
+        "selectionId": "magic_item_healing_potion",
+        "cost": 35
+      },
+      {
+        "id": "featherfoe_torc",
+        "selectionId": "magic_item_featherfoe_torc",
+        "cost": 35
+      },
+      {
+        "id": "ruby_ring_of_ruin",
+        "selectionId": "magic_item_ruby_ring_of_ruin",
+        "cost": 25
+      },
+      {
+        "id": "terrifying_mask_of_eee",
+        "selectionId": "magic_item_terrifying_mask_of_eee",
+        "cost": 25
+      },
+      {
+        "id": "khaines_ring_of_fury",
+        "selectionId": "magic_item_khaines_ring_of_fury",
+        "cost": 25
+      },
+      {
+        "id": "gem_of_sunfire",
+        "selectionId": "magic_item_gem_of_sunfire",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_strength",
+        "selectionId": "magic_item_potion_of_strength",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_toughness",
+        "selectionId": "magic_item_potion_of_toughness",
+        "cost": 20
+      },
+      {
+        "id": "the_other_tricksters_shard",
+        "selectionId": "magic_item_the_other_tricksters_shard",
+        "cost": 15
+      },
+      {
+        "id": "cloak_of_beards",
+        "selectionId": "magic_item_cloak_of_beards",
+        "cost": 10
+      },
+      {
+        "id": "ironcurse_icon",
+        "selectionId": "magic_item_ironcurse_icon",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_speed",
+        "selectionId": "magic_item_potion_of_speed",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_foolhardiness",
+        "selectionId": "magic_item_potion_of_foolhardiness",
+        "cost": 5
+      }
+    ]
+  },
+  {
+    "id": "high_elves_prince_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "elven_steed",
+        "selectionId": "mount_high_elves_elven_steed",
+        "cost": 20
+      },
+      {
+        "id": "ithilmar_barded_elven_steed",
+        "selectionId": "mount_high_elves_ithilmar_barded_elven_steed",
+        "cost": 27
+      },
+      {
+        "id": "great_eagle",
+        "selectionId": "mount_high_elves_great_eagle",
+        "cost": 50
+      },
+      {
+        "id": "griffon",
+        "selectionId": "mount_high_elves_griffon",
+        "cost": 150
+      },
+      {
+        "id": "sun_dragon",
+        "selectionId": "mount_high_elves_sun_dragon",
+        "cost": 235
+      },
+      {
+        "id": "moon_dragon",
+        "selectionId": "mount_high_elves_moon_dragon",
+        "cost": 300
+      },
+      {
+        "id": "star_dragon",
+        "selectionId": "mount_high_elves_star_dragon",
+        "cost": 390
+      },
+      {
+        "id": "tiranoc_chariot",
+        "selectionId": "mount_high_elves_tiranoc_chariot",
+        "cost": 70
+      }
+    ]
+  },
+  {
+    "id": "high_elves_noble_weapons",
+    "name": "Weapons",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "additional_hand_weapon",
+        "selectionId": "equipment_additional_hand_weapon",
+        "cost": 2
+      },
+      {
+        "id": "halberd",
+        "selectionId": "equipment_halberd",
+        "cost": 2
+      },
+      {
+        "id": "lance",
+        "selectionId": "equipment_lance",
+        "cost": 6
+      },
+      {
+        "id": "spear",
+        "selectionId": "equipment_spear",
+        "cost": 2
+      },
+      {
+        "id": "great_weapon",
+        "selectionId": "equipment_great_weapon",
+        "cost": 4
+      }
+    ]
+  },
+  {
+    "id": "high_elves_noble_armour",
+    "name": "Armour",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "heavy_armour",
+        "selectionId": "equipment_heavy_armour",
+        "cost": 4
+      },
+      {
+        "id": "dragon_armour",
+        "selectionId": "equipment_dragon_armour",
+        "cost": 10
+      }
+    ]
+  },
+  {
+    "id": "high_elves_noble_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 3,
+    "replaceOnSelection": false,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 2
+      },
+      {
+        "id": "longbow",
+        "selectionId": "equipment_longbow",
+        "cost": 5
+      },
+      {
+        "id": "lion_cloak",
+        "selectionId": "equipment_lion_cloak",
+        "cost": 4
+      }
+    ]
+  },
+  {
+    "id": "high_elves_mounted_great_eagle_upgrades",
+    "name": "Great Eagle Upgrades",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "replaceOnSelection": false,
+    "removeOnMissingRequiredSelections": true,
+    "eligibility": {
+      "requiresCharacter": true,
+      "requiredSelectionIds": [
+        "mount_high_elves_great_eagle"
+      ]
+    },
+    "options": [
+      {
+        "id": "swiftsense",
+        "selectionId": "upgrade_high_elves_mounted_eagle_swiftsense",
+        "cost": 10
+      },
+      {
+        "id": "shredding_talons",
+        "selectionId": "upgrade_high_elves_mounted_eagle_shredding_talons",
+        "cost": 5
+      }
+    ]
+  },
+  {
+    "id": "high_elves_mounted_griffon_upgrades",
+    "name": "Griffon Upgrades",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "replaceOnSelection": false,
+    "removeOnMissingRequiredSelections": true,
+    "eligibility": {
+      "requiresCharacter": true,
+      "requiredSelectionIds": [
+        "mount_high_elves_griffon"
+      ]
+    },
+    "options": [
+      {
+        "id": "swiftsense",
+        "selectionId": "upgrade_high_elves_mounted_griffon_swiftsense",
+        "cost": 20
+      },
+      {
+        "id": "swooping_strike",
+        "selectionId": "upgrade_high_elves_mounted_griffon_swooping_strike",
+        "cost": 25
+      }
+    ]
+  },
+  {
+    "id": "high_elves_magic_items_50",
+    "name": "Magic Items",
+    "minSelections": 0,
+    "maxPoints": 50,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "obsidian_blade",
+        "selectionId": "magic_item_obsidian_blade",
+        "cost": 50
+      },
+      {
+        "id": "ogre_blade",
+        "selectionId": "magic_item_ogre_blade",
+        "cost": 40
+      },
+      {
+        "id": "sword_of_strife",
+        "selectionId": "magic_item_sword_of_strife",
+        "cost": 40
+      },
+      {
+        "id": "fencers_blades",
+        "selectionId": "magic_item_fencers_blades",
+        "cost": 35
+      },
+      {
+        "id": "sword_of_anti_heroes",
+        "selectionId": "magic_item_sword_of_anti_heroes",
+        "cost": 30
+      },
+      {
+        "id": "star_lance",
+        "selectionId": "magic_item_star_lance",
+        "cost": 30
+      },
+      {
+        "id": "reaver_bow",
+        "selectionId": "magic_item_reaver_bow",
+        "cost": 25
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15
+      },
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5
+      },
+      {
+        "id": "armour_of_destiny",
+        "selectionId": "magic_item_armour_of_destiny",
+        "cost": 50
+      },
+      {
+        "id": "tricksters_helm",
+        "selectionId": "magic_item_tricksters_helm",
+        "cost": 50
+      },
+      {
+        "id": "armour_of_caledor",
+        "selectionId": "magic_item_armour_of_caledor",
+        "cost": 50
+      },
+      {
+        "id": "armour_of_silvered_steel",
+        "selectionId": "magic_item_armour_of_silvered_steel",
+        "cost": 45
+      },
+      {
+        "id": "armour_of_fortune",
+        "selectionId": "magic_item_armour_of_fortune",
+        "cost": 35
+      },
+      {
+        "id": "helm_of_discord",
+        "selectionId": "magic_item_helm_of_discord",
+        "cost": 30
+      },
+      {
+        "id": "glittering_scales",
+        "selectionId": "magic_item_glittering_scales",
+        "cost": 25
+      },
+      {
+        "id": "shield_of_ptolos",
+        "selectionId": "magic_item_shield_of_ptolos",
+        "cost": 25
+      },
+      {
+        "id": "shadow_armour",
+        "selectionId": "magic_item_shadow_armour",
+        "cost": 25
+      },
+      {
+        "id": "spellshield",
+        "selectionId": "magic_item_spellshield",
+        "cost": 20
+      },
+      {
+        "id": "gamblers_armour",
+        "selectionId": "magic_item_gamblers_armour",
+        "cost": 20
+      },
+      {
+        "id": "shield_of_the_merwyrm",
+        "selectionId": "magic_item_shield_of_the_merwyrm",
+        "cost": 15
+      },
+      {
+        "id": "dragonhelm",
+        "selectionId": "magic_item_dragonhelm",
+        "cost": 10
+      },
+      {
+        "id": "enchanted_shield",
+        "selectionId": "magic_item_enchanted_shield",
+        "cost": 5
+      },
+      {
+        "id": "charmed_shield",
+        "selectionId": "magic_item_charmed_shield",
+        "cost": 5
+      },
+      {
+        "id": "talisman_of_preservation",
+        "selectionId": "magic_item_talisman_of_preservation",
+        "cost": 45
+      },
+      {
+        "id": "obsidian_lodestone",
+        "selectionId": "magic_item_obsidian_lodestone",
+        "cost": 45
+      },
+      {
+        "id": "talisman_of_endurance",
+        "selectionId": "magic_item_talisman_of_endurance",
+        "cost": 30
+      },
+      {
+        "id": "obsidian_amulet",
+        "selectionId": "magic_item_obsidian_amulet",
+        "cost": 30
+      },
+      {
+        "id": "dawnstone",
+        "selectionId": "magic_item_dawnstone",
+        "cost": 25
+      },
+      {
+        "id": "talisman_of_protection",
+        "selectionId": "magic_item_talisman_of_protection",
+        "cost": 15
+      },
+      {
+        "id": "obsidian_trinket",
+        "selectionId": "magic_item_obsidian_trinket",
+        "cost": 15
+      },
+      {
+        "id": "opal_amulet",
+        "selectionId": "magic_item_opal_amulet",
+        "cost": 15
+      },
+      {
+        "id": "seed_of_rebirth",
+        "selectionId": "magic_item_seed_of_rebirth",
+        "cost": 10
+      },
+      {
+        "id": "golden_crown_of_atrazar",
+        "selectionId": "magic_item_golden_crown_of_atrazar",
+        "cost": 10
+      },
+      {
+        "id": "dragonbane_gem",
+        "selectionId": "magic_item_dragonbane_gem",
+        "cost": 5
+      },
+      {
+        "id": "luckstone",
+        "selectionId": "magic_item_luckstone",
+        "cost": 5
+      },
+      {
+        "id": "pigeon_plucker_pendant",
+        "selectionId": "magic_item_pigeon_plucker_pendant",
+        "cost": 5
+      },
+      {
+        "id": "arabyan_carpet",
+        "selectionId": "magic_item_arabyan_carpet",
+        "cost": 50
+      },
+      {
+        "id": "moranions_wayshard",
+        "selectionId": "magic_item_moranions_wayshard",
+        "cost": 50
+      },
+      {
+        "id": "crown_of_command",
+        "selectionId": "magic_item_crown_of_command",
+        "cost": 35
+      },
+      {
+        "id": "healing_potion",
+        "selectionId": "magic_item_healing_potion",
+        "cost": 35
+      },
+      {
+        "id": "featherfoe_torc",
+        "selectionId": "magic_item_featherfoe_torc",
+        "cost": 35
+      },
+      {
+        "id": "ruby_ring_of_ruin",
+        "selectionId": "magic_item_ruby_ring_of_ruin",
+        "cost": 25
+      },
+      {
+        "id": "terrifying_mask_of_eee",
+        "selectionId": "magic_item_terrifying_mask_of_eee",
+        "cost": 25
+      },
+      {
+        "id": "khaines_ring_of_fury",
+        "selectionId": "magic_item_khaines_ring_of_fury",
+        "cost": 25
+      },
+      {
+        "id": "gem_of_sunfire",
+        "selectionId": "magic_item_gem_of_sunfire",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_strength",
+        "selectionId": "magic_item_potion_of_strength",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_toughness",
+        "selectionId": "magic_item_potion_of_toughness",
+        "cost": 20
+      },
+      {
+        "id": "the_other_tricksters_shard",
+        "selectionId": "magic_item_the_other_tricksters_shard",
+        "cost": 15
+      },
+      {
+        "id": "cloak_of_beards",
+        "selectionId": "magic_item_cloak_of_beards",
+        "cost": 10
+      },
+      {
+        "id": "ironcurse_icon",
+        "selectionId": "magic_item_ironcurse_icon",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_speed",
+        "selectionId": "magic_item_potion_of_speed",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_foolhardiness",
+        "selectionId": "magic_item_potion_of_foolhardiness",
+        "cost": 5
+      }
+    ]
+  },
+  {
+    "id": "high_elves_noble_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "elven_steed",
+        "selectionId": "mount_high_elves_elven_steed",
+        "cost": 10
+      },
+      {
+        "id": "ithilmar_barded_elven_steed",
+        "selectionId": "mount_high_elves_ithilmar_barded_elven_steed",
+        "cost": 15
+      },
+      {
+        "id": "great_eagle",
+        "selectionId": "mount_high_elves_great_eagle",
+        "cost": 50
+      },
+      {
+        "id": "griffon",
+        "selectionId": "mount_high_elves_griffon",
+        "cost": 150
+      },
+      {
+        "id": "tiranoc_chariot",
+        "selectionId": "mount_high_elves_tiranoc_chariot",
+        "cost": 70
+      }
+    ]
+  },
+  {
+    "id": "high_elves_battle_standard_bearer",
+    "name": "Battle Standard Bearer",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "battle_standard_bearer",
+        "selectionId": "command_battle_standard_bearer",
+        "cost": 25
+      }
+    ]
+  },
+  {
+    "id": "high_elves_bsb_magic_standards",
+    "name": "Magic Standard",
+    "description": "The Battle Standard Bearer may carry a magic standard without a points limit, but may not combine it with other magic items.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true,
+      "requiredRoles": [
+        "battle_standard_bearer"
+      ],
+      "incompatibleSelectionSubcategories": [
+        "magic_weapon",
+        "magic_armour",
+        "talisman",
+        "enchanted_item",
+        "arcane_item"
+      ]
+    },
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "options": [
+      {
+        "id": "rampagers_standard",
+        "selectionId": "magic_item_rampagers_standard",
+        "cost": 55
+      },
+      {
+        "id": "rangers_standard",
+        "selectionId": "magic_item_rangers_standard",
+        "cost": 50
+      },
+      {
+        "id": "wailing_banner",
+        "selectionId": "magic_item_wailing_banner",
+        "cost": 50
+      },
+      {
+        "id": "razor_standard",
+        "selectionId": "magic_item_razor_standard",
+        "cost": 45
+      },
+      {
+        "id": "war_banner",
+        "selectionId": "magic_item_war_banner",
+        "cost": 35
+      },
+      {
+        "id": "banner_of_swiftness",
+        "selectionId": "magic_item_banner_of_swiftness",
+        "cost": 15
+      },
+      {
+        "id": "lichebone_pennant",
+        "selectionId": "magic_item_lichebone_pennant",
+        "cost": 15
+      },
+      {
+        "id": "standard_of_discipline",
+        "selectionId": "magic_item_standard_of_discipline",
+        "cost": 15
+      },
+      {
+        "id": "banner_of_eternal_flame",
+        "selectionId": "magic_item_banner_of_eternal_flame",
+        "cost": 10
+      },
+      {
+        "id": "gleaming_pennant",
+        "selectionId": "magic_item_gleaming_pennant",
+        "cost": 5
+      },
+      {
+        "id": "scarecrow_banner",
+        "selectionId": "magic_item_scarecrow_banner",
+        "cost": 5
+      },
+      {
+        "id": "banner_of_the_world_dragon",
+        "selectionId": "magic_item_banner_of_the_world_dragon",
+        "cost": 50
+      },
+      {
+        "id": "banner_of_avelorn",
+        "selectionId": "magic_item_banner_of_avelorn",
+        "cost": 40,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_mage_wizard_level",
+    "name": "Wizard Level",
+    "minSelections": 1,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "level_1",
+        "selectionId": "wizard_level_1",
+        "cost": 0,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 1
+      },
+      {
+        "id": "level_2",
+        "selectionId": "wizard_level_2",
+        "cost": 35,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_magic_lore",
+    "name": "Magic Lore",
+    "minSelections": 1,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "fire",
+        "selectionId": "magic_lore_fire",
+        "cost": 0
+      },
+      {
+        "id": "beasts",
+        "selectionId": "magic_lore_beasts",
+        "cost": 0
+      },
+      {
+        "id": "metal",
+        "selectionId": "magic_lore_metal",
+        "cost": 0
+      },
+      {
+        "id": "light",
+        "selectionId": "magic_lore_light",
+        "cost": 0
+      },
+      {
+        "id": "life",
+        "selectionId": "magic_lore_life",
+        "cost": 0
+      },
+      {
+        "id": "heavens",
+        "selectionId": "magic_lore_heavens",
+        "cost": 0
+      },
+      {
+        "id": "shadow",
+        "selectionId": "magic_lore_shadow",
+        "cost": 0
+      },
+      {
+        "id": "death",
+        "selectionId": "magic_lore_death",
+        "cost": 0
+      },
+      {
+        "id": "high_magic",
+        "selectionId": "magic_lore_high_magic",
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_wizard_magic_items_50",
+    "name": "Magic Items",
+    "minSelections": 0,
+    "maxPoints": 50,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 0,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 1,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "obsidian_blade",
+        "selectionId": "magic_item_obsidian_blade",
+        "cost": 50
+      },
+      {
+        "id": "ogre_blade",
+        "selectionId": "magic_item_ogre_blade",
+        "cost": 40
+      },
+      {
+        "id": "sword_of_strife",
+        "selectionId": "magic_item_sword_of_strife",
+        "cost": 40
+      },
+      {
+        "id": "fencers_blades",
+        "selectionId": "magic_item_fencers_blades",
+        "cost": 35
+      },
+      {
+        "id": "sword_of_anti_heroes",
+        "selectionId": "magic_item_sword_of_anti_heroes",
+        "cost": 30
+      },
+      {
+        "id": "star_lance",
+        "selectionId": "magic_item_star_lance",
+        "cost": 30
+      },
+      {
+        "id": "reaver_bow",
+        "selectionId": "magic_item_reaver_bow",
+        "cost": 25
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15
+      },
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5
+      },
+      {
+        "id": "talisman_of_preservation",
+        "selectionId": "magic_item_talisman_of_preservation",
+        "cost": 45
+      },
+      {
+        "id": "obsidian_lodestone",
+        "selectionId": "magic_item_obsidian_lodestone",
+        "cost": 45
+      },
+      {
+        "id": "talisman_of_endurance",
+        "selectionId": "magic_item_talisman_of_endurance",
+        "cost": 30
+      },
+      {
+        "id": "obsidian_amulet",
+        "selectionId": "magic_item_obsidian_amulet",
+        "cost": 30
+      },
+      {
+        "id": "dawnstone",
+        "selectionId": "magic_item_dawnstone",
+        "cost": 25
+      },
+      {
+        "id": "talisman_of_protection",
+        "selectionId": "magic_item_talisman_of_protection",
+        "cost": 15
+      },
+      {
+        "id": "obsidian_trinket",
+        "selectionId": "magic_item_obsidian_trinket",
+        "cost": 15
+      },
+      {
+        "id": "opal_amulet",
+        "selectionId": "magic_item_opal_amulet",
+        "cost": 15
+      },
+      {
+        "id": "seed_of_rebirth",
+        "selectionId": "magic_item_seed_of_rebirth",
+        "cost": 10
+      },
+      {
+        "id": "golden_crown_of_atrazar",
+        "selectionId": "magic_item_golden_crown_of_atrazar",
+        "cost": 10
+      },
+      {
+        "id": "dragonbane_gem",
+        "selectionId": "magic_item_dragonbane_gem",
+        "cost": 5
+      },
+      {
+        "id": "luckstone",
+        "selectionId": "magic_item_luckstone",
+        "cost": 5
+      },
+      {
+        "id": "pigeon_plucker_pendant",
+        "selectionId": "magic_item_pigeon_plucker_pendant",
+        "cost": 5
+      },
+      {
+        "id": "arabyan_carpet",
+        "selectionId": "magic_item_arabyan_carpet",
+        "cost": 50
+      },
+      {
+        "id": "moranions_wayshard",
+        "selectionId": "magic_item_moranions_wayshard",
+        "cost": 50
+      },
+      {
+        "id": "crown_of_command",
+        "selectionId": "magic_item_crown_of_command",
+        "cost": 35
+      },
+      {
+        "id": "healing_potion",
+        "selectionId": "magic_item_healing_potion",
+        "cost": 35
+      },
+      {
+        "id": "featherfoe_torc",
+        "selectionId": "magic_item_featherfoe_torc",
+        "cost": 35
+      },
+      {
+        "id": "ruby_ring_of_ruin",
+        "selectionId": "magic_item_ruby_ring_of_ruin",
+        "cost": 25
+      },
+      {
+        "id": "terrifying_mask_of_eee",
+        "selectionId": "magic_item_terrifying_mask_of_eee",
+        "cost": 25
+      },
+      {
+        "id": "khaines_ring_of_fury",
+        "selectionId": "magic_item_khaines_ring_of_fury",
+        "cost": 25
+      },
+      {
+        "id": "gem_of_sunfire",
+        "selectionId": "magic_item_gem_of_sunfire",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_strength",
+        "selectionId": "magic_item_potion_of_strength",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_toughness",
+        "selectionId": "magic_item_potion_of_toughness",
+        "cost": 20
+      },
+      {
+        "id": "the_other_tricksters_shard",
+        "selectionId": "magic_item_the_other_tricksters_shard",
+        "cost": 15
+      },
+      {
+        "id": "cloak_of_beards",
+        "selectionId": "magic_item_cloak_of_beards",
+        "cost": 10
+      },
+      {
+        "id": "ironcurse_icon",
+        "selectionId": "magic_item_ironcurse_icon",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_speed",
+        "selectionId": "magic_item_potion_of_speed",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_foolhardiness",
+        "selectionId": "magic_item_potion_of_foolhardiness",
+        "cost": 5
+      },
+      {
+        "id": "feedback_scroll",
+        "selectionId": "magic_item_feedback_scroll",
+        "cost": 50
+      },
+      {
+        "id": "scroll_of_leeching",
+        "selectionId": "magic_item_scroll_of_leeching",
+        "cost": 50
+      },
+      {
+        "id": "sivejirs_hex_scroll",
+        "selectionId": "magic_item_sivejirs_hex_scroll",
+        "cost": 50
+      },
+      {
+        "id": "staff_of_sorcery",
+        "selectionId": "magic_item_staff_of_sorcery",
+        "cost": 35
+      },
+      {
+        "id": "power_scroll",
+        "selectionId": "magic_item_power_scroll",
+        "cost": 35
+      },
+      {
+        "id": "wand_of_jet",
+        "selectionId": "magic_item_wand_of_jet",
+        "cost": 35
+      },
+      {
+        "id": "forbidden_rod",
+        "selectionId": "magic_item_forbidden_rod",
+        "cost": 35
+      },
+      {
+        "id": "tricksters_shard",
+        "selectionId": "magic_item_tricksters_shard",
+        "cost": 25
+      },
+      {
+        "id": "earthing_rod",
+        "selectionId": "magic_item_earthing_rod",
+        "cost": 25
+      },
+      {
+        "id": "dispel_scroll",
+        "selectionId": "magic_item_dispel_scroll",
+        "cost": 25
+      },
+      {
+        "id": "power_stone",
+        "selectionId": "magic_item_power_stone",
+        "cost": 20
+      },
+      {
+        "id": "sceptre_of_stability",
+        "selectionId": "magic_item_sceptre_of_stability",
+        "cost": 15
+      },
+      {
+        "id": "channelling_staff",
+        "selectionId": "magic_item_channelling_staff",
+        "cost": 15
+      },
+      {
+        "id": "scroll_of_shielding",
+        "selectionId": "magic_item_scroll_of_shielding",
+        "cost": 15
+      }
+    ]
+  },
+  {
+    "id": "high_elves_wizard_magic_items_100",
+    "name": "Magic Items",
+    "minSelections": 0,
+    "maxPoints": 100,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 0,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 1,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "blade_of_leaping_gold",
+        "selectionId": "magic_item_blade_of_leaping_gold",
+        "cost": 70
+      },
+      {
+        "id": "giant_blade",
+        "selectionId": "magic_item_giant_blade",
+        "cost": 60
+      },
+      {
+        "id": "sword_of_bloodshed",
+        "selectionId": "magic_item_sword_of_bloodshed",
+        "cost": 60
+      },
+      {
+        "id": "obsidian_blade",
+        "selectionId": "magic_item_obsidian_blade",
+        "cost": 50
+      },
+      {
+        "id": "ogre_blade",
+        "selectionId": "magic_item_ogre_blade",
+        "cost": 40
+      },
+      {
+        "id": "sword_of_strife",
+        "selectionId": "magic_item_sword_of_strife",
+        "cost": 40
+      },
+      {
+        "id": "fencers_blades",
+        "selectionId": "magic_item_fencers_blades",
+        "cost": 35
+      },
+      {
+        "id": "sword_of_anti_heroes",
+        "selectionId": "magic_item_sword_of_anti_heroes",
+        "cost": 30
+      },
+      {
+        "id": "star_lance",
+        "selectionId": "magic_item_star_lance",
+        "cost": 30
+      },
+      {
+        "id": "reaver_bow",
+        "selectionId": "magic_item_reaver_bow",
+        "cost": 25
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15
+      },
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5
+      },
+      {
+        "id": "talisman_of_preservation",
+        "selectionId": "magic_item_talisman_of_preservation",
+        "cost": 45
+      },
+      {
+        "id": "obsidian_lodestone",
+        "selectionId": "magic_item_obsidian_lodestone",
+        "cost": 45
+      },
+      {
+        "id": "talisman_of_endurance",
+        "selectionId": "magic_item_talisman_of_endurance",
+        "cost": 30
+      },
+      {
+        "id": "obsidian_amulet",
+        "selectionId": "magic_item_obsidian_amulet",
+        "cost": 30
+      },
+      {
+        "id": "dawnstone",
+        "selectionId": "magic_item_dawnstone",
+        "cost": 25
+      },
+      {
+        "id": "talisman_of_protection",
+        "selectionId": "magic_item_talisman_of_protection",
+        "cost": 15
+      },
+      {
+        "id": "obsidian_trinket",
+        "selectionId": "magic_item_obsidian_trinket",
+        "cost": 15
+      },
+      {
+        "id": "opal_amulet",
+        "selectionId": "magic_item_opal_amulet",
+        "cost": 15
+      },
+      {
+        "id": "seed_of_rebirth",
+        "selectionId": "magic_item_seed_of_rebirth",
+        "cost": 10
+      },
+      {
+        "id": "golden_crown_of_atrazar",
+        "selectionId": "magic_item_golden_crown_of_atrazar",
+        "cost": 10
+      },
+      {
+        "id": "dragonbane_gem",
+        "selectionId": "magic_item_dragonbane_gem",
+        "cost": 5
+      },
+      {
+        "id": "luckstone",
+        "selectionId": "magic_item_luckstone",
+        "cost": 5
+      },
+      {
+        "id": "pigeon_plucker_pendant",
+        "selectionId": "magic_item_pigeon_plucker_pendant",
+        "cost": 5
+      },
+      {
+        "id": "fozzriks_folding_fortress",
+        "selectionId": "magic_item_fozzriks_folding_fortress",
+        "cost": 100
+      },
+      {
+        "id": "arabyan_carpet",
+        "selectionId": "magic_item_arabyan_carpet",
+        "cost": 50
+      },
+      {
+        "id": "moranions_wayshard",
+        "selectionId": "magic_item_moranions_wayshard",
+        "cost": 50
+      },
+      {
+        "id": "crown_of_command",
+        "selectionId": "magic_item_crown_of_command",
+        "cost": 35
+      },
+      {
+        "id": "healing_potion",
+        "selectionId": "magic_item_healing_potion",
+        "cost": 35
+      },
+      {
+        "id": "featherfoe_torc",
+        "selectionId": "magic_item_featherfoe_torc",
+        "cost": 35
+      },
+      {
+        "id": "ruby_ring_of_ruin",
+        "selectionId": "magic_item_ruby_ring_of_ruin",
+        "cost": 25
+      },
+      {
+        "id": "terrifying_mask_of_eee",
+        "selectionId": "magic_item_terrifying_mask_of_eee",
+        "cost": 25
+      },
+      {
+        "id": "khaines_ring_of_fury",
+        "selectionId": "magic_item_khaines_ring_of_fury",
+        "cost": 25
+      },
+      {
+        "id": "gem_of_sunfire",
+        "selectionId": "magic_item_gem_of_sunfire",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_strength",
+        "selectionId": "magic_item_potion_of_strength",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_toughness",
+        "selectionId": "magic_item_potion_of_toughness",
+        "cost": 20
+      },
+      {
+        "id": "the_other_tricksters_shard",
+        "selectionId": "magic_item_the_other_tricksters_shard",
+        "cost": 15
+      },
+      {
+        "id": "cloak_of_beards",
+        "selectionId": "magic_item_cloak_of_beards",
+        "cost": 10
+      },
+      {
+        "id": "ironcurse_icon",
+        "selectionId": "magic_item_ironcurse_icon",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_speed",
+        "selectionId": "magic_item_potion_of_speed",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_foolhardiness",
+        "selectionId": "magic_item_potion_of_foolhardiness",
+        "cost": 5
+      },
+      {
+        "id": "book_of_ashur",
+        "selectionId": "magic_item_book_of_ashur",
+        "cost": 70
+      },
+      {
+        "id": "book_of_hoeth",
+        "selectionId": "magic_item_book_of_hoeth",
+        "cost": 55
+      },
+      {
+        "id": "feedback_scroll",
+        "selectionId": "magic_item_feedback_scroll",
+        "cost": 50
+      },
+      {
+        "id": "scroll_of_leeching",
+        "selectionId": "magic_item_scroll_of_leeching",
+        "cost": 50
+      },
+      {
+        "id": "sivejirs_hex_scroll",
+        "selectionId": "magic_item_sivejirs_hex_scroll",
+        "cost": 50
+      },
+      {
+        "id": "staff_of_sorcery",
+        "selectionId": "magic_item_staff_of_sorcery",
+        "cost": 35
+      },
+      {
+        "id": "power_scroll",
+        "selectionId": "magic_item_power_scroll",
+        "cost": 35
+      },
+      {
+        "id": "wand_of_jet",
+        "selectionId": "magic_item_wand_of_jet",
+        "cost": 35
+      },
+      {
+        "id": "forbidden_rod",
+        "selectionId": "magic_item_forbidden_rod",
+        "cost": 35
+      },
+      {
+        "id": "tricksters_shard",
+        "selectionId": "magic_item_tricksters_shard",
+        "cost": 25
+      },
+      {
+        "id": "earthing_rod",
+        "selectionId": "magic_item_earthing_rod",
+        "cost": 25
+      },
+      {
+        "id": "dispel_scroll",
+        "selectionId": "magic_item_dispel_scroll",
+        "cost": 25
+      },
+      {
+        "id": "power_stone",
+        "selectionId": "magic_item_power_stone",
+        "cost": 20
+      },
+      {
+        "id": "sceptre_of_stability",
+        "selectionId": "magic_item_sceptre_of_stability",
+        "cost": 15
+      },
+      {
+        "id": "channelling_staff",
+        "selectionId": "magic_item_channelling_staff",
+        "cost": 15
+      },
+      {
+        "id": "scroll_of_shielding",
+        "selectionId": "magic_item_scroll_of_shielding",
+        "cost": 15
+      }
+    ]
+  },
+  {
+    "id": "high_elves_mage_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "elven_steed",
+        "selectionId": "mount_high_elves_elven_steed",
+        "cost": 10
+      },
+      {
+        "id": "ithilmar_barded_elven_steed",
+        "selectionId": "mount_high_elves_ithilmar_barded_elven_steed",
+        "cost": 15
+      },
+      {
+        "id": "tiranoc_chariot",
+        "selectionId": "mount_high_elves_tiranoc_chariot",
+        "cost": 70
+      }
+    ]
+  },
+  {
+    "id": "high_elves_archmage_wizard_level",
+    "name": "Wizard Level",
+    "minSelections": 1,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "level_3",
+        "selectionId": "wizard_level_3",
+        "cost": 0,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 1
+      },
+      {
+        "id": "level_4",
+        "selectionId": "wizard_level_4",
+        "cost": 35,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_archmage_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "elven_steed",
+        "selectionId": "mount_high_elves_elven_steed",
+        "cost": 20
+      },
+      {
+        "id": "ithilmar_barded_elven_steed",
+        "selectionId": "mount_high_elves_ithilmar_barded_elven_steed",
+        "cost": 27
+      },
+      {
+        "id": "great_eagle",
+        "selectionId": "mount_high_elves_great_eagle",
+        "cost": 50
+      },
+      {
+        "id": "tiranoc_chariot",
+        "selectionId": "mount_high_elves_tiranoc_chariot",
+        "cost": 70
+      },
+      {
+        "id": "sun_dragon",
+        "selectionId": "mount_high_elves_sun_dragon",
+        "cost": 235
+      },
+      {
+        "id": "moon_dragon",
+        "selectionId": "mount_high_elves_moon_dragon",
+        "cost": 300
+      },
+      {
+        "id": "star_dragon",
+        "selectionId": "mount_high_elves_star_dragon",
+        "cost": 390
+      }
+    ]
+  },
+  {
+    "id": "high_elves_anointed_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "flamespyre_phoenix",
+        "selectionId": "mount_high_elves_flamespyre_phoenix",
+        "cost": 225
+      },
+      {
+        "id": "frostheart_phoenix",
+        "selectionId": "mount_high_elves_frostheart_phoenix",
+        "cost": 240
+      }
+    ]
+  },
+  {
+    "id": "high_elves_armoured_wizard_magic_items_100",
+    "name": "Magic Items",
+    "minSelections": 0,
+    "maxPoints": 100,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 1,
+      "magic_standard": 0
+    },
+    "options": [
+      {"id": "blade_of_leaping_gold", "selectionId": "magic_item_blade_of_leaping_gold", "cost": 70},
+      {"id": "giant_blade", "selectionId": "magic_item_giant_blade", "cost": 60},
+      {"id": "sword_of_bloodshed", "selectionId": "magic_item_sword_of_bloodshed", "cost": 60},
+      {"id": "obsidian_blade", "selectionId": "magic_item_obsidian_blade", "cost": 50},
+      {"id": "ogre_blade", "selectionId": "magic_item_ogre_blade", "cost": 40},
+      {"id": "sword_of_strife", "selectionId": "magic_item_sword_of_strife", "cost": 40},
+      {"id": "fencers_blades", "selectionId": "magic_item_fencers_blades", "cost": 35},
+      {"id": "sword_of_anti_heroes", "selectionId": "magic_item_sword_of_anti_heroes", "cost": 30},
+      {"id": "star_lance", "selectionId": "magic_item_star_lance", "cost": 30},
+      {"id": "reaver_bow", "selectionId": "magic_item_reaver_bow", "cost": 25},
+      {"id": "spellthieving_sword", "selectionId": "magic_item_spellthieving_sword", "cost": 25},
+      {"id": "sword_of_swift_slaying", "selectionId": "magic_item_sword_of_swift_slaying", "cost": 25},
+      {"id": "sword_of_battle", "selectionId": "magic_item_sword_of_battle", "cost": 20},
+      {"id": "sword_of_might", "selectionId": "magic_item_sword_of_might", "cost": 20},
+      {"id": "berserker_sword", "selectionId": "magic_item_berserker_sword", "cost": 20},
+      {"id": "gold_sigil_sword", "selectionId": "magic_item_gold_sigil_sword", "cost": 15},
+      {"id": "sword_of_striking", "selectionId": "magic_item_sword_of_striking", "cost": 15},
+      {"id": "biting_blade", "selectionId": "magic_item_biting_blade", "cost": 10},
+      {"id": "relic_sword", "selectionId": "magic_item_relic_sword", "cost": 10},
+      {"id": "shrieking_blade", "selectionId": "magic_item_shrieking_blade", "cost": 10},
+      {"id": "tormentor_sword", "selectionId": "magic_item_tormentor_sword", "cost": 5},
+      {"id": "warrior_bane", "selectionId": "magic_item_warrior_bane", "cost": 5},
+
+      {"id": "armour_of_destiny", "selectionId": "magic_item_armour_of_destiny", "cost": 50},
+      {"id": "tricksters_helm", "selectionId": "magic_item_tricksters_helm", "cost": 50},
+      {"id": "armour_of_caledor", "selectionId": "magic_item_armour_of_caledor", "cost": 50},
+      {"id": "armour_of_silvered_steel", "selectionId": "magic_item_armour_of_silvered_steel", "cost": 45},
+      {"id": "armour_of_fortune", "selectionId": "magic_item_armour_of_fortune", "cost": 35},
+      {"id": "helm_of_discord", "selectionId": "magic_item_helm_of_discord", "cost": 30},
+      {"id": "glittering_scales", "selectionId": "magic_item_glittering_scales", "cost": 25},
+      {"id": "shield_of_ptolos", "selectionId": "magic_item_shield_of_ptolos", "cost": 25},
+      {"id": "shadow_armour", "selectionId": "magic_item_shadow_armour", "cost": 25},
+      {"id": "spellshield", "selectionId": "magic_item_spellshield", "cost": 20},
+      {"id": "gamblers_armour", "selectionId": "magic_item_gamblers_armour", "cost": 20},
+      {"id": "shield_of_the_merwyrm", "selectionId": "magic_item_shield_of_the_merwyrm", "cost": 15},
+      {"id": "dragonhelm", "selectionId": "magic_item_dragonhelm", "cost": 10},
+      {"id": "enchanted_shield", "selectionId": "magic_item_enchanted_shield", "cost": 5},
+      {"id": "charmed_shield", "selectionId": "magic_item_charmed_shield", "cost": 5},
+
+      {"id": "talisman_of_preservation", "selectionId": "magic_item_talisman_of_preservation", "cost": 45},
+      {"id": "obsidian_lodestone", "selectionId": "magic_item_obsidian_lodestone", "cost": 45},
+      {"id": "talisman_of_endurance", "selectionId": "magic_item_talisman_of_endurance", "cost": 30},
+      {"id": "obsidian_amulet", "selectionId": "magic_item_obsidian_amulet", "cost": 30},
+      {"id": "dawnstone", "selectionId": "magic_item_dawnstone", "cost": 25},
+      {"id": "talisman_of_protection", "selectionId": "magic_item_talisman_of_protection", "cost": 15},
+      {"id": "obsidian_trinket", "selectionId": "magic_item_obsidian_trinket", "cost": 15},
+      {"id": "opal_amulet", "selectionId": "magic_item_opal_amulet", "cost": 15},
+      {"id": "seed_of_rebirth", "selectionId": "magic_item_seed_of_rebirth", "cost": 10},
+      {"id": "golden_crown_of_atrazar", "selectionId": "magic_item_golden_crown_of_atrazar", "cost": 10},
+      {"id": "dragonbane_gem", "selectionId": "magic_item_dragonbane_gem", "cost": 5},
+      {"id": "luckstone", "selectionId": "magic_item_luckstone", "cost": 5},
+      {"id": "pigeon_plucker_pendant", "selectionId": "magic_item_pigeon_plucker_pendant", "cost": 5},
+
+      {"id": "fozzriks_folding_fortress", "selectionId": "magic_item_fozzriks_folding_fortress", "cost": 100},
+      {"id": "arabyan_carpet", "selectionId": "magic_item_arabyan_carpet", "cost": 50},
+      {"id": "moranions_wayshard", "selectionId": "magic_item_moranions_wayshard", "cost": 50},
+      {"id": "crown_of_command", "selectionId": "magic_item_crown_of_command", "cost": 35},
+      {"id": "healing_potion", "selectionId": "magic_item_healing_potion", "cost": 35},
+      {"id": "featherfoe_torc", "selectionId": "magic_item_featherfoe_torc", "cost": 35},
+      {"id": "ruby_ring_of_ruin", "selectionId": "magic_item_ruby_ring_of_ruin", "cost": 25},
+      {"id": "terrifying_mask_of_eee", "selectionId": "magic_item_terrifying_mask_of_eee", "cost": 25},
+      {"id": "khaines_ring_of_fury", "selectionId": "magic_item_khaines_ring_of_fury", "cost": 25},
+      {"id": "gem_of_sunfire", "selectionId": "magic_item_gem_of_sunfire", "cost": 20},
+      {"id": "potion_of_strength", "selectionId": "magic_item_potion_of_strength", "cost": 20},
+      {"id": "potion_of_toughness", "selectionId": "magic_item_potion_of_toughness", "cost": 20},
+      {"id": "the_other_tricksters_shard", "selectionId": "magic_item_the_other_tricksters_shard", "cost": 15},
+      {"id": "cloak_of_beards", "selectionId": "magic_item_cloak_of_beards", "cost": 10},
+      {"id": "ironcurse_icon", "selectionId": "magic_item_ironcurse_icon", "cost": 5},
+      {"id": "potion_of_speed", "selectionId": "magic_item_potion_of_speed", "cost": 5},
+      {"id": "potion_of_foolhardiness", "selectionId": "magic_item_potion_of_foolhardiness", "cost": 5},
+
+      {"id": "book_of_ashur", "selectionId": "magic_item_book_of_ashur", "cost": 70},
+      {"id": "book_of_hoeth", "selectionId": "magic_item_book_of_hoeth", "cost": 55},
+      {"id": "feedback_scroll", "selectionId": "magic_item_feedback_scroll", "cost": 50},
+      {"id": "scroll_of_leeching", "selectionId": "magic_item_scroll_of_leeching", "cost": 50},
+      {"id": "sivejirs_hex_scroll", "selectionId": "magic_item_sivejirs_hex_scroll", "cost": 50},
+      {
+        "id": "staff_of_sorcery",
+        "selectionId": "magic_item_staff_of_sorcery",
+        "cost": 35
+      },
+      {"id": "power_scroll", "selectionId": "magic_item_power_scroll", "cost": 35},
+      {"id": "wand_of_jet", "selectionId": "magic_item_wand_of_jet", "cost": 35},
+      {"id": "forbidden_rod", "selectionId": "magic_item_forbidden_rod", "cost": 35},
+      {"id": "tricksters_shard", "selectionId": "magic_item_tricksters_shard", "cost": 25},
+      {"id": "earthing_rod", "selectionId": "magic_item_earthing_rod", "cost": 25},
+      {"id": "dispel_scroll", "selectionId": "magic_item_dispel_scroll", "cost": 25},
+      {"id": "power_stone", "selectionId": "magic_item_power_stone", "cost": 20},
+      {"id": "sceptre_of_stability", "selectionId": "magic_item_sceptre_of_stability", "cost": 15},
+      {"id": "channelling_staff", "selectionId": "magic_item_channelling_staff", "cost": 15},
+      {"id": "scroll_of_shielding", "selectionId": "magic_item_scroll_of_shielding", "cost": 15}
+    ]
+  },
+  {
+    "id": "high_elves_armoured_wizard_magic_items_50",
+    "name": "Magic Items",
+    "minSelections": 0,
+    "maxPoints": 50,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 1,
+      "magic_standard": 0
+    },
+    "options": [
+      {"id": "obsidian_blade", "selectionId": "magic_item_obsidian_blade", "cost": 50},
+      {"id": "ogre_blade", "selectionId": "magic_item_ogre_blade", "cost": 40},
+      {"id": "sword_of_strife", "selectionId": "magic_item_sword_of_strife", "cost": 40},
+      {"id": "fencers_blades", "selectionId": "magic_item_fencers_blades", "cost": 35},
+      {"id": "sword_of_anti_heroes", "selectionId": "magic_item_sword_of_anti_heroes", "cost": 30},
+      {"id": "star_lance", "selectionId": "magic_item_star_lance", "cost": 30},
+      {"id": "reaver_bow", "selectionId": "magic_item_reaver_bow", "cost": 25},
+      {"id": "spellthieving_sword", "selectionId": "magic_item_spellthieving_sword", "cost": 25},
+      {"id": "sword_of_swift_slaying", "selectionId": "magic_item_sword_of_swift_slaying", "cost": 25},
+      {"id": "sword_of_battle", "selectionId": "magic_item_sword_of_battle", "cost": 20},
+      {"id": "sword_of_might", "selectionId": "magic_item_sword_of_might", "cost": 20},
+      {"id": "berserker_sword", "selectionId": "magic_item_berserker_sword", "cost": 20},
+      {"id": "gold_sigil_sword", "selectionId": "magic_item_gold_sigil_sword", "cost": 15},
+      {"id": "sword_of_striking", "selectionId": "magic_item_sword_of_striking", "cost": 15},
+      {"id": "biting_blade", "selectionId": "magic_item_biting_blade", "cost": 10},
+      {"id": "relic_sword", "selectionId": "magic_item_relic_sword", "cost": 10},
+      {"id": "shrieking_blade", "selectionId": "magic_item_shrieking_blade", "cost": 10},
+      {"id": "tormentor_sword", "selectionId": "magic_item_tormentor_sword", "cost": 5},
+      {"id": "warrior_bane", "selectionId": "magic_item_warrior_bane", "cost": 5},
+
+      {"id": "armour_of_destiny", "selectionId": "magic_item_armour_of_destiny", "cost": 50},
+      {"id": "tricksters_helm", "selectionId": "magic_item_tricksters_helm", "cost": 50},
+      {"id": "armour_of_caledor", "selectionId": "magic_item_armour_of_caledor", "cost": 50},
+      {"id": "armour_of_silvered_steel", "selectionId": "magic_item_armour_of_silvered_steel", "cost": 45},
+      {"id": "armour_of_fortune", "selectionId": "magic_item_armour_of_fortune", "cost": 35},
+      {"id": "helm_of_discord", "selectionId": "magic_item_helm_of_discord", "cost": 30},
+      {"id": "glittering_scales", "selectionId": "magic_item_glittering_scales", "cost": 25},
+      {"id": "shield_of_ptolos", "selectionId": "magic_item_shield_of_ptolos", "cost": 25},
+      {"id": "shadow_armour", "selectionId": "magic_item_shadow_armour", "cost": 25},
+      {"id": "spellshield", "selectionId": "magic_item_spellshield", "cost": 20},
+      {"id": "gamblers_armour", "selectionId": "magic_item_gamblers_armour", "cost": 20},
+      {"id": "shield_of_the_merwyrm", "selectionId": "magic_item_shield_of_the_merwyrm", "cost": 15},
+      {"id": "dragonhelm", "selectionId": "magic_item_dragonhelm", "cost": 10},
+      {"id": "enchanted_shield", "selectionId": "magic_item_enchanted_shield", "cost": 5},
+      {"id": "charmed_shield", "selectionId": "magic_item_charmed_shield", "cost": 5},
+
+      {"id": "talisman_of_preservation", "selectionId": "magic_item_talisman_of_preservation", "cost": 45},
+      {"id": "obsidian_lodestone", "selectionId": "magic_item_obsidian_lodestone", "cost": 45},
+      {"id": "talisman_of_endurance", "selectionId": "magic_item_talisman_of_endurance", "cost": 30},
+      {"id": "obsidian_amulet", "selectionId": "magic_item_obsidian_amulet", "cost": 30},
+      {"id": "dawnstone", "selectionId": "magic_item_dawnstone", "cost": 25},
+      {"id": "talisman_of_protection", "selectionId": "magic_item_talisman_of_protection", "cost": 15},
+      {"id": "obsidian_trinket", "selectionId": "magic_item_obsidian_trinket", "cost": 15},
+      {"id": "opal_amulet", "selectionId": "magic_item_opal_amulet", "cost": 15},
+      {"id": "seed_of_rebirth", "selectionId": "magic_item_seed_of_rebirth", "cost": 10},
+      {"id": "golden_crown_of_atrazar", "selectionId": "magic_item_golden_crown_of_atrazar", "cost": 10},
+      {"id": "dragonbane_gem", "selectionId": "magic_item_dragonbane_gem", "cost": 5},
+      {"id": "luckstone", "selectionId": "magic_item_luckstone", "cost": 5},
+      {"id": "pigeon_plucker_pendant", "selectionId": "magic_item_pigeon_plucker_pendant", "cost": 5},
+
+      {"id": "arabyan_carpet", "selectionId": "magic_item_arabyan_carpet", "cost": 50},
+      {"id": "moranions_wayshard", "selectionId": "magic_item_moranions_wayshard", "cost": 50},
+      {"id": "crown_of_command", "selectionId": "magic_item_crown_of_command", "cost": 35},
+      {"id": "healing_potion", "selectionId": "magic_item_healing_potion", "cost": 35},
+      {"id": "featherfoe_torc", "selectionId": "magic_item_featherfoe_torc", "cost": 35},
+      {"id": "ruby_ring_of_ruin", "selectionId": "magic_item_ruby_ring_of_ruin", "cost": 25},
+      {"id": "terrifying_mask_of_eee", "selectionId": "magic_item_terrifying_mask_of_eee", "cost": 25},
+      {"id": "khaines_ring_of_fury", "selectionId": "magic_item_khaines_ring_of_fury", "cost": 25},
+      {"id": "gem_of_sunfire", "selectionId": "magic_item_gem_of_sunfire", "cost": 20},
+      {"id": "potion_of_strength", "selectionId": "magic_item_potion_of_strength", "cost": 20},
+      {"id": "potion_of_toughness", "selectionId": "magic_item_potion_of_toughness", "cost": 20},
+      {"id": "the_other_tricksters_shard", "selectionId": "magic_item_the_other_tricksters_shard", "cost": 15},
+      {"id": "cloak_of_beards", "selectionId": "magic_item_cloak_of_beards", "cost": 10},
+      {"id": "ironcurse_icon", "selectionId": "magic_item_ironcurse_icon", "cost": 5},
+      {"id": "potion_of_speed", "selectionId": "magic_item_potion_of_speed", "cost": 5},
+      {"id": "potion_of_foolhardiness", "selectionId": "magic_item_potion_of_foolhardiness", "cost": 5},
+
+      {"id": "feedback_scroll", "selectionId": "magic_item_feedback_scroll", "cost": 50},
+      {"id": "scroll_of_leeching", "selectionId": "magic_item_scroll_of_leeching", "cost": 50},
+      {"id": "sivejirs_hex_scroll", "selectionId": "magic_item_sivejirs_hex_scroll", "cost": 50},
+      {
+        "id": "staff_of_sorcery",
+        "selectionId": "magic_item_staff_of_sorcery",
+        "cost": 35
+      },
+      {"id": "power_scroll", "selectionId": "magic_item_power_scroll", "cost": 35},
+      {"id": "wand_of_jet", "selectionId": "magic_item_wand_of_jet", "cost": 35},
+      {"id": "forbidden_rod", "selectionId": "magic_item_forbidden_rod", "cost": 35},
+      {"id": "tricksters_shard", "selectionId": "magic_item_tricksters_shard", "cost": 25},
+      {"id": "earthing_rod", "selectionId": "magic_item_earthing_rod", "cost": 25},
+      {"id": "dispel_scroll", "selectionId": "magic_item_dispel_scroll", "cost": 25},
+      {"id": "power_stone", "selectionId": "magic_item_power_stone", "cost": 20},
+      {"id": "sceptre_of_stability", "selectionId": "magic_item_sceptre_of_stability", "cost": 15},
+      {"id": "channelling_staff", "selectionId": "magic_item_channelling_staff", "cost": 15},
+      {"id": "scroll_of_shielding", "selectionId": "magic_item_scroll_of_shielding", "cost": 15}
+    ]
+  },
+  {
+    "id": "high_elves_sea_helm_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "skycutter",
+        "selectionId": "mount_high_elves_skycutter",
+        "cost": 95
+      }
+    ]
+  },
+  {
+    "id": "high_elves_sea_helm_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "bow",
+        "selectionId": "equipment_bow",
+        "cost": 4
+      }
+    ]
+  },
+  {
+    "id": "high_elves_teclis_magic_lore",
+    "name": "Magic Lore",
+    "minSelections": 1,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "high_magic",
+        "selectionId": "magic_lore_high_magic",
+        "cost": 0
+      },
+      {
+        "id": "battle_magic",
+        "selectionId": "magic_lore_teclis_battle_magic",
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_alarielle_magic_lore",
+    "name": "Magic Lores",
+    "minSelections": 1,
+    "maxSelections": 3,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "high_magic",
+        "selectionId": "magic_lore_high_magic",
+        "cost": 0,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "light",
+        "selectionId": "magic_lore_light",
+        "cost": 0,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "life",
+        "selectionId": "magic_lore_life",
+        "cost": 0,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_battle_magic_lore",
+    "name": "Magic Lore",
+    "minSelections": 1,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "fire",
+        "selectionId": "magic_lore_fire",
+        "cost": 0
+      },
+      {
+        "id": "beasts",
+        "selectionId": "magic_lore_beasts",
+        "cost": 0
+      },
+      {
+        "id": "metal",
+        "selectionId": "magic_lore_metal",
+        "cost": 0
+      },
+      {
+        "id": "light",
+        "selectionId": "magic_lore_light",
+        "cost": 0
+      },
+      {
+        "id": "life",
+        "selectionId": "magic_lore_life",
+        "cost": 0
+      },
+      {
+        "id": "heavens",
+        "selectionId": "magic_lore_heavens",
+        "cost": 0
+      },
+      {
+        "id": "shadow",
+        "selectionId": "magic_lore_shadow",
+        "cost": 0
+      },
+      {
+        "id": "death",
+        "selectionId": "magic_lore_death",
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_eltharion_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "stormwing",
+        "selectionId": "mount_high_elves_stormwing",
+        "cost": 195,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_caradryan_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "ashtari",
+        "selectionId": "mount_high_elves_ashtari",
+        "cost": 250,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_korhil_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "lion_chariot",
+        "selectionId": "mount_high_elves_lion_chariot",
+        "cost": 125,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_handmaiden_heirloom_items",
+    "name": "Heirloom Magic Items",
+    "description": "The Handmaiden may carry the Horn of Isha if Alarielle is included in the army, but cannot carry any other magic items if she does so.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true,
+      "incompatibleSelectionSubcategories": [
+        "magic_weapon",
+        "magic_armour",
+        "talisman",
+        "arcane_item",
+        "magic_standard"
+      ]
+    },
+    "options": [
+      {
+        "id": "horn_of_isha",
+        "selectionId": "magic_item_horn_of_isha",
+        "cost": 50,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "high_elves_handmaiden_magic_items_50",
+    "name": "Magic Items",
+    "minSelections": 0,
+    "maxPoints": 50,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true,
+      "incompatibleSelectionIds": [
+        "magic_item_horn_of_isha"
+      ]
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "obsidian_blade",
+        "selectionId": "magic_item_obsidian_blade",
+        "cost": 50
+      },
+      {
+        "id": "ogre_blade",
+        "selectionId": "magic_item_ogre_blade",
+        "cost": 40
+      },
+      {
+        "id": "sword_of_strife",
+        "selectionId": "magic_item_sword_of_strife",
+        "cost": 40
+      },
+      {
+        "id": "fencers_blades",
+        "selectionId": "magic_item_fencers_blades",
+        "cost": 35
+      },
+      {
+        "id": "sword_of_anti_heroes",
+        "selectionId": "magic_item_sword_of_anti_heroes",
+        "cost": 30
+      },
+      {
+        "id": "star_lance",
+        "selectionId": "magic_item_star_lance",
+        "cost": 30
+      },
+      {
+        "id": "reaver_bow",
+        "selectionId": "magic_item_reaver_bow",
+        "cost": 25
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15
+      },
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5
+      },
+      {
+        "id": "armour_of_destiny",
+        "selectionId": "magic_item_armour_of_destiny",
+        "cost": 50
+      },
+      {
+        "id": "tricksters_helm",
+        "selectionId": "magic_item_tricksters_helm",
+        "cost": 50
+      },
+      {
+        "id": "armour_of_caledor",
+        "selectionId": "magic_item_armour_of_caledor",
+        "cost": 50
+      },
+      {
+        "id": "armour_of_silvered_steel",
+        "selectionId": "magic_item_armour_of_silvered_steel",
+        "cost": 45
+      },
+      {
+        "id": "armour_of_fortune",
+        "selectionId": "magic_item_armour_of_fortune",
+        "cost": 35
+      },
+      {
+        "id": "helm_of_discord",
+        "selectionId": "magic_item_helm_of_discord",
+        "cost": 30
+      },
+      {
+        "id": "glittering_scales",
+        "selectionId": "magic_item_glittering_scales",
+        "cost": 25
+      },
+      {
+        "id": "shield_of_ptolos",
+        "selectionId": "magic_item_shield_of_ptolos",
+        "cost": 25
+      },
+      {
+        "id": "shadow_armour",
+        "selectionId": "magic_item_shadow_armour",
+        "cost": 25
+      },
+      {
+        "id": "spellshield",
+        "selectionId": "magic_item_spellshield",
+        "cost": 20
+      },
+      {
+        "id": "gamblers_armour",
+        "selectionId": "magic_item_gamblers_armour",
+        "cost": 20
+      },
+      {
+        "id": "shield_of_the_merwyrm",
+        "selectionId": "magic_item_shield_of_the_merwyrm",
+        "cost": 15
+      },
+      {
+        "id": "dragonhelm",
+        "selectionId": "magic_item_dragonhelm",
+        "cost": 10
+      },
+      {
+        "id": "enchanted_shield",
+        "selectionId": "magic_item_enchanted_shield",
+        "cost": 5
+      },
+      {
+        "id": "charmed_shield",
+        "selectionId": "magic_item_charmed_shield",
+        "cost": 5
+      },
+      {
+        "id": "talisman_of_preservation",
+        "selectionId": "magic_item_talisman_of_preservation",
+        "cost": 45
+      },
+      {
+        "id": "obsidian_lodestone",
+        "selectionId": "magic_item_obsidian_lodestone",
+        "cost": 45
+      },
+      {
+        "id": "talisman_of_endurance",
+        "selectionId": "magic_item_talisman_of_endurance",
+        "cost": 30
+      },
+      {
+        "id": "obsidian_amulet",
+        "selectionId": "magic_item_obsidian_amulet",
+        "cost": 30
+      },
+      {
+        "id": "dawnstone",
+        "selectionId": "magic_item_dawnstone",
+        "cost": 25
+      },
+      {
+        "id": "talisman_of_protection",
+        "selectionId": "magic_item_talisman_of_protection",
+        "cost": 15
+      },
+      {
+        "id": "obsidian_trinket",
+        "selectionId": "magic_item_obsidian_trinket",
+        "cost": 15
+      },
+      {
+        "id": "opal_amulet",
+        "selectionId": "magic_item_opal_amulet",
+        "cost": 15
+      },
+      {
+        "id": "seed_of_rebirth",
+        "selectionId": "magic_item_seed_of_rebirth",
+        "cost": 10
+      },
+      {
+        "id": "golden_crown_of_atrazar",
+        "selectionId": "magic_item_golden_crown_of_atrazar",
+        "cost": 10
+      },
+      {
+        "id": "dragonbane_gem",
+        "selectionId": "magic_item_dragonbane_gem",
+        "cost": 5
+      },
+      {
+        "id": "luckstone",
+        "selectionId": "magic_item_luckstone",
+        "cost": 5
+      },
+      {
+        "id": "pigeon_plucker_pendant",
+        "selectionId": "magic_item_pigeon_plucker_pendant",
+        "cost": 5
+      },
+      {
+        "id": "arabyan_carpet",
+        "selectionId": "magic_item_arabyan_carpet",
+        "cost": 50
+      },
+      {
+        "id": "moranions_wayshard",
+        "selectionId": "magic_item_moranions_wayshard",
+        "cost": 50
+      },
+      {
+        "id": "crown_of_command",
+        "selectionId": "magic_item_crown_of_command",
+        "cost": 35
+      },
+      {
+        "id": "healing_potion",
+        "selectionId": "magic_item_healing_potion",
+        "cost": 35
+      },
+      {
+        "id": "featherfoe_torc",
+        "selectionId": "magic_item_featherfoe_torc",
+        "cost": 35
+      },
+      {
+        "id": "ruby_ring_of_ruin",
+        "selectionId": "magic_item_ruby_ring_of_ruin",
+        "cost": 25
+      },
+      {
+        "id": "terrifying_mask_of_eee",
+        "selectionId": "magic_item_terrifying_mask_of_eee",
+        "cost": 25
+      },
+      {
+        "id": "khaines_ring_of_fury",
+        "selectionId": "magic_item_khaines_ring_of_fury",
+        "cost": 25
+      },
+      {
+        "id": "gem_of_sunfire",
+        "selectionId": "magic_item_gem_of_sunfire",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_strength",
+        "selectionId": "magic_item_potion_of_strength",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_toughness",
+        "selectionId": "magic_item_potion_of_toughness",
+        "cost": 20
+      },
+      {
+        "id": "the_other_tricksters_shard",
+        "selectionId": "magic_item_the_other_tricksters_shard",
+        "cost": 15
+      },
+      {
+        "id": "cloak_of_beards",
+        "selectionId": "magic_item_cloak_of_beards",
+        "cost": 10
+      },
+      {
+        "id": "ironcurse_icon",
+        "selectionId": "magic_item_ironcurse_icon",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_speed",
+        "selectionId": "magic_item_potion_of_speed",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_foolhardiness",
+        "selectionId": "magic_item_potion_of_foolhardiness",
+        "cost": 5
+      }
+    ]
+  },
+  {
+    "id": "high_elves_dragon_mage_armour",
+    "name": "Armour",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "dragon_armour",
+        "selectionId": "equipment_dragon_armour",
+        "cost": 10,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "standard_8th_edition",
+    "name": "Standard 8th Edition",
+    "description": "Original 8th edition category allowances with ordinary and Grand Army duplication limits.",
+    "minNonCharacterUnits": 3,
+    "categoryLimits": {
+      "lord": {
+        "maxPercentage": 25
+      },
+      "hero": {
+        "maxPercentage": 25
+      },
+      "core": {
+        "minPercentage": 25
+      },
+      "special": {
+        "maxPercentage": 50
+      },
+      "rare": {
+        "maxPercentage": 25
+      }
+    },
+    "duplicateLimits": {
+      "special": 3,
+      "rare": 2
+    },
+    "grandArmyPointsThreshold": 3000,
+    "grandArmyDuplicateLimits": {
+      "special": 6,
+      "rare": 4
+    },
+    "roleLimits": {
+      "general": {
+        "minCount": 1,
+        "maxCount": 1
+      },
+      "battle_standard_bearer": {
+        "maxCount": 1
+      }
+    }
+  },
+  {
+    "id": "amended_8th_edition",
+    "name": "Amended 8th Edition",
+    "description": "Amended 8th edition category allowances using the official rulebook update version 1.9, with ordinary and Grand Army duplication limits.",
+    "minNonCharacterUnits": 3,
+    "categoryLimits": {
+      "lord": {
+        "maxPercentage": 50
+      },
+      "hero": {
+        "maxPercentage": 50
+      },
+      "core": {
+        "minPercentage": 25
+      },
+      "special": {
+        "maxPercentage": 50
+      },
+      "rare": {
+        "maxPercentage": 25
+      }
+    },
+    "duplicateLimits": {
+      "special": 3,
+      "rare": 2
+    },
+    "grandArmyPointsThreshold": 3000,
+    "grandArmyDuplicateLimits": {
+      "special": 6,
+      "rare": 4
+    },
+    "roleLimits": {
+      "general": {
+        "minCount": 1,
+        "maxCount": 1
+      },
+      "battle_standard_bearer": {
+        "maxCount": 1
+      }
+    }
+  }
+]

@@ -1,0 +1,3060 @@
+[
+  {
+    "id": "dark_elves_warrior_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "lordling",
+        "selectionId": "command_dark_elves_lordling",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_darkshards_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "guardmaster",
+        "selectionId": "command_dark_elves_guardmaster",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_dreadspears_magic_standard",
+    "name": "Magic Standard",
+    "description": "One Dreadspears unit per army may carry a magic standard worth up to 25 points.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "maxPoints": 25,
+    "maxUnitsPerArmy": 1,
+    "eligibility": {
+      "requiredRoles": [
+        "standard_bearer"
+      ]
+    },
+    "replaceOnSelection": true,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "options": [
+      {
+        "id": "banner_of_swiftness",
+        "selectionId": "magic_item_banner_of_swiftness",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "lichebone_pennant",
+        "selectionId": "magic_item_lichebone_pennant",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "standard_of_discipline",
+        "selectionId": "magic_item_standard_of_discipline",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_eternal_flame",
+        "selectionId": "magic_item_banner_of_eternal_flame",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "gleaming_pennant",
+        "selectionId": "magic_item_gleaming_pennant",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "scarecrow_banner",
+        "selectionId": "magic_item_scarecrow_banner",
+        "cost": 5,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_bleakswords_magic_standard",
+    "name": "Magic Standard",
+    "description": "One Bleakswords unit per army may carry a magic standard worth up to 25 points.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "maxPoints": 25,
+    "maxUnitsPerArmy": 1,
+    "eligibility": {
+      "requiredRoles": [
+        "standard_bearer"
+      ]
+    },
+    "replaceOnSelection": true,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "options": [
+      {
+        "id": "banner_of_swiftness",
+        "selectionId": "magic_item_banner_of_swiftness",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "lichebone_pennant",
+        "selectionId": "magic_item_lichebone_pennant",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "standard_of_discipline",
+        "selectionId": "magic_item_standard_of_discipline",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_eternal_flame",
+        "selectionId": "magic_item_banner_of_eternal_flame",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "gleaming_pennant",
+        "selectionId": "magic_item_gleaming_pennant",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "scarecrow_banner",
+        "selectionId": "magic_item_scarecrow_banner",
+        "cost": 5,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_darkshards_magic_standard",
+    "name": "Magic Standard",
+    "description": "One Darkshards unit per army may carry a magic standard worth up to 25 points.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "maxPoints": 25,
+    "maxUnitsPerArmy": 1,
+    "eligibility": {
+      "requiredRoles": [
+        "standard_bearer"
+      ]
+    },
+    "replaceOnSelection": true,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "options": [
+      {
+        "id": "banner_of_swiftness",
+        "selectionId": "magic_item_banner_of_swiftness",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "lichebone_pennant",
+        "selectionId": "magic_item_lichebone_pennant",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "standard_of_discipline",
+        "selectionId": "magic_item_standard_of_discipline",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_eternal_flame",
+        "selectionId": "magic_item_banner_of_eternal_flame",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "gleaming_pennant",
+        "selectionId": "magic_item_gleaming_pennant",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "scarecrow_banner",
+        "selectionId": "magic_item_scarecrow_banner",
+        "cost": 5,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_darkshards_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 1,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_black_ark_corsairs_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "reaver",
+        "selectionId": "command_dark_elves_black_ark_reaver",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_witch_elves_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "hag",
+        "selectionId": "command_dark_elves_hag",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_dark_riders_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "herald",
+        "selectionId": "command_dark_elves_herald",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_black_ark_corsairs_magic_standard",
+    "name": "Magic Standard",
+    "description": "One Black Ark Corsairs unit per army may carry a magic standard worth up to 25 points.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "maxPoints": 25,
+    "eligibility": {
+      "requiredRoles": [
+        "standard_bearer"
+      ]
+    },
+    "replaceOnSelection": true,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "options": [
+      {
+        "id": "gleaming_pennant",
+        "selectionId": "magic_item_gleaming_pennant",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "standard_of_discipline",
+        "selectionId": "magic_item_standard_of_discipline",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_swiftness",
+        "selectionId": "magic_item_banner_of_swiftness",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "lichebone_pennant",
+        "selectionId": "magic_item_lichebone_pennant",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_eternal_flame",
+        "selectionId": "magic_item_banner_of_eternal_flame",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "scarecrow_banner",
+        "selectionId": "magic_item_scarecrow_banner",
+        "cost": 5,
+        "costType": "fixed"
+      }
+    ],
+    "maxUnitsPerArmy": 1
+  },
+  {
+    "id": "dark_elves_witch_elves_magic_standard",
+    "name": "Magic Standard",
+    "description": "One Witch Elves unit per army may carry a magic standard worth up to 50 points.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "maxPoints": 50,
+    "eligibility": {
+      "requiredRoles": [
+        "standard_bearer"
+      ]
+    },
+    "replaceOnSelection": true,
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "options": [
+      {
+        "id": "gleaming_pennant",
+        "selectionId": "magic_item_gleaming_pennant",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "standard_of_discipline",
+        "selectionId": "magic_item_standard_of_discipline",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_swiftness",
+        "selectionId": "magic_item_banner_of_swiftness",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "razor_standard",
+        "selectionId": "magic_item_razor_standard",
+        "cost": 45,
+        "costType": "fixed"
+      },
+      {
+        "id": "rangers_standard",
+        "selectionId": "magic_item_rangers_standard",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "wailing_banner",
+        "selectionId": "magic_item_wailing_banner",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "war_banner",
+        "selectionId": "magic_item_war_banner",
+        "cost": 35,
+        "costType": "fixed"
+      },
+      {
+        "id": "lichebone_pennant",
+        "selectionId": "magic_item_lichebone_pennant",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "banner_of_eternal_flame",
+        "selectionId": "magic_item_banner_of_eternal_flame",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "scarecrow_banner",
+        "selectionId": "magic_item_scarecrow_banner",
+        "cost": 5,
+        "costType": "fixed"
+      }
+    ],
+    "maxUnitsPerArmy": 1
+  },
+  {
+    "id": "dark_elves_black_ark_corsairs_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "additional_hand_weapons",
+        "selectionId": "equipment_additional_hand_weapon",
+        "cost": 2,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "repeater_handbows",
+        "selectionId": "equipment_repeater_handbow",
+        "cost": 2,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_black_ark_reaver_equipment",
+    "name": "Reaver Equipment",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "eligibility": {
+      "requiredRoles": [
+        "champion"
+      ]
+    },
+    "options": [
+      {
+        "id": "brace_of_repeater_handbows",
+        "selectionId": "equipment_brace_of_repeater_handbows",
+        "cost": 4,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_dark_riders_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 1,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "repeater_crossbow",
+        "selectionId": "equipment_repeater_crossbow",
+        "cost": 3,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_black_guard_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "tower_master",
+        "selectionId": "command_dark_elves_tower_master",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_executioners_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "draich_master",
+        "selectionId": "command_dark_elves_draich_master",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_shades_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "bloodshade",
+        "selectionId": "command_dark_elves_bloodshade",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_shades_weapons",
+    "name": "Weapons",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "additional_hand_weapons",
+        "selectionId": "equipment_additional_hand_weapon",
+        "cost": 2,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "great_weapons",
+        "selectionId": "equipment_great_weapon",
+        "cost": 2,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_shades_armour",
+    "name": "Armour",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "options": [
+      {
+        "id": "light_armour",
+        "selectionId": "equipment_light_armour",
+        "cost": 1,
+        "costType": "perModel",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_cold_one_knights_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "dread_knight",
+        "selectionId": "command_dark_elves_dread_knight",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_war_hydra_upgrades",
+    "name": "Upgrades",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "fiery_breath",
+        "selectionId": "upgrade_dark_elves_hydra_fiery_breath",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "spit_fire",
+        "selectionId": "upgrade_dark_elves_hydra_spit_fire",
+        "cost": 20,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_sisters_of_slaughter_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "handmaiden_of_shards",
+        "selectionId": "command_dark_elves_handmaiden_of_shards",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "musician",
+        "selectionId": "command_musician",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "standard_bearer",
+        "selectionId": "command_standard_bearer",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_doomfire_warlocks_command",
+    "name": "Command",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "master_of_warlocks",
+        "selectionId": "command_dark_elves_master_of_warlocks",
+        "cost": 10,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_magic_items_100",
+    "name": "Magic Items",
+    "minSelections": 0,
+    "maxPoints": 100,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "hydra_blade",
+        "selectionId": "magic_item_hydra_blade",
+        "cost": 100
+      },
+      {
+        "id": "giant_blade",
+        "selectionId": "magic_item_giant_blade",
+        "cost": 60
+      },
+      {
+        "id": "sword_of_bloodshed",
+        "selectionId": "magic_item_sword_of_bloodshed",
+        "cost": 60
+      },
+      {
+        "id": "obsidian_blade",
+        "selectionId": "magic_item_obsidian_blade",
+        "cost": 50
+      },
+      {
+        "id": "chillblade",
+        "selectionId": "magic_item_chillblade",
+        "cost": 50
+      },
+      {
+        "id": "ogre_blade",
+        "selectionId": "magic_item_ogre_blade",
+        "cost": 40
+      },
+      {
+        "id": "sword_of_strife",
+        "selectionId": "magic_item_sword_of_strife",
+        "cost": 40
+      },
+      {
+        "id": "fencers_blades",
+        "selectionId": "magic_item_fencers_blades",
+        "cost": 35
+      },
+      {
+        "id": "sword_of_anti_heroes",
+        "selectionId": "magic_item_sword_of_anti_heroes",
+        "cost": 30
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15
+      },
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5
+      },
+      {
+        "id": "armour_of_destiny",
+        "selectionId": "magic_item_armour_of_destiny",
+        "cost": 50
+      },
+      {
+        "id": "tricksters_helm",
+        "selectionId": "magic_item_tricksters_helm",
+        "cost": 50
+      },
+      {
+        "id": "armour_of_silvered_steel",
+        "selectionId": "magic_item_armour_of_silvered_steel",
+        "cost": 45
+      },
+      {
+        "id": "armour_of_fortune",
+        "selectionId": "magic_item_armour_of_fortune",
+        "cost": 35
+      },
+      {
+        "id": "helm_of_discord",
+        "selectionId": "magic_item_helm_of_discord",
+        "cost": 30
+      },
+      {
+        "id": "glittering_scales",
+        "selectionId": "magic_item_glittering_scales",
+        "cost": 25
+      },
+      {
+        "id": "shield_of_ptolos",
+        "selectionId": "magic_item_shield_of_ptolos",
+        "cost": 25
+      },
+      {
+        "id": "spellshield",
+        "selectionId": "magic_item_spellshield",
+        "cost": 20
+      },
+      {
+        "id": "gamblers_armour",
+        "selectionId": "magic_item_gamblers_armour",
+        "cost": 20
+      },
+      {
+        "id": "dragonhelm",
+        "selectionId": "magic_item_dragonhelm",
+        "cost": 10
+      },
+      {
+        "id": "enchanted_shield",
+        "selectionId": "magic_item_enchanted_shield",
+        "cost": 5
+      },
+      {
+        "id": "charmed_shield",
+        "selectionId": "magic_item_charmed_shield",
+        "cost": 5
+      },
+      {
+        "id": "black_amulet",
+        "selectionId": "magic_item_black_amulet",
+        "cost": 60
+      },
+      {
+        "id": "ring_of_hotek",
+        "selectionId": "magic_item_ring_of_hotek",
+        "cost": 60
+      },
+      {
+        "id": "talisman_of_preservation",
+        "selectionId": "magic_item_talisman_of_preservation",
+        "cost": 45
+      },
+      {
+        "id": "obsidian_lodestone",
+        "selectionId": "magic_item_obsidian_lodestone",
+        "cost": 45
+      },
+      {
+        "id": "talisman_of_endurance",
+        "selectionId": "magic_item_talisman_of_endurance",
+        "cost": 30
+      },
+      {
+        "id": "obsidian_amulet",
+        "selectionId": "magic_item_obsidian_amulet",
+        "cost": 30
+      },
+      {
+        "id": "dawnstone",
+        "selectionId": "magic_item_dawnstone",
+        "cost": 25
+      },
+      {
+        "id": "talisman_of_protection",
+        "selectionId": "magic_item_talisman_of_protection",
+        "cost": 15
+      },
+      {
+        "id": "obsidian_trinket",
+        "selectionId": "magic_item_obsidian_trinket",
+        "cost": 15
+      },
+      {
+        "id": "opal_amulet",
+        "selectionId": "magic_item_opal_amulet",
+        "cost": 15
+      },
+      {
+        "id": "seed_of_rebirth",
+        "selectionId": "magic_item_seed_of_rebirth",
+        "cost": 10
+      },
+      {
+        "id": "dragonbane_gem",
+        "selectionId": "magic_item_dragonbane_gem",
+        "cost": 5
+      },
+      {
+        "id": "luckstone",
+        "selectionId": "magic_item_luckstone",
+        "cost": 5
+      },
+      {
+        "id": "pigeon_plucker_pendant",
+        "selectionId": "magic_item_pigeon_plucker_pendant",
+        "cost": 5
+      },
+      {
+        "id": "wizarding_hat",
+        "selectionId": "magic_item_wizarding_hat",
+        "cost": 100
+      },
+      {
+        "id": "fozzriks_folding_fortress",
+        "selectionId": "magic_item_fozzriks_folding_fortress",
+        "cost": 100
+      },
+      {
+        "id": "arabyan_carpet",
+        "selectionId": "magic_item_arabyan_carpet",
+        "cost": 50
+      },
+      {
+        "id": "black_dragon_egg",
+        "selectionId": "magic_item_black_dragon_egg",
+        "cost": 50
+      },
+      {
+        "id": "cloak_of_twilight",
+        "selectionId": "magic_item_cloak_of_twilight",
+        "cost": 50
+      },
+      {
+        "id": "crown_of_command",
+        "selectionId": "magic_item_crown_of_command",
+        "cost": 35
+      },
+      {
+        "id": "healing_potion",
+        "selectionId": "magic_item_healing_potion",
+        "cost": 35
+      },
+      {
+        "id": "featherfoe_torc",
+        "selectionId": "magic_item_featherfoe_torc",
+        "cost": 35
+      },
+      {
+        "id": "ruby_ring_of_ruin",
+        "selectionId": "magic_item_ruby_ring_of_ruin",
+        "cost": 25
+      },
+      {
+        "id": "terrifying_mask_of_eee",
+        "selectionId": "magic_item_terrifying_mask_of_eee",
+        "cost": 25
+      },
+      {
+        "id": "potion_of_strength",
+        "selectionId": "magic_item_potion_of_strength",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_toughness",
+        "selectionId": "magic_item_potion_of_toughness",
+        "cost": 20
+      },
+      {
+        "id": "the_other_tricksters_shard",
+        "selectionId": "magic_item_the_other_tricksters_shard",
+        "cost": 15
+      },
+      {
+        "id": "ironcurse_icon",
+        "selectionId": "magic_item_ironcurse_icon",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_speed",
+        "selectionId": "magic_item_potion_of_speed",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_foolhardiness",
+        "selectionId": "magic_item_potion_of_foolhardiness",
+        "cost": 5
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_magic_items_50",
+    "name": "Magic Items",
+    "minSelections": 0,
+    "maxPoints": 50,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 1,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "obsidian_blade",
+        "selectionId": "magic_item_obsidian_blade",
+        "cost": 50
+      },
+      {
+        "id": "chillblade",
+        "selectionId": "magic_item_chillblade",
+        "cost": 50
+      },
+      {
+        "id": "ogre_blade",
+        "selectionId": "magic_item_ogre_blade",
+        "cost": 40
+      },
+      {
+        "id": "sword_of_strife",
+        "selectionId": "magic_item_sword_of_strife",
+        "cost": 40
+      },
+      {
+        "id": "fencers_blades",
+        "selectionId": "magic_item_fencers_blades",
+        "cost": 35
+      },
+      {
+        "id": "sword_of_anti_heroes",
+        "selectionId": "magic_item_sword_of_anti_heroes",
+        "cost": 30
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15
+      },
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5
+      },
+      {
+        "id": "armour_of_destiny",
+        "selectionId": "magic_item_armour_of_destiny",
+        "cost": 50
+      },
+      {
+        "id": "tricksters_helm",
+        "selectionId": "magic_item_tricksters_helm",
+        "cost": 50
+      },
+      {
+        "id": "armour_of_silvered_steel",
+        "selectionId": "magic_item_armour_of_silvered_steel",
+        "cost": 45
+      },
+      {
+        "id": "armour_of_fortune",
+        "selectionId": "magic_item_armour_of_fortune",
+        "cost": 35
+      },
+      {
+        "id": "helm_of_discord",
+        "selectionId": "magic_item_helm_of_discord",
+        "cost": 30
+      },
+      {
+        "id": "glittering_scales",
+        "selectionId": "magic_item_glittering_scales",
+        "cost": 25
+      },
+      {
+        "id": "shield_of_ptolos",
+        "selectionId": "magic_item_shield_of_ptolos",
+        "cost": 25
+      },
+      {
+        "id": "spellshield",
+        "selectionId": "magic_item_spellshield",
+        "cost": 20
+      },
+      {
+        "id": "gamblers_armour",
+        "selectionId": "magic_item_gamblers_armour",
+        "cost": 20
+      },
+      {
+        "id": "dragonhelm",
+        "selectionId": "magic_item_dragonhelm",
+        "cost": 10
+      },
+      {
+        "id": "enchanted_shield",
+        "selectionId": "magic_item_enchanted_shield",
+        "cost": 5
+      },
+      {
+        "id": "charmed_shield",
+        "selectionId": "magic_item_charmed_shield",
+        "cost": 5
+      },
+      {
+        "id": "talisman_of_preservation",
+        "selectionId": "magic_item_talisman_of_preservation",
+        "cost": 45
+      },
+      {
+        "id": "obsidian_lodestone",
+        "selectionId": "magic_item_obsidian_lodestone",
+        "cost": 45
+      },
+      {
+        "id": "talisman_of_endurance",
+        "selectionId": "magic_item_talisman_of_endurance",
+        "cost": 30
+      },
+      {
+        "id": "obsidian_amulet",
+        "selectionId": "magic_item_obsidian_amulet",
+        "cost": 30
+      },
+      {
+        "id": "dawnstone",
+        "selectionId": "magic_item_dawnstone",
+        "cost": 25
+      },
+      {
+        "id": "talisman_of_protection",
+        "selectionId": "magic_item_talisman_of_protection",
+        "cost": 15
+      },
+      {
+        "id": "obsidian_trinket",
+        "selectionId": "magic_item_obsidian_trinket",
+        "cost": 15
+      },
+      {
+        "id": "opal_amulet",
+        "selectionId": "magic_item_opal_amulet",
+        "cost": 15
+      },
+      {
+        "id": "seed_of_rebirth",
+        "selectionId": "magic_item_seed_of_rebirth",
+        "cost": 10
+      },
+      {
+        "id": "dragonbane_gem",
+        "selectionId": "magic_item_dragonbane_gem",
+        "cost": 5
+      },
+      {
+        "id": "luckstone",
+        "selectionId": "magic_item_luckstone",
+        "cost": 5
+      },
+      {
+        "id": "pigeon_plucker_pendant",
+        "selectionId": "magic_item_pigeon_plucker_pendant",
+        "cost": 5
+      },
+      {
+        "id": "arabyan_carpet",
+        "selectionId": "magic_item_arabyan_carpet",
+        "cost": 50
+      },
+      {
+        "id": "black_dragon_egg",
+        "selectionId": "magic_item_black_dragon_egg",
+        "cost": 50
+      },
+      {
+        "id": "cloak_of_twilight",
+        "selectionId": "magic_item_cloak_of_twilight",
+        "cost": 50
+      },
+      {
+        "id": "crown_of_command",
+        "selectionId": "magic_item_crown_of_command",
+        "cost": 35
+      },
+      {
+        "id": "healing_potion",
+        "selectionId": "magic_item_healing_potion",
+        "cost": 35
+      },
+      {
+        "id": "featherfoe_torc",
+        "selectionId": "magic_item_featherfoe_torc",
+        "cost": 35
+      },
+      {
+        "id": "ruby_ring_of_ruin",
+        "selectionId": "magic_item_ruby_ring_of_ruin",
+        "cost": 25
+      },
+      {
+        "id": "terrifying_mask_of_eee",
+        "selectionId": "magic_item_terrifying_mask_of_eee",
+        "cost": 25
+      },
+      {
+        "id": "potion_of_strength",
+        "selectionId": "magic_item_potion_of_strength",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_toughness",
+        "selectionId": "magic_item_potion_of_toughness",
+        "cost": 20
+      },
+      {
+        "id": "the_other_tricksters_shard",
+        "selectionId": "magic_item_the_other_tricksters_shard",
+        "cost": 15
+      },
+      {
+        "id": "ironcurse_icon",
+        "selectionId": "magic_item_ironcurse_icon",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_speed",
+        "selectionId": "magic_item_potion_of_speed",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_foolhardiness",
+        "selectionId": "magic_item_potion_of_foolhardiness",
+        "cost": 5
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_bsb_magic_standards",
+    "name": "Magic Standard",
+    "description": "The Battle Standard Bearer may carry a magic standard without a points limit, but may not combine it with other magic items.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true,
+      "requiredRoles": [
+        "battle_standard_bearer"
+      ],
+      "incompatibleSelectionSubcategories": [
+        "magic_weapon",
+        "magic_armour",
+        "talisman",
+        "enchanted_item",
+        "arcane_item"
+      ]
+    },
+    "subcategoryLimits": {
+      "magic_standard": 1
+    },
+    "options": [
+      {
+        "id": "banner_of_nagarythe",
+        "selectionId": "magic_item_banner_of_nagarythe",
+        "cost": 100
+      },
+      {
+        "id": "rampagers_standard",
+        "selectionId": "magic_item_rampagers_standard",
+        "cost": 55
+      },
+      {
+        "id": "rangers_standard",
+        "selectionId": "magic_item_rangers_standard",
+        "cost": 50
+      },
+      {
+        "id": "wailing_banner",
+        "selectionId": "magic_item_wailing_banner",
+        "cost": 50
+      },
+      {
+        "id": "razor_standard",
+        "selectionId": "magic_item_razor_standard",
+        "cost": 45
+      },
+      {
+        "id": "war_banner",
+        "selectionId": "magic_item_war_banner",
+        "cost": 35
+      },
+      {
+        "id": "banner_of_swiftness",
+        "selectionId": "magic_item_banner_of_swiftness",
+        "cost": 15
+      },
+      {
+        "id": "lichebone_pennant",
+        "selectionId": "magic_item_lichebone_pennant",
+        "cost": 15
+      },
+      {
+        "id": "standard_of_discipline",
+        "selectionId": "magic_item_standard_of_discipline",
+        "cost": 15
+      },
+      {
+        "id": "banner_of_eternal_flame",
+        "selectionId": "magic_item_banner_of_eternal_flame",
+        "cost": 10
+      },
+      {
+        "id": "gleaming_pennant",
+        "selectionId": "magic_item_gleaming_pennant",
+        "cost": 5
+      },
+      {
+        "id": "scarecrow_banner",
+        "selectionId": "magic_item_scarecrow_banner",
+        "cost": 5
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_battle_standard_bearer",
+    "name": "Battle Standard Bearer",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "battle_standard_bearer",
+        "selectionId": "command_battle_standard_bearer",
+        "cost": 25
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_character_ranged_weapons",
+    "name": "Ranged Weapons",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "repeater_crossbow",
+        "selectionId": "equipment_repeater_crossbow",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "repeater_handbow",
+        "selectionId": "equipment_repeater_handbow",
+        "cost": 5,
+        "costType": "fixed"
+      },
+      {
+        "id": "brace_of_repeater_handbows",
+        "selectionId": "equipment_brace_of_repeater_handbows",
+        "cost": 10,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_mounted_manticore_upgrades",
+    "name": "Manticore Upgrades",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "replaceOnSelection": false,
+    "removeOnMissingRequiredSelections": true,
+    "eligibility": {
+      "requiresCharacter": true,
+      "requiredSelectionIds": [
+        "mount_dark_elves_manticore"
+      ]
+    },
+    "options": [
+      {
+        "id": "iron_hard_skin",
+        "selectionId": "upgrade_dark_elves_manticore_iron_hard_skin",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "blind_rage",
+        "selectionId": "upgrade_dark_elves_manticore_blind_rage",
+        "cost": 25,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_dreadlord_weapons",
+    "name": "Weapons",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "additional_hand_weapon",
+        "selectionId": "equipment_additional_hand_weapon",
+        "cost": 3,
+        "costType": "fixed"
+      },
+      {
+        "id": "halberd",
+        "selectionId": "equipment_halberd",
+        "cost": 3,
+        "costType": "fixed"
+      },
+      {
+        "id": "lance",
+        "selectionId": "equipment_lance",
+        "cost": 7,
+        "costType": "fixed"
+      },
+      {
+        "id": "great_weapon",
+        "selectionId": "equipment_great_weapon",
+        "cost": 6,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_dreadlord_armour",
+    "name": "Armour",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "heavy_armour",
+        "selectionId": "equipment_heavy_armour",
+        "cost": 6,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_dreadlord_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "replaceOnSelection": false,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 3,
+        "costType": "fixed"
+      },
+      {
+        "id": "sea_dragon_cloak",
+        "selectionId": "equipment_sea_dragon_cloak",
+        "cost": 8,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_dreadlord_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "dark_steed",
+        "selectionId": "mount_dark_elves_dark_steed",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "cold_one",
+        "selectionId": "mount_dark_elves_cold_one",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "dark_pegasus",
+        "selectionId": "mount_dark_elves_dark_pegasus",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "manticore",
+        "selectionId": "mount_dark_elves_manticore",
+        "cost": 150,
+        "costType": "fixed"
+      },
+      {
+        "id": "cold_one_chariot",
+        "selectionId": "mount_dark_elves_cold_one_chariot",
+        "cost": 120,
+        "costType": "fixed"
+      },
+      {
+        "id": "black_dragon",
+        "selectionId": "mount_dark_elves_black_dragon",
+        "cost": 300,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_master_weapons",
+    "name": "Weapons",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "additional_hand_weapon",
+        "selectionId": "equipment_additional_hand_weapon",
+        "cost": 2,
+        "costType": "fixed"
+      },
+      {
+        "id": "halberd",
+        "selectionId": "equipment_halberd",
+        "cost": 2,
+        "costType": "fixed"
+      },
+      {
+        "id": "lance",
+        "selectionId": "equipment_lance",
+        "cost": 6,
+        "costType": "fixed"
+      },
+      {
+        "id": "great_weapon",
+        "selectionId": "equipment_great_weapon",
+        "cost": 4,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_master_armour",
+    "name": "Armour",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "heavy_armour",
+        "selectionId": "equipment_heavy_armour",
+        "cost": 4,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_master_equipment",
+    "name": "Equipment",
+    "minSelections": 0,
+    "maxSelections": 2,
+    "replaceOnSelection": false,
+    "options": [
+      {
+        "id": "shield",
+        "selectionId": "equipment_shield",
+        "cost": 2,
+        "costType": "fixed"
+      },
+      {
+        "id": "sea_dragon_cloak",
+        "selectionId": "equipment_sea_dragon_cloak",
+        "cost": 6,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_master_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "dark_steed",
+        "selectionId": "mount_dark_elves_dark_steed",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "cold_one",
+        "selectionId": "mount_dark_elves_cold_one",
+        "cost": 12,
+        "costType": "fixed"
+      },
+      {
+        "id": "dark_pegasus",
+        "selectionId": "mount_dark_elves_dark_pegasus",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "manticore",
+        "selectionId": "mount_dark_elves_manticore",
+        "cost": 150,
+        "costType": "fixed"
+      },
+      {
+        "id": "cold_one_chariot",
+        "selectionId": "mount_dark_elves_cold_one_chariot",
+        "cost": 120,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_wizard_magic_items_50",
+    "name": "Magic Items",
+    "minSelections": 0,
+    "maxPoints": 50,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 0,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 1,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "obsidian_blade",
+        "selectionId": "magic_item_obsidian_blade",
+        "cost": 50
+      },
+      {
+        "id": "chillblade",
+        "selectionId": "magic_item_chillblade",
+        "cost": 50
+      },
+      {
+        "id": "ogre_blade",
+        "selectionId": "magic_item_ogre_blade",
+        "cost": 40
+      },
+      {
+        "id": "sword_of_strife",
+        "selectionId": "magic_item_sword_of_strife",
+        "cost": 40
+      },
+      {
+        "id": "fencers_blades",
+        "selectionId": "magic_item_fencers_blades",
+        "cost": 35
+      },
+      {
+        "id": "sword_of_anti_heroes",
+        "selectionId": "magic_item_sword_of_anti_heroes",
+        "cost": 30
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15
+      },
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5
+      },
+      {
+        "id": "talisman_of_preservation",
+        "selectionId": "magic_item_talisman_of_preservation",
+        "cost": 45
+      },
+      {
+        "id": "obsidian_lodestone",
+        "selectionId": "magic_item_obsidian_lodestone",
+        "cost": 45
+      },
+      {
+        "id": "talisman_of_endurance",
+        "selectionId": "magic_item_talisman_of_endurance",
+        "cost": 30
+      },
+      {
+        "id": "obsidian_amulet",
+        "selectionId": "magic_item_obsidian_amulet",
+        "cost": 30
+      },
+      {
+        "id": "dawnstone",
+        "selectionId": "magic_item_dawnstone",
+        "cost": 25
+      },
+      {
+        "id": "talisman_of_protection",
+        "selectionId": "magic_item_talisman_of_protection",
+        "cost": 15
+      },
+      {
+        "id": "obsidian_trinket",
+        "selectionId": "magic_item_obsidian_trinket",
+        "cost": 15
+      },
+      {
+        "id": "opal_amulet",
+        "selectionId": "magic_item_opal_amulet",
+        "cost": 15
+      },
+      {
+        "id": "seed_of_rebirth",
+        "selectionId": "magic_item_seed_of_rebirth",
+        "cost": 10
+      },
+      {
+        "id": "dragonbane_gem",
+        "selectionId": "magic_item_dragonbane_gem",
+        "cost": 5
+      },
+      {
+        "id": "luckstone",
+        "selectionId": "magic_item_luckstone",
+        "cost": 5
+      },
+      {
+        "id": "pigeon_plucker_pendant",
+        "selectionId": "magic_item_pigeon_plucker_pendant",
+        "cost": 5
+      },
+      {
+        "id": "arabyan_carpet",
+        "selectionId": "magic_item_arabyan_carpet",
+        "cost": 50
+      },
+      {
+        "id": "black_dragon_egg",
+        "selectionId": "magic_item_black_dragon_egg",
+        "cost": 50
+      },
+      {
+        "id": "cloak_of_twilight",
+        "selectionId": "magic_item_cloak_of_twilight",
+        "cost": 50
+      },
+      {
+        "id": "crown_of_command",
+        "selectionId": "magic_item_crown_of_command",
+        "cost": 35
+      },
+      {
+        "id": "healing_potion",
+        "selectionId": "magic_item_healing_potion",
+        "cost": 35
+      },
+      {
+        "id": "featherfoe_torc",
+        "selectionId": "magic_item_featherfoe_torc",
+        "cost": 35
+      },
+      {
+        "id": "ruby_ring_of_ruin",
+        "selectionId": "magic_item_ruby_ring_of_ruin",
+        "cost": 25
+      },
+      {
+        "id": "terrifying_mask_of_eee",
+        "selectionId": "magic_item_terrifying_mask_of_eee",
+        "cost": 25
+      },
+      {
+        "id": "potion_of_strength",
+        "selectionId": "magic_item_potion_of_strength",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_toughness",
+        "selectionId": "magic_item_potion_of_toughness",
+        "cost": 20
+      },
+      {
+        "id": "the_other_tricksters_shard",
+        "selectionId": "magic_item_the_other_tricksters_shard",
+        "cost": 15
+      },
+      {
+        "id": "ironcurse_icon",
+        "selectionId": "magic_item_ironcurse_icon",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_speed",
+        "selectionId": "magic_item_potion_of_speed",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_foolhardiness",
+        "selectionId": "magic_item_potion_of_foolhardiness",
+        "cost": 5
+      },
+      {
+        "id": "feedback_scroll",
+        "selectionId": "magic_item_feedback_scroll",
+        "cost": 50
+      },
+      {
+        "id": "scroll_of_leeching",
+        "selectionId": "magic_item_scroll_of_leeching",
+        "cost": 50
+      },
+      {
+        "id": "sivejirs_hex_scroll",
+        "selectionId": "magic_item_sivejirs_hex_scroll",
+        "cost": 50
+      },
+      {
+        "id": "staff_of_sorcery",
+        "selectionId": "magic_item_staff_of_sorcery",
+        "cost": 35
+      },
+      {
+        "id": "power_scroll",
+        "selectionId": "magic_item_power_scroll",
+        "cost": 35
+      },
+      {
+        "id": "wand_of_jet",
+        "selectionId": "magic_item_wand_of_jet",
+        "cost": 35
+      },
+      {
+        "id": "forbidden_rod",
+        "selectionId": "magic_item_forbidden_rod",
+        "cost": 35
+      },
+      {
+        "id": "gem_of_spite",
+        "selectionId": "magic_item_gem_of_spite",
+        "cost": 35
+      },
+      {
+        "id": "tricksters_shard",
+        "selectionId": "magic_item_tricksters_shard",
+        "cost": 25
+      },
+      {
+        "id": "earthing_rod",
+        "selectionId": "magic_item_earthing_rod",
+        "cost": 25
+      },
+      {
+        "id": "dispel_scroll",
+        "selectionId": "magic_item_dispel_scroll",
+        "cost": 25
+      },
+      {
+        "id": "sacrificial_dagger",
+        "selectionId": "magic_item_sacrificial_dagger",
+        "cost": 25
+      },
+      {
+        "id": "tome_of_furion",
+        "selectionId": "magic_item_tome_of_furion",
+        "cost": 25
+      },
+      {
+        "id": "power_stone",
+        "selectionId": "magic_item_power_stone",
+        "cost": 20
+      },
+      {
+        "id": "sceptre_of_stability",
+        "selectionId": "magic_item_sceptre_of_stability",
+        "cost": 15
+      },
+      {
+        "id": "channelling_staff",
+        "selectionId": "magic_item_channelling_staff",
+        "cost": 15
+      },
+      {
+        "id": "scroll_of_shielding",
+        "selectionId": "magic_item_scroll_of_shielding",
+        "cost": 15
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_wizard_magic_items_100",
+    "name": "Magic Items",
+    "minSelections": 0,
+    "maxPoints": 100,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 0,
+      "talisman": 1,
+      "enchanted_item": 1,
+      "arcane_item": 1,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "hydra_blade",
+        "selectionId": "magic_item_hydra_blade",
+        "cost": 100
+      },
+      {
+        "id": "giant_blade",
+        "selectionId": "magic_item_giant_blade",
+        "cost": 60
+      },
+      {
+        "id": "sword_of_bloodshed",
+        "selectionId": "magic_item_sword_of_bloodshed",
+        "cost": 60
+      },
+      {
+        "id": "obsidian_blade",
+        "selectionId": "magic_item_obsidian_blade",
+        "cost": 50
+      },
+      {
+        "id": "chillblade",
+        "selectionId": "magic_item_chillblade",
+        "cost": 50
+      },
+      {
+        "id": "ogre_blade",
+        "selectionId": "magic_item_ogre_blade",
+        "cost": 40
+      },
+      {
+        "id": "sword_of_strife",
+        "selectionId": "magic_item_sword_of_strife",
+        "cost": 40
+      },
+      {
+        "id": "fencers_blades",
+        "selectionId": "magic_item_fencers_blades",
+        "cost": 35
+      },
+      {
+        "id": "sword_of_anti_heroes",
+        "selectionId": "magic_item_sword_of_anti_heroes",
+        "cost": 30
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15
+      },
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5
+      },
+      {
+        "id": "black_amulet",
+        "selectionId": "magic_item_black_amulet",
+        "cost": 60
+      },
+      {
+        "id": "ring_of_hotek",
+        "selectionId": "magic_item_ring_of_hotek",
+        "cost": 60
+      },
+      {
+        "id": "talisman_of_preservation",
+        "selectionId": "magic_item_talisman_of_preservation",
+        "cost": 45
+      },
+      {
+        "id": "obsidian_lodestone",
+        "selectionId": "magic_item_obsidian_lodestone",
+        "cost": 45
+      },
+      {
+        "id": "talisman_of_endurance",
+        "selectionId": "magic_item_talisman_of_endurance",
+        "cost": 30
+      },
+      {
+        "id": "obsidian_amulet",
+        "selectionId": "magic_item_obsidian_amulet",
+        "cost": 30
+      },
+      {
+        "id": "dawnstone",
+        "selectionId": "magic_item_dawnstone",
+        "cost": 25
+      },
+      {
+        "id": "talisman_of_protection",
+        "selectionId": "magic_item_talisman_of_protection",
+        "cost": 15
+      },
+      {
+        "id": "obsidian_trinket",
+        "selectionId": "magic_item_obsidian_trinket",
+        "cost": 15
+      },
+      {
+        "id": "opal_amulet",
+        "selectionId": "magic_item_opal_amulet",
+        "cost": 15
+      },
+      {
+        "id": "seed_of_rebirth",
+        "selectionId": "magic_item_seed_of_rebirth",
+        "cost": 10
+      },
+      {
+        "id": "dragonbane_gem",
+        "selectionId": "magic_item_dragonbane_gem",
+        "cost": 5
+      },
+      {
+        "id": "luckstone",
+        "selectionId": "magic_item_luckstone",
+        "cost": 5
+      },
+      {
+        "id": "pigeon_plucker_pendant",
+        "selectionId": "magic_item_pigeon_plucker_pendant",
+        "cost": 5
+      },
+      {
+        "id": "fozzriks_folding_fortress",
+        "selectionId": "magic_item_fozzriks_folding_fortress",
+        "cost": 100
+      },
+      {
+        "id": "arabyan_carpet",
+        "selectionId": "magic_item_arabyan_carpet",
+        "cost": 50
+      },
+      {
+        "id": "black_dragon_egg",
+        "selectionId": "magic_item_black_dragon_egg",
+        "cost": 50
+      },
+      {
+        "id": "cloak_of_twilight",
+        "selectionId": "magic_item_cloak_of_twilight",
+        "cost": 50
+      },
+      {
+        "id": "crown_of_command",
+        "selectionId": "magic_item_crown_of_command",
+        "cost": 35
+      },
+      {
+        "id": "healing_potion",
+        "selectionId": "magic_item_healing_potion",
+        "cost": 35
+      },
+      {
+        "id": "featherfoe_torc",
+        "selectionId": "magic_item_featherfoe_torc",
+        "cost": 35
+      },
+      {
+        "id": "ruby_ring_of_ruin",
+        "selectionId": "magic_item_ruby_ring_of_ruin",
+        "cost": 25
+      },
+      {
+        "id": "terrifying_mask_of_eee",
+        "selectionId": "magic_item_terrifying_mask_of_eee",
+        "cost": 25
+      },
+      {
+        "id": "potion_of_strength",
+        "selectionId": "magic_item_potion_of_strength",
+        "cost": 20
+      },
+      {
+        "id": "potion_of_toughness",
+        "selectionId": "magic_item_potion_of_toughness",
+        "cost": 20
+      },
+      {
+        "id": "the_other_tricksters_shard",
+        "selectionId": "magic_item_the_other_tricksters_shard",
+        "cost": 15
+      },
+      {
+        "id": "ironcurse_icon",
+        "selectionId": "magic_item_ironcurse_icon",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_speed",
+        "selectionId": "magic_item_potion_of_speed",
+        "cost": 5
+      },
+      {
+        "id": "potion_of_foolhardiness",
+        "selectionId": "magic_item_potion_of_foolhardiness",
+        "cost": 5
+      },
+      {
+        "id": "book_of_ashur",
+        "selectionId": "magic_item_book_of_ashur",
+        "cost": 70
+      },
+      {
+        "id": "feedback_scroll",
+        "selectionId": "magic_item_feedback_scroll",
+        "cost": 50
+      },
+      {
+        "id": "scroll_of_leeching",
+        "selectionId": "magic_item_scroll_of_leeching",
+        "cost": 50
+      },
+      {
+        "id": "sivejirs_hex_scroll",
+        "selectionId": "magic_item_sivejirs_hex_scroll",
+        "cost": 50
+      },
+      {
+        "id": "staff_of_sorcery",
+        "selectionId": "magic_item_staff_of_sorcery",
+        "cost": 35
+      },
+      {
+        "id": "power_scroll",
+        "selectionId": "magic_item_power_scroll",
+        "cost": 35
+      },
+      {
+        "id": "wand_of_jet",
+        "selectionId": "magic_item_wand_of_jet",
+        "cost": 35
+      },
+      {
+        "id": "forbidden_rod",
+        "selectionId": "magic_item_forbidden_rod",
+        "cost": 35
+      },
+      {
+        "id": "gem_of_spite",
+        "selectionId": "magic_item_gem_of_spite",
+        "cost": 35
+      },
+      {
+        "id": "tricksters_shard",
+        "selectionId": "magic_item_tricksters_shard",
+        "cost": 25
+      },
+      {
+        "id": "earthing_rod",
+        "selectionId": "magic_item_earthing_rod",
+        "cost": 25
+      },
+      {
+        "id": "dispel_scroll",
+        "selectionId": "magic_item_dispel_scroll",
+        "cost": 25
+      },
+      {
+        "id": "sacrificial_dagger",
+        "selectionId": "magic_item_sacrificial_dagger",
+        "cost": 25
+      },
+      {
+        "id": "tome_of_furion",
+        "selectionId": "magic_item_tome_of_furion",
+        "cost": 25
+      },
+      {
+        "id": "power_stone",
+        "selectionId": "magic_item_power_stone",
+        "cost": 20
+      },
+      {
+        "id": "sceptre_of_stability",
+        "selectionId": "magic_item_sceptre_of_stability",
+        "cost": 15
+      },
+      {
+        "id": "channelling_staff",
+        "selectionId": "magic_item_channelling_staff",
+        "cost": 15
+      },
+      {
+        "id": "scroll_of_shielding",
+        "selectionId": "magic_item_scroll_of_shielding",
+        "cost": 15
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_magic_lore",
+    "name": "Magic Lore",
+    "minSelections": 1,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "fire",
+        "selectionId": "magic_lore_fire",
+        "cost": 0
+      },
+      {
+        "id": "beasts",
+        "selectionId": "magic_lore_beasts",
+        "cost": 0
+      },
+      {
+        "id": "metal",
+        "selectionId": "magic_lore_metal",
+        "cost": 0
+      },
+      {
+        "id": "light",
+        "selectionId": "magic_lore_light",
+        "cost": 0
+      },
+      {
+        "id": "life",
+        "selectionId": "magic_lore_life",
+        "cost": 0
+      },
+      {
+        "id": "heavens",
+        "selectionId": "magic_lore_heavens",
+        "cost": 0
+      },
+      {
+        "id": "shadow",
+        "selectionId": "magic_lore_shadow",
+        "cost": 0
+      },
+      {
+        "id": "death",
+        "selectionId": "magic_lore_death",
+        "cost": 0
+      },
+      {
+        "id": "dark_magic",
+        "selectionId": "magic_lore_dark_magic",
+        "cost": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_supreme_sorceress_wizard_level",
+    "name": "Wizard Level",
+    "minSelections": 1,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "level_3",
+        "selectionId": "wizard_level_3",
+        "cost": 0,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 1
+      },
+      {
+        "id": "level_4",
+        "selectionId": "wizard_level_4",
+        "cost": 35,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_supreme_sorceress_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "dark_steed",
+        "selectionId": "mount_dark_elves_dark_steed",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "cold_one",
+        "selectionId": "mount_dark_elves_cold_one",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "dark_pegasus",
+        "selectionId": "mount_dark_elves_dark_pegasus",
+        "cost": 50,
+        "costType": "fixed"
+      },
+      {
+        "id": "manticore",
+        "selectionId": "mount_dark_elves_manticore",
+        "cost": 150,
+        "costType": "fixed"
+      },
+      {
+        "id": "black_dragon",
+        "selectionId": "mount_dark_elves_black_dragon",
+        "cost": 300,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_sorceress_wizard_level",
+    "name": "Wizard Level",
+    "minSelections": 1,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "level_1",
+        "selectionId": "wizard_level_1",
+        "cost": 0,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 1
+      },
+      {
+        "id": "level_2",
+        "selectionId": "wizard_level_2",
+        "cost": 35,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_sorceress_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "dark_steed",
+        "selectionId": "mount_dark_elves_dark_steed",
+        "cost": 10,
+        "costType": "fixed"
+      },
+      {
+        "id": "cold_one",
+        "selectionId": "mount_dark_elves_cold_one",
+        "cost": 12,
+        "costType": "fixed"
+      },
+      {
+        "id": "dark_pegasus",
+        "selectionId": "mount_dark_elves_dark_pegasus",
+        "cost": 50,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_high_beastmaster_mounts",
+    "name": "Mount",
+    "description": "The High Beastmaster must choose one of these mounts; either is included in his base cost.",
+    "minSelections": 1,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "manticore",
+        "selectionId": "mount_dark_elves_manticore",
+        "cost": 0,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "scourgerunner_chariot",
+        "selectionId": "mount_dark_elves_scourgerunner_chariot",
+        "cost": 0,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_assassin_weapons",
+    "name": "Weapons",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "additional_hand_weapon",
+        "selectionId": "equipment_additional_hand_weapon",
+        "cost": 2,
+        "costType": "fixed"
+      },
+      {
+        "id": "repeater_handbow",
+        "selectionId": "equipment_repeater_handbow",
+        "cost": 5,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_assassin_forbidden_poisons",
+    "name": "Forbidden Poisons",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "black_lotus",
+        "selectionId": "upgrade_dark_elves_black_lotus",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "dark_venom",
+        "selectionId": "upgrade_dark_elves_dark_venom",
+        "cost": 20,
+        "costType": "fixed"
+      },
+      {
+        "id": "manbane",
+        "selectionId": "upgrade_dark_elves_manbane",
+        "cost": 20,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_death_hag_gifts_of_khaine",
+    "name": "Gifts of Khaine",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "cry_of_war",
+        "selectionId": "upgrade_dark_elves_cry_of_war",
+        "cost": 15,
+        "costType": "fixed"
+      },
+      {
+        "id": "witchbrew",
+        "selectionId": "upgrade_dark_elves_witchbrew",
+        "cost": 30,
+        "costType": "fixed"
+      },
+      {
+        "id": "rune_of_khaine",
+        "selectionId": "upgrade_dark_elves_rune_of_khaine",
+        "cost": 40,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_magic_weapons_50",
+    "name": "Magic Weapon",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "maxPoints": 50,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "subcategoryLimits": {
+      "magic_weapon": 1,
+      "magic_armour": 0,
+      "talisman": 0,
+      "enchanted_item": 0,
+      "arcane_item": 0,
+      "magic_standard": 0
+    },
+    "options": [
+      {
+        "id": "obsidian_blade",
+        "selectionId": "magic_item_obsidian_blade",
+        "cost": 50
+      },
+      {
+        "id": "chillblade",
+        "selectionId": "magic_item_chillblade",
+        "cost": 50
+      },
+      {
+        "id": "ogre_blade",
+        "selectionId": "magic_item_ogre_blade",
+        "cost": 40
+      },
+      {
+        "id": "sword_of_strife",
+        "selectionId": "magic_item_sword_of_strife",
+        "cost": 40
+      },
+      {
+        "id": "fencers_blades",
+        "selectionId": "magic_item_fencers_blades",
+        "cost": 35
+      },
+      {
+        "id": "sword_of_anti_heroes",
+        "selectionId": "magic_item_sword_of_anti_heroes",
+        "cost": 30
+      },
+      {
+        "id": "spellthieving_sword",
+        "selectionId": "magic_item_spellthieving_sword",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_swift_slaying",
+        "selectionId": "magic_item_sword_of_swift_slaying",
+        "cost": 25
+      },
+      {
+        "id": "sword_of_battle",
+        "selectionId": "magic_item_sword_of_battle",
+        "cost": 20
+      },
+      {
+        "id": "sword_of_might",
+        "selectionId": "magic_item_sword_of_might",
+        "cost": 20
+      },
+      {
+        "id": "berserker_sword",
+        "selectionId": "magic_item_berserker_sword",
+        "cost": 20
+      },
+      {
+        "id": "gold_sigil_sword",
+        "selectionId": "magic_item_gold_sigil_sword",
+        "cost": 15
+      },
+      {
+        "id": "sword_of_striking",
+        "selectionId": "magic_item_sword_of_striking",
+        "cost": 15
+      },
+      {
+        "id": "biting_blade",
+        "selectionId": "magic_item_biting_blade",
+        "cost": 10
+      },
+      {
+        "id": "relic_sword",
+        "selectionId": "magic_item_relic_sword",
+        "cost": 10
+      },
+      {
+        "id": "shrieking_blade",
+        "selectionId": "magic_item_shrieking_blade",
+        "cost": 10
+      },
+      {
+        "id": "tormentor_sword",
+        "selectionId": "magic_item_tormentor_sword",
+        "cost": 5
+      },
+      {
+        "id": "warrior_bane",
+        "selectionId": "magic_item_warrior_bane",
+        "cost": 5
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_death_hag_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "cauldron_of_blood",
+        "selectionId": "mount_dark_elves_cauldron_of_blood",
+        "cost": 190,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_hellebron_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "manticore",
+        "selectionId": "mount_dark_elves_manticore",
+        "cost": 150,
+        "costType": "fixed"
+      },
+      {
+        "id": "cauldron_of_blood",
+        "selectionId": "mount_dark_elves_cauldron_of_blood",
+        "cost": 190,
+        "costType": "fixed"
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_morathi_magic_lore",
+    "name": "Magic Lores",
+    "minSelections": 1,
+    "maxSelections": 3,
+    "replaceOnSelection": false,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "dark_magic",
+        "selectionId": "magic_lore_dark_magic",
+        "cost": 0,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "death",
+        "selectionId": "magic_lore_death",
+        "cost": 0,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "shadow",
+        "selectionId": "magic_lore_shadow",
+        "cost": 0,
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_elves_malekith_mounts",
+    "name": "Mount",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "options": [
+      {
+        "id": "cold_one",
+        "selectionId": "mount_dark_elves_cold_one",
+        "cost": 25,
+        "costType": "fixed"
+      },
+      {
+        "id": "cold_one_chariot",
+        "selectionId": "mount_dark_elves_malekith_cold_one_chariot",
+        "cost": 110,
+        "costType": "fixed"
+      },
+      {
+        "id": "seraphon",
+        "selectionId": "mount_dark_elves_seraphon",
+        "cost": 300,
+        "costType": "fixed"
+      }
+    ]
+  }
+]

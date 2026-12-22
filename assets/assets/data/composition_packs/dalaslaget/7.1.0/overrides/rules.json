@@ -1,0 +1,20 @@
+[
+  {
+    "id": "stubborn",
+    "replace": {
+      "summary": "Ignore the combat result difference when taking Break tests.",
+      "description": "Stubborn units take Break tests without applying the difference between the combat result scores. Otherwise, follow the normal rules for available Leadership values.",
+      "source": "Dalaslaget Comp Pack v7.1.0",
+      "sourcePage": 2
+    }
+  },
+  {
+    "id": "terror",
+    "replace": {
+      "summary": "Causes Terror against {target}; charging a Terror-causing unit also requires a Leadership test.",
+      "description": "When charged by a Terror-causing enemy, eligible targets must pass a Panic test or flee. Terror also includes Fear, with special interactions between Fear- and Terror-causing models. This effect applies against {target}. A unit wishing to charge a Terror-causing unit must first take a Leadership test. On failure, resolve a failed charge. If the failed-charge move would reach the target, stop 1 inch away instead.",
+      "source": "Dalaslaget Comp Pack v7.1.0",
+      "sourcePage": 2
+    }
+  }
+]

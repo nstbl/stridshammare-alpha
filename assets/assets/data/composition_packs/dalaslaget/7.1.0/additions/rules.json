@@ -1,0 +1,66 @@
+[
+  {
+    "id": "dalaslaget_standard_of_discipline",
+    "name": "Standard of Discipline (Dalaslaget)",
+    "summary": "+1 Leadership, up to 9.",
+    "description": "Models in the unit gain +1 Leadership, to a maximum of 9. Models already at Leadership 9 or higher retain their Leadership.",
+    "source": "Dalaslaget Comp Pack v7.1.0",
+    "sourcePage": 3
+  },
+  {
+    "id": "dalaslaget_disruption",
+    "name": "Disruption and Steadfast",
+    "summary": "Disrupted units cannot be Steadfast.",
+    "description": "A disrupted unit cannot benefit from Steadfast.",
+    "source": "Dalaslaget Comp Pack v7.1.0",
+    "sourcePage": 2
+  },
+  {
+    "id": "dalaslaget_buildings",
+    "name": "Buildings",
+    "summary": "Buildings are impassable terrain and cannot be garrisoned.",
+    "description": "Buildings may not be garrisoned and always count as impassable terrain.",
+    "source": "Dalaslaget Comp Pack v7.1.0",
+    "sourcePage": 2
+  },
+  {
+    "id": "dalaslaget_template_weapons",
+    "name": "Template weapons against ridden monsters and chariots",
+    "summary": "Randomize template hits between the ridden monster or chariot and its rider.",
+    "description": "When a template weapon, such as a stone thrower or cannon, hits a ridden monster or chariot, only one component is affected. Roll a D6: on 1–4 the monster or chariot is hit; on 5–6 the rider is hit.",
+    "source": "Dalaslaget Comp Pack v7.1.0",
+    "sourcePage": 2
+  },
+  {
+    "id": "dalaslaget_irresistible_force",
+    "name": "Irresistible Force",
+    "summary": "Irresistible Force may be dispelled by Irresistible Force; the opponent may modify certain miscast results.",
+    "description": "A spell cast with Irresistible Force is cast automatically and can only be dispelled by an opposing Wizard dispelling with Irresistible Force. If it is not dispelled, roll for the miscast after resolving the spell. When four or five dice were used to cast the spell with Irresistible Force, the opponent may modify the miscast result by ±1. When six dice were used, the opponent may modify it by ±2.",
+    "source": "Dalaslaget Comp Pack v7.1.0",
+    "sourcePage": 3
+  },
+  {
+    "id": "dalaslaget_scoring_units",
+    "name": "Scoring Units",
+    "summary": "At the start of the game, eligible units need a standard and the minimum model count for their troop type.",
+    "description": "An eligible unit must have a Standard Bearer at the start of the game and at least 10 infantry models, 5 cavalry models, 3 monstrous infantry, monstrous beasts or monstrous cavalry models, or 3 chariots, according to its troop type. A Battle Standard Bearer can qualify a unit if the unit meets the relevant minimum, the bearer joins it at the start of the game and remains with it. A unit that loses all its standards ceases to be scoring. Lone characters or monsters, units that are fleeing or off the table, and units with Fast Cavalry, Fly or Hover are not scoring units.",
+    "source": "Dalaslaget Comp Pack v7.1.0",
+    "sourcePage": 3
+  },
+  {
+    "id": "dalaslaget_giant_fall_over",
+    "name": "Fall Over",
+    "summary": "Resolve falling over using the Giant’s special rule.",
+    "description": "Use the applicable Giant Fall Over rule during the battle. Dalaslaget lists this rule but does not replace or reproduce its resolution procedure.",
+    "source": "Dalaslaget Comp Pack v7.1.0",
+    "sourcePage": 4
+  },
+  {
+    "id": "dalaslaget_giant_special_attacks",
+    "name": "Giant Special Attacks",
+    "summary": "The Giant uses its special attack rules instead of a fixed Attacks characteristic.",
+    "description": "The asterisk in the Giant’s Attacks characteristic refers to its special attacks. Use the applicable Giant Special Attacks rules and tables during the battle; Dalaslaget does not supply a replacement attack table.",
+    "source": "Dalaslaget Comp Pack v7.1.0",
+    "sourcePage": 4
+  }
+]

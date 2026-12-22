@@ -1,0 +1,139 @@
+[
+  {
+    "id": "gromril_armour",
+    "name": "Gromril Armour",
+    "type": "bodyArmour",
+    "armourSave": 4,
+    "source": "Dwarfs",
+    "sourcePage": 33
+  },
+  {
+    "id": "copter_armour",
+    "name": "Copter Armour",
+    "type": "other",
+    "armourSave": 4,
+    "isFixedSave": true,
+    "rules": [
+      {
+        "ruleId": "armoured_copter"
+      }
+    ],
+    "source": "Dwarfs"
+  },
+  {
+    "id": "forge_proven_gromril_armour",
+    "name": "Forge-proven Gromril Armour",
+    "type": "bodyArmour",
+    "armourSave": 4,
+    "summary": "4+ Armour save, 6++ Ward save and 2++ against Flaming Attacks.",
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "6++"
+        }
+      },
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "2++",
+          "against": "Flaming Attacks"
+        }
+      }
+    ],
+    "source": "Dwarfs",
+    "sourcePage": 43
+  },
+  {
+    "id": "shieldbearers_armour",
+    "name": "Shieldbearers",
+    "type": "other",
+    "armourModifier": 2,
+    "summary": "Improves the Lord’s armour save by two, to a maximum of 1+.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "magnificent_armour_of_borek_beetlebrow",
+    "name": "Magnificent Armour of Borek Beetlebrow",
+    "type": "bodyArmour",
+    "armourSave": 2,
+    "summary": "2+ armour; 3++ against attacks of Strength 6 or higher.",
+    "description": "Provides a 2+ armour save and a conditional 3++ ward against attacks of Strength 6 or greater.",
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "3++",
+          "against": "attacks of Strength 6 or higher"
+        }
+      }
+    ],
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "shield_of_defiance",
+    "name": "Shield of Defiance",
+    "type": "shield",
+    "summary": "Shield; 4++ ward and immunity to Killing Blow.",
+    "description": "A magical shield providing its normal armour contribution, a 4++ ward and immunity to Killing Blow and Heroic Killing Blow. Hits that would kill outright instead inflict a normal wound.",
+    "source": "Dwarfs Army Book (2014)",
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "4++"
+        }
+      },
+      {
+        "ruleId": "immune_to_killing_blow"
+      }
+    ],
+    "armourModifier": 1,
+    "allowsParry": false
+  },
+  {
+    "id": "armour_of_skaldour",
+    "name": "The Armour of Skaldour",
+    "type": "bodyArmour",
+    "armourSave": 4,
+    "summary": "4+ armour; 2++ against Killing Blow, Heroic Killing Blow or Multiple Wounds.",
+    "description": "Body armour providing a 4+ armour save before the throne’s armour contribution, and a 2++ ward against attacks with Killing Blow, Heroic Killing Blow or Multiple Wounds.",
+    "source": "Dwarfs Army Book (2014)",
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "2++",
+          "against": "attacks with Killing Blow, Heroic Killing Blow or Multiple Wounds"
+        }
+      }
+    ]
+  },
+  {
+    "id": "throne_of_power_armour",
+    "name": "Throne of Power",
+    "type": "other",
+    "armourModifier": 2,
+    "summary": "Improves Thorgrim’s armour by two points.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "thoreks_rune_armour",
+    "name": "Thorek’s Rune Armour",
+    "type": "bodyArmour",
+    "armourSave": 1,
+    "isFixedSave": true,
+    "summary": "Fixed 1+ armour save.",
+    "description": "A fixed 1+ armour save that cannot be improved.",
+    "source": "Dwarfs Army Book (2014)"
+  },
+  {
+    "id": "slayer_crown",
+    "name": "The Slayer Crown",
+    "type": "other",
+    "armourModifier": 1,
+    "summary": "+1 armour contribution; Toughness bonus already in profile.",
+    "description": "Adds one to the wearer’s armour contribution. Its Toughness bonus is already accounted for in Ungrim’s profile.",
+    "source": "Dwarfs Army Book (2014)"
+  }
+]

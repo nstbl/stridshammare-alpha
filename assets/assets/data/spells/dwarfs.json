@@ -1,0 +1,51 @@
+[
+  {
+    "id": "dwarfs_anvil_rune_of_hearth_and_home",
+    "name": "Rune of Hearth and Home",
+    "summary": "Augment: Immune to Psychology.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/anvil_hearth_and_home.png",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 3,
+        "range": 24,
+        "rangeText": "All friendly Dwarf units within 24 inches",
+        "summary": "Augment: Immune to Psychology.",
+        "description": "Friendly Dwarf units within range gain Immune to Psychology through the beginning of the next friendly Magic phase."
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_anvil_rune_of_oath_and_steel",
+    "name": "Rune of Oath and Steel",
+    "summary": "Augment: improves armour saves by one.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/anvil_oath_and_steel.png",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 4,
+        "rangeText": "Any friendly Dwarf unit",
+        "summary": "Augment: improves armour saves by one.",
+        "description": "Choose one friendly Dwarf unit anywhere on the battlefield. Its armour saves improve by one, capped at 1+, until the next friendly Magic phase begins."
+      }
+    ]
+  },
+  {
+    "id": "dwarfs_anvil_rune_of_wrath_and_ruin",
+    "name": "Rune of Wrath and Ruin",
+    "summary": "Direct damage: 2D6 Strength 4 hits.",
+    "source": "Dwarfs Army Book (2014)",
+    "iconPath": "assets/images/runes/dwarfs/anvil_wrath_and_ruin.png",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 5,
+        "range": 24,
+        "summary": "Direct damage: 2D6 Strength 4 hits.",
+        "description": "The targeted enemy unit suffers 2D6 hits at Strength 4, allocated as shooting."
+      }
+    ]
+  }
+]

@@ -1,0 +1,2052 @@
+[
+  {
+    "id": "high_elves_spearman",
+    "name": "Spearman",
+    "baseCost": 9,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_spear",
+      "equipment_light_armour",
+      "equipment_shield"
+    ],
+    "selectionGroupIds": [
+      "high_elves_spearmen_command"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_archer",
+    "name": "Archer",
+    "baseCost": 10,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_longbow"
+    ],
+    "selectionGroupIds": [
+      "high_elves_archers_command"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_sea_guard",
+    "name": "Lothern Sea Guard",
+    "baseCost": 11,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_spear",
+      "equipment_bow",
+      "equipment_light_armour"
+    ],
+    "selectionGroupIds": [
+      "high_elves_lothern_sea_guard_command"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_elven_steed",
+    "name": "Elven Steed",
+    "baseCost": 0,
+    "troopType": "warBeast",
+    "stats": {
+      "m": 9,
+      "ws": 3,
+      "bs": 0,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 4,
+      "a": 1,
+      "ld": 5
+    },
+    "rules": [],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_ithilmar_barded_elven_steed",
+    "name": "Ithilmar Barded Elven Steed",
+    "baseCost": 0,
+    "troopType": "warBeast",
+    "stats": {
+      "m": 9,
+      "ws": 3,
+      "bs": 0,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 4,
+      "a": 1,
+      "ld": 5
+    },
+    "rules": [],
+    "defaultSelectionIds": [
+      "equipment_ithilmar_barding"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_silver_helm",
+    "name": "Silver Helm",
+    "baseCost": 21,
+    "troopType": "cavalry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_lance",
+      "equipment_heavy_armour"
+    ],
+    "selectionGroupIds": [
+      "high_elves_silver_helms_command"
+    ],
+    "defaultAttachments": [
+      {
+        "id": "mount",
+        "modelDefinitionId": "high_elves_ithilmar_barded_elven_steed",
+        "role": "mount",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "high_elves_ellyrian_reaver",
+    "name": "Ellyrian Reaver",
+    "baseCost": 16,
+    "troopType": "cavalry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "fast_cavalry"
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_spear",
+      "equipment_light_armour"
+    ],
+    "selectionGroupIds": [
+      "high_elves_ellyrian_reavers_command"
+    ],
+    "defaultAttachments": [
+      {
+        "id": "mount",
+        "modelDefinitionId": "high_elves_elven_steed",
+        "role": "mount",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "high_elves_sword_master",
+    "name": "Sword Master",
+    "baseCost": 13,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 2,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "deflect_shots"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_great_weapon",
+      "equipment_heavy_armour"
+    ],
+    "selectionGroupIds": [
+      "high_elves_sword_masters_command",
+      "high_elves_magic_weapons_25",
+      "high_elves_magic_standard_50"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_white_lion",
+    "name": "White Lion",
+    "baseCost": 13,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 5,
+      "bs": 4,
+      "s": 4,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "strider",
+        "parameters": {
+          "terrain": "forests"
+        }
+      },
+      {
+        "ruleId": "stubborn"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_great_weapon",
+      "equipment_heavy_armour",
+      "equipment_lion_cloak"
+    ],
+    "selectionGroupIds": [
+      "high_elves_white_lions_command",
+      "high_elves_magic_weapons_25",
+      "high_elves_magic_standard_50"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_phoenix_guard",
+    "name": "Phoenix Guard",
+    "baseCost": 15,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 5,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 6,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "fear"
+      },
+      {
+        "ruleId": "witness_to_destiny"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_halberd",
+      "equipment_heavy_armour"
+    ],
+    "selectionGroupIds": [
+      "high_elves_phoenix_guard_command",
+      "high_elves_magic_weapons_25",
+      "high_elves_magic_standard_50"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_shadow_warrior",
+    "name": "Shadow Warrior",
+    "baseCost": 14,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 5,
+      "bs": 5,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "Dark Elves"
+        }
+      },
+      {
+        "ruleId": "scouts"
+      },
+      {
+        "ruleId": "skirmishers"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_longbow",
+      "equipment_light_armour"
+    ],
+    "selectionGroupIds": [
+      "high_elves_shadow_warriors_command",
+      "high_elves_magic_weapons_25"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_dragon_prince",
+    "name": "Dragon Prince",
+    "baseCost": 29,
+    "troopType": "cavalry",
+    "stats": {
+      "m": 5,
+      "ws": 5,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 6,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_lance",
+      "equipment_dragon_armour",
+      "equipment_shield"
+    ],
+    "selectionGroupIds": [
+      "high_elves_dragon_princes_command",
+      "high_elves_magic_weapon_armour_50",
+      "high_elves_magic_standard_50"
+    ],
+    "defaultAttachments": [
+      {
+        "id": "mount",
+        "modelDefinitionId": "high_elves_ithilmar_barded_elven_steed",
+        "role": "mount",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "high_elves_tiranoc_chariot_crew",
+    "name": "High Elf Crew",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": null,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": null,
+      "w": null,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_spear",
+      "equipment_longbow"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+
+  {
+    "id": "high_elves_tiranoc_chariot",
+    "name": "Tiranoc Chariot",
+    "baseCost": 70,
+    "troopType": "chariot",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": 5,
+      "t": 4,
+      "w": 4,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "impact_hits",
+        "parameters": {
+          "value": "D6"
+        }
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_chariot_armour_5"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "high_elves_tiranoc_chariot_crew",
+        "role": "crew",
+        "quantity": 2,
+        "costIncluded": true
+      },
+      {
+        "id": "steeds",
+        "modelDefinitionId": "high_elves_elven_steed",
+        "role": "pullingBeast",
+        "quantity": 2,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "high_elves_lion_chariot_crew",
+    "name": "Lion Charioteer",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": null,
+      "ws": 5,
+      "bs": 4,
+      "s": 4,
+      "t": null,
+      "w": null,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_great_weapon"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_war_lion",
+    "name": "War Lion",
+    "baseCost": 0,
+    "troopType": "warBeast",
+    "stats": {
+      "m": 8,
+      "ws": 5,
+      "bs": null,
+      "s": 5,
+      "t": null,
+      "w": null,
+      "i": 4,
+      "a": 2,
+      "ld": null
+    },
+    "rules": [],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_lion_chariot",
+    "name": "Lion Chariot",
+    "baseCost": 120,
+    "troopType": "chariot",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": 5,
+      "t": 4,
+      "w": 4,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "fear"
+      },
+      {
+        "ruleId": "stubborn"
+      },
+      {
+        "ruleId": "impact_hits",
+        "parameters": {
+          "value": "D6"
+        }
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_chariot_armour_4"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "high_elves_lion_chariot_crew",
+        "role": "crew",
+        "quantity": 2,
+        "costIncluded": true
+      },
+      {
+        "id": "lions",
+        "modelDefinitionId": "high_elves_war_lion",
+        "role": "pullingBeast",
+        "quantity": 2,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "high_elves_skycutter_crew",
+    "name": "Sea Guard Crew",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": null,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": null,
+      "w": null,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_spear",
+      "equipment_bow"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_swiftfeather_roc",
+    "name": "Swiftfeather Roc",
+    "baseCost": 0,
+    "troopType": "warBeast",
+    "stats": {
+      "m": 2,
+      "ws": 5,
+      "bs": null,
+      "s": 4,
+      "t": null,
+      "w": null,
+      "i": 4,
+      "a": 2,
+      "ld": null
+    },
+    "rules": [],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_skycutter",
+    "name": "Skycutter",
+    "baseCost": 95,
+    "troopType": "chariot",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": 5,
+      "t": 4,
+      "w": 4,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "impact_hits",
+        "parameters": {
+          "value": "D6"
+        }
+      },
+      {
+        "ruleId": "swiftstride"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_chariot_armour_4"
+    ],
+    "selectionGroupIds": [
+      "high_elves_skycutter_equipment"
+    ],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "high_elves_skycutter_crew",
+        "role": "crew",
+        "quantity": 3,
+        "costIncluded": true
+      },
+      {
+        "id": "roc",
+        "modelDefinitionId": "high_elves_swiftfeather_roc",
+        "role": "pullingBeast",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "high_elves_great_eagle",
+    "name": "Great Eagle",
+    "baseCost": 50,
+    "troopType": "monstrousBeast",
+    "stats": {
+      "m": 2,
+      "ws": 5,
+      "bs": 0,
+      "s": 4,
+      "t": 4,
+      "w": 3,
+      "i": 4,
+      "a": 2,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "stomp"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_bolt_thrower_crew",
+    "name": "Sea Guard Crew",
+    "baseCost": 0,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_eagle_claw_bolt_thrower",
+    "name": "Eagle Claw Bolt Thrower",
+    "baseCost": 70,
+    "troopType": "warMachine",
+    "stats": {
+      "m": null,
+      "ws": null,
+      "bs": null,
+      "s": null,
+      "t": 7,
+      "w": 2,
+      "i": null,
+      "a": null,
+      "ld": null
+    },
+    "rules": [],
+    "defaultSelectionIds": [
+      "equipment_repeater_bolt_thrower"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "crew",
+        "modelDefinitionId": "high_elves_bolt_thrower_crew",
+        "role": "crew",
+        "quantity": 2,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "high_elves_sister_of_avelorn",
+    "name": "Sister of Avelorn",
+    "baseCost": 14,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 5,
+      "bs": 5,
+      "s": 3,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour",
+      "equipment_bow_of_avelorn"
+    ],
+    "selectionGroupIds": [
+      "high_elves_sisters_of_avelorn_command",
+      "high_elves_magic_weapons_25"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_flamespyre_phoenix",
+    "name": "Flamespyre Phoenix",
+    "baseCost": 225,
+    "troopType": "monster",
+    "stats": {
+      "m": 2,
+      "ws": 5,
+      "bs": 0,
+      "s": 5,
+      "t": 5,
+      "w": 5,
+      "i": 4,
+      "a": 3,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "attuned_to_magic"
+      },
+      {
+        "ruleId": "fireborn"
+      },
+      {
+        "ruleId": "flaming_attacks"
+      },
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      },
+      {
+        "ruleId": "wake_of_fire"
+      },
+      {
+        "ruleId": "phoenix_reborn"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_frostheart_phoenix",
+    "name": "Frostheart Phoenix",
+    "baseCost": 240,
+    "troopType": "monster",
+    "stats": {
+      "m": 2,
+      "ws": 6,
+      "bs": 0,
+      "s": 6,
+      "t": 6,
+      "w": 5,
+      "i": 3,
+      "a": 4,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "attuned_to_magic"
+      },
+      {
+        "ruleId": "blizzard_aura"
+      },
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_natural_armour_5"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_prince",
+    "name": "Prince",
+    "baseCost": 140,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 7,
+      "bs": 7,
+      "s": 4,
+      "t": 3,
+      "w": 3,
+      "i": 8,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour"
+    ],
+    "selectionGroupIds": [
+      "high_elves_prince_weapons",
+      "high_elves_prince_armour",
+      "high_elves_prince_equipment",
+      "high_elves_magic_items_100",
+      "high_elves_prince_mounts",
+      "high_elves_mounted_great_eagle_upgrades",
+      "high_elves_mounted_griffon_upgrades"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_griffon",
+    "name": "Griffon",
+    "baseCost": 150,
+    "troopType": "monster",
+    "stats": {
+      "m": 6,
+      "ws": 5,
+      "bs": 0,
+      "s": 5,
+      "t": 5,
+      "w": 4,
+      "i": 5,
+      "a": 4,
+      "ld": 7
+    },
+    "rules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_sun_dragon",
+    "name": "Sun Dragon",
+    "baseCost": 235,
+    "troopType": "monster",
+    "stats": {
+      "m": 6,
+      "ws": 5,
+      "bs": 0,
+      "s": 5,
+      "t": 5,
+      "w": 5,
+      "i": 4,
+      "a": 4,
+      "ld": 7
+    },
+    "rules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      },
+      {
+        "ruleId": "fiery_breath"
+      },
+      {
+        "ruleId": "scaly_skin",
+        "parameters": {
+          "value": "3+"
+        }
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_moon_dragon",
+    "name": "Moon Dragon",
+    "baseCost": 300,
+    "troopType": "monster",
+    "stats": {
+      "m": 6,
+      "ws": 6,
+      "bs": 0,
+      "s": 6,
+      "t": 6,
+      "w": 6,
+      "i": 3,
+      "a": 5,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      },
+      {
+        "ruleId": "fiery_breath"
+      },
+      {
+        "ruleId": "scaly_skin",
+        "parameters": {
+          "value": "3+"
+        }
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_star_dragon",
+    "name": "Star Dragon",
+    "baseCost": 390,
+    "troopType": "monster",
+    "stats": {
+      "m": 6,
+      "ws": 7,
+      "bs": 0,
+      "s": 7,
+      "t": 7,
+      "w": 7,
+      "i": 2,
+      "a": 6,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      },
+      {
+        "ruleId": "fiery_breath"
+      },
+      {
+        "ruleId": "scaly_skin",
+        "parameters": {
+          "value": "3+"
+        }
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_noble",
+    "name": "Noble",
+    "baseCost": 70,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 6,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 7,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour"
+    ],
+    "selectionGroupIds": [
+      "high_elves_noble_weapons",
+      "high_elves_noble_armour",
+      "high_elves_noble_equipment",
+      "high_elves_magic_items_50",
+      "high_elves_noble_mounts",
+      "high_elves_mounted_great_eagle_upgrades",
+      "high_elves_mounted_griffon_upgrades",
+      "high_elves_battle_standard_bearer",
+      "high_elves_bsb_magic_standards"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_mage",
+    "name": "Mage",
+    "baseCost": 85,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 2,
+      "i": 5,
+      "a": 1,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "lileaths_blessing"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon"
+    ],
+    "selectionGroupIds": [
+      "high_elves_mage_wizard_level",
+      "high_elves_magic_lore",
+      "high_elves_wizard_magic_items_50",
+      "high_elves_mage_mounts"
+
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_archmage",
+    "name": "Archmage",
+    "baseCost": 185,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 3,
+      "i": 5,
+      "a": 1,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "lileaths_blessing"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon"
+    ],
+    "selectionGroupIds": [
+      "high_elves_archmage_wizard_level",
+      "high_elves_magic_lore",
+      "high_elves_wizard_magic_items_100",
+      "high_elves_archmage_mounts",
+      "high_elves_mounted_great_eagle_upgrades"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_anointed_of_asuryan",
+    "name": "Anointed of Asuryan",
+    "baseCost": 210,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 7,
+      "bs": 6,
+      "s": 4,
+      "t": 3,
+      "w": 3,
+      "i": 8,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "fear"
+      },
+      {
+        "ruleId": "immune_to_psychology"
+      },
+      {
+        "ruleId": "witness_to_destiny"
+      },
+      {
+        "ruleId": "blessings_of_asuryan"
+      },
+      {
+        "ruleId": "magic_resistance",
+        "parameters": {
+          "value": "2"
+        }
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_halberd",
+      "equipment_heavy_armour"
+    ],
+    "selectionGroupIds": [
+      "high_elves_magic_items_100",
+      "high_elves_anointed_mounts"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_loremaster_of_hoeth",
+    "name": "Loremaster of Hoeth",
+    "baseCost": 230,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 4,
+      "s": 4,
+      "t": 3,
+      "w": 3,
+      "i": 7,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "deflect_shots"
+      },
+      {
+        "ruleId": "loremaster_of_hoeth"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_great_weapon",
+      "equipment_heavy_armour",
+      "wizard_level_2"
+    ],
+    "selectionGroupIds": [
+      "high_elves_armoured_wizard_magic_items_100"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_lothern_sea_helm",
+    "name": "Lothern Sea Helm",
+    "baseCost": 100,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 6,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 7,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "naval_discipline"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_spear",
+      "equipment_light_armour",
+      "equipment_shield"
+    ],
+    "selectionGroupIds": [
+      "high_elves_sea_helm_equipment",
+      "high_elves_magic_items_50",
+      "high_elves_sea_helm_mounts",
+      "high_elves_battle_standard_bearer",
+      "high_elves_bsb_magic_standards"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_handmaiden_of_the_everqueen",
+    "name": "Handmaiden of the Everqueen",
+    "baseCost": 95,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 5,
+      "bs": 7,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 7,
+      "a": 2,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "quick_to_fire"
+      },
+      {
+        "ruleId": "quicksilver_shot"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_spear",
+      "equipment_light_armour",
+      "equipment_bow_of_avelorn"
+    ],
+    "selectionGroupIds": [
+      "high_elves_handmaiden_magic_items_50",
+      "high_elves_handmaiden_heirloom_items"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_malhandir",
+    "isSpecialCharacter": true,
+    "name": "Malhandir",
+    "baseCost": 0,
+    "troopType": "warBeast",
+    "stats": {
+      "m": 10,
+      "ws": 4,
+      "bs": 0,
+      "s": 4,
+      "t": 3,
+      "w": 1,
+      "i": 5,
+      "a": 2,
+      "ld": 7
+    },
+    "rules": [],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_tyrion",
+    "isSpecialCharacter": true,
+    "name": "Tyrion",
+    "baseCost": 410,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 9,
+      "bs": 7,
+      "s": 4,
+      "t": 3,
+      "w": 4,
+      "i": 10,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "defender_of_ulthuan"
+      }
+    ],
+    "defaultSelectionIds": [
+      "magic_item_sunfang",
+      "magic_item_dragon_armour_of_aenarion",
+      "magic_item_heart_of_avelorn"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": [
+      {
+        "id": "mount",
+        "modelDefinitionId": "high_elves_malhandir",
+        "role": "mount",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  },
+  {
+    "id": "high_elves_teclis",
+    "isSpecialCharacter": true,
+    "name": "Teclis",
+    "baseCost": 450,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 3,
+      "bs": 3,
+      "s": 2,
+      "t": 2,
+      "w": 3,
+      "i": 5,
+      "a": 1,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "lileaths_blessing"
+      },
+      {
+        "ruleId": "teclis_magic"
+      }
+    ],
+    "defaultSelectionIds": [
+      "magic_item_sword_of_teclis",
+      "magic_item_moon_staff_of_lileath",
+      "magic_item_scroll_of_hoeth",
+      "magic_item_war_crown_of_saphery"
+    ],
+    "selectionGroupIds": [
+      "high_elves_teclis_magic_lore"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_alarielle",
+    "isSpecialCharacter": true,
+    "name": "Alarielle the Radiant",
+    "baseCost": 350,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 5,
+      "s": 3,
+      "t": 3,
+      "w": 3,
+      "i": 6,
+      "a": 1,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "lileaths_blessing"
+      },
+      {
+        "ruleId": "boon_of_isha"
+      },
+      {
+        "ruleId": "chaos_bane"
+      },
+      {
+        "ruleId": "touch_of_the_everqueen"
+      },
+      {
+        "ruleId": "heirloom_magic_items"
+      },
+      {
+        "ruleId": "alarielle_magic"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "wizard_level_4",
+      "magic_item_shieldstone_of_isha",
+      "magic_item_stave_of_avelorn",
+      "magic_item_star_of_avelorn"
+    ],
+    "selectionGroupIds": [
+      "high_elves_alarielle_magic_lore"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_stormwing",
+    "isSpecialCharacter": true,
+    "name": "Stormwing",
+    "baseCost": 195,
+    "troopType": "monster",
+    "stats": {
+      "m": 6,
+      "ws": 6,
+      "bs": 0,
+      "s": 5,
+      "t": 5,
+      "w": 5,
+      "i": 7,
+      "a": 4,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_eltharion",
+    "isSpecialCharacter": true,
+    "name": "Eltharion the Grim",
+    "baseCost": 295,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 8,
+      "bs": 7,
+      "s": 4,
+      "t": 3,
+      "w": 3,
+      "i": 8,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "Orcs & Goblins"
+        }
+      },
+      {
+        "ruleId": "blood_oath"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_heavy_armour",
+      "equipment_longbow",
+      "magic_item_fangsword_of_eltharion",
+      "magic_item_helm_of_yvresse",
+      "magic_item_talisman_of_hoeth"
+    ],
+    "selectionGroupIds": [
+      "high_elves_battle_magic_lore",
+      "high_elves_eltharion_mounts"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_alith_anar",
+    "isSpecialCharacter": true,
+    "name": "Alith Anar",
+    "baseCost": 250,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 7,
+      "bs": 7,
+      "s": 4,
+      "t": 3,
+      "w": 3,
+      "i": 9,
+      "a": 4,
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "hatred",
+        "parameters": {
+          "target": "Dark Elves"
+        }
+      },
+      {
+        "ruleId": "scouts"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "equipment_light_armour",
+      "magic_item_moonbow",
+      "magic_item_stone_of_midnight",
+      "magic_item_shadow_crown"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_ashtari",
+    "isSpecialCharacter": true,
+    "name": "Ashtari",
+    "baseCost": 250,
+    "troopType": "monster",
+    "stats": {
+      "m": 2,
+      "ws": 6,
+      "bs": 0,
+      "s": 6,
+      "t": 6,
+      "w": 5,
+      "i": 3,
+      "a": 5,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "attuned_to_magic"
+      },
+      {
+        "ruleId": "blizzard_aura"
+      },
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "swiftstride"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_natural_armour_5"
+    ],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_caradryan",
+    "isSpecialCharacter": true,
+    "name": "Caradryan",
+    "baseCost": 170,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 6,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 7,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "witness_to_destiny"
+      },
+      {
+        "ruleId": "fear"
+      },
+      {
+        "ruleId": "magic_resistance",
+        "parameters": {
+          "value": "1"
+        }
+      },
+      {
+        "ruleId": "mark_of_asuryan"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_heavy_armour",
+      "magic_item_phoenix_blade"
+    ],
+    "selectionGroupIds": [
+      "high_elves_caradryan_mounts"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_korhil",
+    "isSpecialCharacter": true,
+    "name": "Korhil",
+    "baseCost": 150,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 6,
+      "bs": 6,
+      "s": 4,
+      "t": 3,
+      "w": 2,
+      "i": 7,
+      "a": 3,
+      "ld": 9
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "strider",
+        "parameters": {
+          "terrain": "forests"
+        }
+      },
+      {
+        "ruleId": "stubborn"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_heavy_armour",
+      "magic_item_chayal",
+      "magic_item_pelt_of_charandis"
+    ],
+    "selectionGroupIds": [
+      "high_elves_korhil_mounts"
+    ],
+    "defaultAttachments": []
+  },
+  {
+    "id": "high_elves_dragon_mage",
+    "name": "Dragon Mage of Caledor",
+    "baseCost": 350,
+    "troopType": "infantry",
+    "stats": {
+      "m": 5,
+      "ws": 4,
+      "bs": 4,
+      "s": 3,
+      "t": 3,
+      "w": 2,
+      "i": 6,
+      "a": 2,
+      "ld": 8
+    },
+    "rules": [
+      {
+        "ruleId": "always_strikes_first"
+      },
+      {
+        "ruleId": "martial_prowess"
+      },
+      {
+        "ruleId": "valour_of_ages"
+      },
+      {
+        "ruleId": "reckless"
+      },
+      {
+        "ruleId": "warrior_mage"
+      }
+    ],
+    "defaultSelectionIds": [
+      "equipment_hand_weapon",
+      "magic_lore_fire"
+    ],
+    "selectionGroupIds": [
+      "high_elves_mage_wizard_level",
+      "high_elves_dragon_mage_armour",
+      "high_elves_armoured_wizard_magic_items_50"
+    ],
+    "defaultAttachments": [
+      {
+        "id": "mount",
+        "modelDefinitionId": "high_elves_sun_dragon",
+        "role": "mount",
+        "quantity": 1,
+        "costIncluded": true
+      }
+    ]
+  }
+]

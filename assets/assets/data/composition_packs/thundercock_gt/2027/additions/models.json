@@ -1,0 +1,48 @@
+[
+  {
+    "id": "thundercock_giant",
+    "name": "The Thundercock Giant",
+    "baseCost": 0,
+    "troopType": "monster",
+    "stats": {
+      "m": 6,
+      "ws": 3,
+      "bs": 3,
+      "s": 6,
+      "t": 6,
+      "w": 6,
+      "i": 3,
+      "a": "*",
+      "ld": 10
+    },
+    "rules": [
+      {
+        "ruleId": "thundercock_giant_fall_over"
+      },
+      {
+        "ruleId": "thundercock_giant_special_attacks"
+      },
+      {
+        "ruleId": "immune_to_psychology"
+      },
+      {
+        "ruleId": "large_target"
+      },
+      {
+        "ruleId": "stubborn"
+      },
+      {
+        "ruleId": "terror"
+      },
+      {
+        "ruleId": "thunderstomp"
+      },
+      {
+        "ruleId": "thundercock_giant"
+      }
+    ],
+    "defaultSelectionIds": [],
+    "selectionGroupIds": [],
+    "defaultAttachments": []
+  }
+]

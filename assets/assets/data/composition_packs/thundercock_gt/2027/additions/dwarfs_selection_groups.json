@@ -1,0 +1,30 @@
+[
+  {
+    "id": "thundercock_dwarfs_thane_bearers",
+    "name": "Oath Stone or Shieldbearers",
+    "description": "A Thane may choose an Oath Stone or Shieldbearers.",
+    "minSelections": 0,
+    "maxSelections": 1,
+    "replaceOnSelection": true,
+    "options": [
+      {
+        "id": "oath_stone",
+        "selectionId": "equipment_dwarfs_oath_stone",
+        "cost": 25,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      },
+      {
+        "id": "shieldbearers",
+        "selectionId": "equipment_dwarfs_shieldbearers",
+        "cost": 40,
+        "costType": "fixed",
+        "minQuantity": 0,
+        "maxQuantity": 1,
+        "defaultQuantity": 0
+      }
+    ]
+  }
+]

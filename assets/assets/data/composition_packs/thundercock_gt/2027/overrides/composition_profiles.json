@@ -1,0 +1,14 @@
+[
+  {
+    "id": "amended_8th_edition",
+    "append": {
+      "prohibitedSelectionIds": [
+        "magic_item_crown_of_command",
+        "magic_item_fozzriks_folding_fortress"
+      ],
+      "referenceRuleIds": [
+        "thundercock_high_magic_lore_attribute"
+      ]
+    }
+  }
+]

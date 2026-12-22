@@ -1,0 +1,15 @@
+[
+  {
+    "id": "high_elves_alarielle_magic_lore",
+    "replace": {
+      "minSelections": 0,
+      "description": "Optional lore choices. Alarielle chooses her lores at the start of each game."
+    }
+  },
+  {
+    "id": "high_elves_teclis_magic_lore",
+    "replace": {
+      "description": "Declare High Magic or Battle Magic on the army list."
+    }
+  }
+]

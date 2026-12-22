@@ -1,0 +1,62 @@
+[
+  {
+    "id": "command_musician",
+    "name": "Musician",
+    "category": "command",
+    "tags": [
+      "musician"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "musician"
+      }
+    ]
+  },
+  {
+    "id": "command_standard_bearer",
+    "name": "Standard Bearer",
+    "category": "command",
+    "tags": [
+      "standard_bearer"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "standard_bearer"
+      }
+    ]
+  },
+  {
+    "id": "command_champion",
+    "name": "Champion",
+    "category": "command",
+    "tags": [
+      "champion"
+    ],
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "champion"
+      }
+    ]
+  },
+  {
+    "id": "command_battle_standard_bearer",
+    "name": "Battle Standard Bearer",
+    "category": "command",
+    "tags": [
+      "battle_standard_bearer"
+    ],
+    "summary": "The character carries the army's Battle Standard.",
+    "eligibility": {
+      "requiresCharacter": true
+    },
+    "effects": [
+      {
+        "type": "addRole",
+        "role": "battle_standard_bearer"
+      }
+    ]
+  }
+]

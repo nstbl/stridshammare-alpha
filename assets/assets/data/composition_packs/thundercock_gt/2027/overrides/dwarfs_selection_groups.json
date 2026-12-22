@@ -1,0 +1,63 @@
+[
+  {
+    "id": "dwarfs_thane_equipment",
+    "replace": {
+      "maxSelections": 2,
+      "options": [
+        {
+          "id": "dwarf_pistol",
+          "selectionId": "equipment_dwarf_pistol",
+          "cost": 6,
+          "costType": "fixed",
+          "minQuantity": 0,
+          "maxQuantity": 1,
+          "defaultQuantity": 0
+        },
+        {
+          "id": "shield",
+          "selectionId": "equipment_shield",
+          "cost": 3,
+          "costType": "fixed",
+          "minQuantity": 0,
+          "maxQuantity": 1,
+          "defaultQuantity": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "dwarfs_dwarf_lord_bearers",
+    "replace": {
+      "name": "Oath Stone or Bearers",
+      "options": [
+        {
+          "id": "oath_stone",
+          "selectionId": "equipment_dwarfs_oath_stone",
+          "cost": 25,
+          "costType": "fixed",
+          "minQuantity": 0,
+          "maxQuantity": 1,
+          "defaultQuantity": 0
+        },
+        {
+          "id": "shieldbearers",
+          "selectionId": "equipment_dwarfs_shieldbearers",
+          "cost": 40,
+          "costType": "fixed",
+          "minQuantity": 0,
+          "maxQuantity": 1,
+          "defaultQuantity": 0
+        },
+        {
+          "id": "throne_of_power",
+          "selectionId": "thundercock_dwarfs_lord_throne_of_power",
+          "cost": 150,
+          "costType": "fixed",
+          "minQuantity": 0,
+          "maxQuantity": 1,
+          "defaultQuantity": 0
+        }
+      ]
+    }
+  }
+]

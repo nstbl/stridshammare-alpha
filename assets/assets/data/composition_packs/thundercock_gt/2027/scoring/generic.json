@@ -1,0 +1,695 @@
+[
+  {
+    "id": "generic_expanded_character_allowance_once",
+    "name": "More than 25% in Lords or Heroes",
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "any",
+      "conditions": [
+        {
+          "type": "categoryPointsPercentage",
+          "operator": "gt",
+          "value": 25,
+          "categories": [
+            "lord"
+          ]
+        },
+        {
+          "type": "categoryPointsPercentage",
+          "operator": "gt",
+          "value": 25,
+          "categories": [
+            "hero"
+          ]
+        }
+      ]
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "red",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_expensive_units_red_each",
+    "name": "Non-character unit costing 750+ pts",
+    "target": {
+      "type": "unit"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "not",
+          "condition": {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "unitCategory",
+                "value": "lord"
+              },
+              {
+                "type": "unitCategory",
+                "value": "hero"
+              }
+            ]
+          }
+        },
+        {
+          "type": "unitPoints",
+          "operator": "gte",
+          "value": 750
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "red",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_lord_casters_army_threshold_once",
+    "name": "Two or more Lord-level casters (level 3+)",
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "count",
+      "scope": "army",
+      "target": {
+        "type": "model"
+      },
+      "operator": "gte",
+      "value": 2,
+      "condition": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "unitCategory",
+            "value": "lord"
+          },
+          {
+            "type": "wizardLevel",
+            "operator": "gte",
+            "value": 3
+          },
+          {
+            "type": "not",
+            "condition": {
+              "type": "count",
+              "scope": "target",
+              "target": {
+                "type": "model",
+                "definitionIds": [
+                  "dark_elves_morathi"
+                ]
+              },
+              "operator": "gte",
+              "value": 1
+            }
+          }
+        ]
+      }
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_death_wizards_non_infantry_each",
+    "name": "Character with 3+ Death spells (other troop types)",
+    "target": {
+      "type": "model"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "all",
+          "conditions": [
+            {
+              "type": "any",
+              "conditions": [
+                {
+                  "type": "unitCategory",
+                  "value": "lord"
+                },
+                {
+                  "type": "unitCategory",
+                  "value": "hero"
+                }
+              ]
+            },
+            {
+              "type": "magicLore",
+              "value": "lore_of_death"
+            },
+            {
+              "type": "wizardLevel",
+              "operator": "gte",
+              "value": 3
+            },
+            {
+              "type": "not",
+              "condition": {
+                "type": "count",
+                "scope": "target",
+                "target": {
+                  "type": "model",
+                  "definitionIds": [
+                    "dark_elves_morathi",
+                    "high_elves_teclis"
+                  ]
+                },
+                "operator": "gte",
+                "value": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "not",
+          "condition": {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "troopType",
+                "value": "infantry"
+              },
+              {
+                "type": "troopType",
+                "value": "monstrousInfantry"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_expensive_units_amber_each",
+    "name": "Non-character unit costing 600–749 pts",
+    "target": {
+      "type": "unit"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "not",
+          "condition": {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "unitCategory",
+                "value": "lord"
+              },
+              {
+                "type": "unitCategory",
+                "value": "hero"
+              }
+            ]
+          }
+        },
+        {
+          "type": "unitPoints",
+          "operator": "gte",
+          "value": 600
+        },
+        {
+          "type": "unitPoints",
+          "operator": "lt",
+          "value": 750
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_shadow_with_bs_shots_once",
+    "name": "Lore of Shadow with 40+ qualifying ranged models",
+    "target": {
+      "type": "army"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "count",
+          "scope": "army",
+          "target": {
+            "type": "model"
+          },
+          "operator": "gte",
+          "value": 1,
+          "condition": {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "magicLore",
+                "value": "lore_of_shadow"
+              },
+              {
+                "type": "hasRule",
+                "value": "loremaster_of_hoeth"
+              },
+              {
+                "type": "all",
+                "conditions": [
+                  {
+                    "type": "count",
+                    "scope": "target",
+                    "target": {
+                      "type": "model",
+                      "definitionIds": [
+                        "dark_elves_morathi"
+                      ]
+                    },
+                    "operator": "gte",
+                    "value": 1
+                  },
+                  {
+                    "type": "not",
+                    "condition": {
+                      "type": "any",
+                      "conditions": [
+                        {
+                          "type": "magicLore",
+                          "value": "lore_of_death"
+                        },
+                        {
+                          "type": "magicLore",
+                          "value": "dark_magic"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "count",
+          "scope": "army",
+          "target": {
+            "type": "model",
+            "modelLocations": [
+              "direct",
+              "attachment"
+            ]
+          },
+          "operator": "gte",
+          "value": 40,
+          "condition": {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "rangedWeapon",
+                "minimumRange": 24
+              },
+              {
+                "type": "all",
+                "conditions": [
+                  {
+                    "type": "rangedWeapon"
+                  },
+                  {
+                    "type": "any",
+                    "conditions": [
+                      {
+                        "type": "hasRule",
+                        "value": "skirmishers"
+                      },
+                      {
+                        "type": "count",
+                        "scope": "ownerUnit",
+                        "target": {
+                          "type": "unit"
+                        },
+                        "condition": {
+                          "type": "hasRule",
+                          "value": "skirmishers"
+                        },
+                        "operator": "gte",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "application": {
+      "type": "once"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "amber",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_death_wizards_infantry_each",
+    "name": "Character with 3+ Death spells (infantry or monstrous infantry)",
+    "target": {
+      "type": "model"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "all",
+          "conditions": [
+            {
+              "type": "any",
+              "conditions": [
+                {
+                  "type": "unitCategory",
+                  "value": "lord"
+                },
+                {
+                  "type": "unitCategory",
+                  "value": "hero"
+                }
+              ]
+            },
+            {
+              "type": "magicLore",
+              "value": "lore_of_death"
+            },
+            {
+              "type": "wizardLevel",
+              "operator": "gte",
+              "value": 3
+            },
+            {
+              "type": "not",
+              "condition": {
+                "type": "count",
+                "scope": "target",
+                "target": {
+                  "type": "model",
+                  "definitionIds": [
+                    "dark_elves_morathi",
+                    "high_elves_teclis"
+                  ]
+                },
+                "operator": "gte",
+                "value": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "troopType",
+              "value": "infantry"
+            },
+            {
+              "type": "troopType",
+              "value": "monstrousInfantry"
+            }
+          ]
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_dispel_scroll_each",
+    "name": "Dispel Scroll",
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "magic_item_dispel_scroll"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_standard_of_discipline_each",
+    "name": "Standard of Discipline",
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "magic_item_standard_of_discipline"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_power_stone_each",
+    "name": "Power Stone",
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "magic_item_power_stone"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_light_casters_after_second",
+    "name": "Light casters after the second",
+    "target": {
+      "type": "model"
+    },
+    "condition": {
+      "type": "any",
+      "conditions": [
+        {
+          "type": "magicLore",
+          "value": "lore_of_light"
+        },
+        {
+          "type": "hasRule",
+          "value": "loremaster_of_hoeth"
+        },
+        {
+          "type": "count",
+          "scope": "target",
+          "target": {
+            "type": "model",
+            "definitionIds": [
+              "high_elves_alarielle"
+            ]
+          },
+          "operator": "gte",
+          "value": 1
+        }
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 3
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_life_wizards_each",
+    "name": "Non-named wizard with 3+ Life spells",
+    "target": {
+      "type": "model"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "magicLore",
+          "value": "lore_of_life"
+        },
+        {
+          "type": "wizardLevel",
+          "operator": "gte",
+          "value": 3
+        },
+        {
+          "type": "isSpecialCharacter",
+          "value": false
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_expensive_units_green_each",
+    "name": "Non-character unit costing 450–599 pts",
+    "target": {
+      "type": "unit"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "not",
+          "condition": {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "unitCategory",
+                "value": "lord"
+              },
+              {
+                "type": "unitCategory",
+                "value": "hero"
+              }
+            ]
+          }
+        },
+        {
+          "type": "unitPoints",
+          "operator": "gte",
+          "value": 450
+        },
+        {
+          "type": "unitPoints",
+          "operator": "lt",
+          "value": 600
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "generic_loremaster_characters_each",
+    "name": "Character with Loremaster",
+    "target": {
+      "type": "model"
+    },
+    "condition": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "unitCategory",
+              "value": "lord"
+            },
+            {
+              "type": "unitCategory",
+              "value": "hero"
+            }
+          ]
+        },
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "hasRule",
+              "value": "loremaster"
+            },
+            {
+              "type": "hasRule",
+              "value": "loremaster_of_hoeth"
+            }
+          ]
+        },
+        {
+          "type": "not",
+          "condition": {
+            "type": "count",
+            "scope": "target",
+            "target": {
+              "type": "model",
+              "definitionIds": [
+                "dark_elves_morathi"
+              ]
+            },
+            "operator": "gte",
+            "value": 1
+          }
+        }
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "allowance",
+      "categoryId": "green",
+      "quantity": 1
+    }
+  }
+]

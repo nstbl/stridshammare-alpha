@@ -1,0 +1,39 @@
+[
+  {
+    "id": "custom_tournament",
+    "name": "Custom Tournament",
+    "description": "Original category allowances with an exception allowing a single Lord choice to exceed the Lord category maximum.",
+    "categoryLimits": {
+      "lord": {
+        "maxPercentage": 25,
+        "allowSingleChoiceOverMaximum": true
+      },
+      "hero": {
+        "maxPercentage": 25
+      },
+      "core": {
+        "minPercentage": 25
+      },
+      "special": {
+        "maxPercentage": 50
+      },
+      "rare": {
+        "maxPercentage": 25
+      }
+    },
+    "minNonCharacterUnits": 3,
+    "duplicateLimits": {
+      "special": 3,
+      "rare": 2
+    },
+    "roleLimits": {
+      "general": {
+        "minCount": 1,
+        "maxCount": 1
+      },
+      "battle_standard_bearer": {
+        "maxCount": 1
+      }
+    }
+  }
+]

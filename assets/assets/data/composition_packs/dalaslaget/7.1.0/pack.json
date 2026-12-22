@@ -1,0 +1,51 @@
+{
+  "id": "dalaslaget",
+  "version": "7.1.0",
+  "name": "Dalaslaget",
+  "supportedFactionIds": [
+    "high_elves",
+    "dark_elves",
+    "dwarfs"
+  ],
+  "schemaVersion": 1,
+  "baseCompositionProfileId": "custom_tournament",
+  "scoring": {
+    "initialScore": 0,
+    "divisor": 1,
+    "maximumScore": 5,
+    "maximumScoreSeverity": "info"
+  },
+  "files": {
+    "scoring": [
+      "scoring/generic.json",
+      "scoring/dark_elves.json",
+      "scoring/high_elves.json",
+      "scoring/dwarfs.json"
+    ],
+    "overrides": {
+      "compositionProfiles": [
+        "overrides/composition_profiles.json"
+      ],
+      "selections": [
+        "overrides/selections.json"
+      ],
+      "rules": [
+        "overrides/rules.json"
+      ],
+      "factions": [
+        "overrides/factions.json"
+      ]
+    },
+    "additions": {
+      "rules": [
+        "additions/rules.json"
+      ],
+      "models": [
+        "additions/models.json"
+      ],
+      "units": [
+        "additions/units.json"
+      ]
+    }
+  }
+}

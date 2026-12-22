@@ -1,0 +1,146 @@
+[
+  {
+    "id": "wizard_level_1",
+    "name": "Wizard Level 1",
+    "category": "magic",
+    "subcategory": "wizard_level",
+    "effects": [
+      {
+        "type": "setWizardLevel",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "id": "wizard_level_2",
+    "name": "Wizard Level 2",
+    "category": "magic",
+    "subcategory": "wizard_level",
+    "effects": [
+      {
+        "type": "setWizardLevel",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "id": "wizard_level_3",
+    "name": "Wizard Level 3",
+    "category": "magic",
+    "subcategory": "wizard_level",
+    "effects": [
+      {
+        "type": "setWizardLevel",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "id": "wizard_level_4",
+    "name": "Wizard Level 4",
+    "category": "magic",
+    "subcategory": "wizard_level",
+    "effects": [
+      {
+        "type": "setWizardLevel",
+        "level": 4
+      }
+    ]
+  },
+  {
+    "id": "magic_lore_fire",
+    "name": "Lore of Fire",
+    "category": "magic",
+    "subcategory": "magic_lore",
+    "effects": [
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_fire"
+      }
+    ]
+  },
+  {
+    "id": "magic_lore_beasts",
+    "name": "Lore of Beasts",
+    "category": "magic",
+    "subcategory": "magic_lore",
+    "effects": [
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_beasts"
+      }
+    ]
+  },
+  {
+    "id": "magic_lore_metal",
+    "name": "Lore of Metal",
+    "category": "magic",
+    "subcategory": "magic_lore",
+    "effects": [
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_metal"
+      }
+    ]
+  },
+  {
+    "id": "magic_lore_light",
+    "name": "Lore of Light",
+    "category": "magic",
+    "subcategory": "magic_lore",
+    "effects": [
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_light"
+      }
+    ]
+  },
+  {
+    "id": "magic_lore_life",
+    "name": "Lore of Life",
+    "category": "magic",
+    "subcategory": "magic_lore",
+    "effects": [
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_life"
+      }
+    ]
+  },
+  {
+    "id": "magic_lore_heavens",
+    "name": "Lore of Heavens",
+    "category": "magic",
+    "subcategory": "magic_lore",
+    "effects": [
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_heavens"
+      }
+    ]
+  },
+  {
+    "id": "magic_lore_shadow",
+    "name": "Lore of Shadow",
+    "category": "magic",
+    "subcategory": "magic_lore",
+    "effects": [
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_shadow"
+      }
+    ]
+  },
+  {
+    "id": "magic_lore_death",
+    "name": "Lore of Death",
+    "category": "magic",
+    "subcategory": "magic_lore",
+    "effects": [
+      {
+        "type": "setMagicLore",
+        "loreId": "lore_of_death"
+      }
+    ]
+  }
+]

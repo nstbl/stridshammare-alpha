@@ -1,0 +1,840 @@
+[
+  {
+    "id": "always_strikes_first",
+    "name": "Always Strikes First",
+    "source": "Main Rulebook, p. 66",
+    "summary": "Strike first in close combat, regardless of Iniative.",
+    "description": "Strike first in close combat, regardless of Initiative. In addition, re-roll misses if your Initiative is at least same as the opponent's, unless they also have this rule. Always Strikes Last cancels this rule."
+  },
+  {
+    "id": "always_strikes_last",
+    "name": "Always Strikes Last",
+    "source": "Main Rulebook, p. 66",
+    "summary": "Strike last in close combat, regardless of Iniative.",
+    "description": "Strike last in close combat regardless of Initiative. Opponents with the same rule strike simultaneously. Always Strikes First cancels this rule."
+  },
+  {
+    "id": "armour_piercing",
+    "name": "Armour Piercing",
+    "source": "Main Rulebook, p. 67",
+    "summary": "Attacks gain an additional -1 armour save penalty.",
+    "description": "Apply an extra -1 armour save modifier to applicable attacks, in addition to any modifier from Strength. If a model has a weapon with the Armour Piercing rule, only attacks made or shots fired with that weapon gain this effect."
+  },
+  {
+    "id": "breath_weapons",
+    "name": "Breath Weapons",
+    "source": "Main Rulebook, p. 67",
+    "summary": "A model with this rule can make a special attack once per game.",
+    "description": "Provided that the user is not in close combat, this rule can be used during its Shooting phase. Place the flame template with the narrow end touching the creature's mouth. All models that lie even partially under the template are automatically hit. If the user is in close combat, it can instead be used an additional close combat attack at its own Iniative. The user then inflicts 2D6 automatic hits on a single enemy unit in base contact."
+  },
+  {
+    "id": "devastating_charge",
+    "name": "Devastating Charge",
+    "source": "Main Rulebook, p.68",
+    "summary": "Gain +1 Attack when charging.",
+    "description": "A model with this rule gain one additional Attack during the turn in which they charge into combat."
+  },
+  {
+    "id": "ethereal",
+    "name": "Ethereal",
+    "source": "Main Rulebook, p. 68",
+    "summary": "Treat all terrain as open terrain and gain immunity from non-magical attacks.",
+    "description": "A model with this rule treat terrain as open for purposes of movement. They are not allowed to finish their movement inside impassible terrain. Models that are ethereal have magical attacks. In addition they can only be woudned by spells, magical attacks and magic weapons or effects. Finally, characters that are not themselves Ethereal are not permitted to join units that are.",
+    "grantedRules": [
+      {
+        "ruleId": "magical_attacks"
+      }
+    ]
+  },
+  {
+    "id": "fast_cavalry",
+    "name": "Fast Cavalry",
+    "source": "Main Rulebook, p. 69",
+    "summary": "Fast Cavalry have advanced movement is allowed to reform any number of times during its move.",
+    "description": "During movement, the unit may reform any number of times, including when marching. No individual model may move more than twice its Movement characteristic. If a character lacking Fast Cavalry joins the unit, it loses Fast Cavalry and its benefits until that character leaves.",
+    "grantedRules": [
+      {
+        "ruleId": "vanguard"
+      },
+      {
+        "ruleId": "feigned_flight"
+      },
+      {
+        "ruleId": "fire_on_the_move"
+      }
+    ]
+  },
+  {
+    "id": "extra_attack",
+    "name": "Extra Attack",
+    "source": "Main Rulebook, p. 69",
+    "parameterNames": [
+      "value"
+    ],
+    "parameterDefaults": {
+      "value": "1"
+    },
+    "summary": "Gain {value} extra Attack(s).",
+    "description": "Increase the model's Attacks characteristic by {value}. This rule is cumulative with having multiple instances of this rule."
+  },
+  {
+    "id": "fear",
+    "name": "Fear",
+    "source": "Main Rulebook, p. 69",
+    "parameterNames": [
+      "target"
+    ],
+    "parameterDefaults": {
+      "target": "all enemies"
+    },
+    "summary": "Causes Fear against {target}.",
+    "description": "At the beginning of each close combat round, eligible enemy units in contact must pass a Fear test or fight with Weapon Skill 1 for that round. This effect applies against {target}."
+  },
+  {
+    "id": "fight_in_extra_ranks",
+    "name": "Fight In Extra Ranks",
+    "source": "Main Rulebook, p. 69",
+    "parameterNames": [
+      "value"
+    ],
+    "parameterDefaults": {
+      "value": "1"
+    },
+    "summary": "Supporting attacks from {value} additional rank(s).",
+    "description": "The unit may make supporting attacks from {value} extra rank(s) in rounds when it did not charge, subject to normal supporting attack restrictions. This rule is cumulative with having multiple instances of this rule."
+  },
+  {
+    "id": "flaming_attacks",
+    "name": "Flaming Attacks",
+    "source": "Main Rulebook, p. 69",
+    "summary": "Attack with fire-based attacks, that causes fear in war beasts, cavalry and chariots.",
+    "description": "A model with this rule causes fear against war beasts, cavalry and chariots. In addition this rule negates Regeneration saves and causes additional damage against Flammable targets."
+  },
+  {
+    "id": "flammable",
+    "name": "Flammable",
+    "source": "Main Rulebook, p. 69",
+    "summary": "Vulnerable to flaming attacks.",
+    "description": "Each unsaved wound inflicted by a Flaming Attack causes twice the normal number of wounds."
+  },
+  {
+    "id": "fly",
+    "name": "Fly",
+    "source": "Main Rulebook, p. 70",
+    "summary": "May move through the air.",
+    "description": "A unit with this rule can move or charge, treating the entire move as taking place over open ground. It may not finish the move on top of another unit or in impassible terrain. A unit that makes a flying move or charge does so using a move of 10 as its Movement characteristic. A unit that is flying can match as normal, doubling its flying move to 20. Flyers always move on the ground when attempting to flee or pursue.",
+    "grantedRules": [
+      {
+        "ruleId": "swiftstride"
+      }
+    ]
+  },
+  {
+    "id": "flying_cavalry",
+    "name": "Flying Cavalry",
+    "source": "Main Rulebook, p. 70",
+    "summary": "Flying cavalry with skirmishing formation.",
+    "description": "Models with Flying Cavalry have the Fly and Fast Cavalry special rules.",
+    "grantedRules": [
+      {
+        "ruleId": "fly"
+      },
+      {
+        "ruleId": "fast_cavalry"
+      }
+    ]
+  },
+  {
+    "id": "frenzy",
+    "name": "Frenzy",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Extra Attack and compulsory aggression.",
+    "description": "Grants Extra Attack and Immune to Psychology. A frenzied unit must test to restrain compulsory charges and cannot normally restrain pursuit or overrun. Losing a round of combat removes Frenzy."
+  },
+  {
+    "id": "hatred",
+    "name": "Hatred",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "target"
+    ],
+    "parameterDefaults": {
+      "target": "all enemies"
+    },
+    "summary": "Re-roll failed hits against {target} in the first combat round.",
+    "description": "Re-roll failed rolls to hit in the first round of each close combat against {target}."
+  },
+  {
+    "id": "hover",
+    "name": "Hover",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Flying movement without marching.",
+    "description": "Use the Fly movement rules, but the model cannot march using its flying movement."
+  },
+  {
+    "id": "immune_to_psychology",
+    "name": "Immune to Psychology",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Automatically passes Fear, Terror and Panic tests.",
+    "description": "A unit with this immunity under the normal majority rule automatically passes Fear, Terror and Panic tests and cannot voluntarily flee as a charge reaction."
+  },
+  {
+    "id": "ignores_cover",
+    "name": "Ignores Cover",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "No cover penalty to hit.",
+    "description": "Applicable shooting attacks disregard to-hit modifiers for soft and hard cover."
+  },
+  {
+    "id": "impact_hits",
+    "name": "Impact Hits",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "value"
+    ],
+    "summary": "Inflicts {value} automatic charge hits.",
+    "description": "On a successful charge into combat, resolve {value} automatic hits at the model's Strength before ordinary close combat attacks, subject to the normal targeting restrictions."
+  },
+  {
+    "id": "killing_blow",
+    "name": "Killing Blow",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "value"
+    ],
+    "parameterDefaults": {
+      "value": "6"
+    },
+    "parameterOptions": {
+      "value": [
+        "5+",
+        "6"
+      ]
+    },
+    "summary": "Natural wound rolls of {value} may kill outright.",
+    "description": "An unmodified wound roll of {value} kills eligible infantry, cavalry or war beast targets outright, ignoring armour and Regeneration. Ward saves remain available. Normally this applies in close combat only, unless the attack explicitly specifies Killing Blow."
+  },
+  {
+    "id": "heroic_killing_blow",
+    "name": "Heroic Killing Blow",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "target"
+    ],
+    "parameterDefaults": {
+      "target": "all enemies"
+    },
+    "summary": "Killing Blow against any troop type among {target}.",
+    "description": "Works like Killing Blow but removes the normal troop-type restriction. This special rule applies against {target}. Ward saves remain available."
+  },
+  {
+    "id": "large_target",
+    "name": "Large Target",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Towering model with extended command reach.",
+    "description": "Large Targets cannot claim cover from obstacles. A General or Battle Standard Bearer that is a Large Target, or rides one, extends its relevant command range to 18 inches."
+  },
+  {
+    "id": "loremaster",
+    "name": "Loremaster",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "lore"
+    ],
+    "summary": "Knows every spell of {lore}.",
+    "description": "The wizard knows all spells in the specified lore rather than randomly generating spells from it."
+  },
+  {
+    "id": "magic_resistance",
+    "name": "Magic Resistance",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "value"
+    ],
+    "parameterOptions": {
+      "value": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "summary": "Improves ward saves against spell damage by {value}.",
+    "description": "Improve the ward save against wounds caused by spells by {value}, or create a ward save if none exists. A unit uses the highest applicable Magic Resistance value rather than adding them together."
+  },
+  {
+    "id": "monster_and_handlers",
+    "name": "Monster and Handlers",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Monster shares incoming hits with handlers.",
+    "description": "Use the monster's profile for attacks against the group. After failed saves, allocate wounds using the handler rule's randomization; on 5 or 6 a handler is removed instead. Handlers are not ordinary independently targeted models."
+  },
+  {
+    "id": "move_or_fire",
+    "name": "Move or Fire",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Cannot shoot after moving.",
+    "description": "A weapon with this rule cannot shoot in a turn in which its bearer moved, subject to specific exceptions."
+  },
+  {
+    "id": "multiple_shots",
+    "name": "Multiple Shots",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "value"
+    ],
+    "summary": "May fire {value} shots.",
+    "description": "Choose between firing one shot normally or {value} shots with an additional -1 to hit; models in the unit must use the same firing mode."
+  },
+  {
+    "id": "multiple_wounds",
+    "name": "Multiple Wounds",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "value"
+    ],
+    "summary": "Each unsaved wound inflicts {value} wounds.",
+    "description": "After saves, multiply each applicable unsaved wound by {value}, rolling separately where random. Excess wounds normally do not transfer to other models."
+  },
+  {
+    "id": "poisoned_attacks",
+    "name": "Poisoned Attacks",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Natural hit rolls of 6 automatically wound.",
+    "description": "An eligible unmodified hit roll of 6 wounds without a wound roll. Saves still apply; poison does not work when shooting requires a 7+ to hit."
+  },
+  {
+    "id": "quick_to_fire",
+    "name": "Quick to Fire",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "No moving-and-shooting penalty.",
+    "description": "Ignore the normal shooting penalty for moving and permit Stand and Shoot even if the charging enemy starts too close for an ordinary reaction."
+  },
+  {
+    "id": "random_attacks",
+    "name": "Random Attacks",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "value"
+    ],
+    "summary": "Attack count is {value}.",
+    "description": "Roll the specified dice expression to determine the model's Attacks when it fights, following the normal timing for random characteristics."
+  },
+  {
+    "id": "random_movement",
+    "name": "Random Movement",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "value"
+    ],
+    "summary": "Moves {value} inches randomly determined.",
+    "description": "Choose a direction and roll the specified distance in compulsory movement. Contact with an enemy can count as a charge; ordinary declared charges and marching are not allowed."
+  },
+  {
+    "id": "regeneration",
+    "name": "Regeneration",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "value"
+    ],
+    "parameterDefaults": {
+      "value": "4+"
+    },
+    "parameterOptions": {
+      "value": [
+        "2+",
+        "3+",
+        "4+",
+        "5+",
+        "6+"
+      ]
+    },
+    "summary": "{value} Regeneration save.",
+    "description": "May attempt a {value} Regeneration save against eligible wounds instead of a ward save, after armour saves. Flaming Attacks bypass it and can disable it for the rest of the phase."
+  },
+  {
+    "id": "requires_two_hands",
+    "name": "Requires Two Hands",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Cannot use a shield in melee with this weapon.",
+    "description": "While fighting with this weapon, the wielder cannot use a shield or another weapon alongside it."
+  },
+  {
+    "id": "scaly_skin",
+    "name": "Scaly Skin",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "value"
+    ],
+    "parameterOptions": {
+      "value": [
+        "2+",
+        "3+",
+        "4+",
+        "5+",
+        "6+"
+      ]
+    },
+    "summary": "Provides a {value} armour save.",
+    "description": "Provides a natural armour save of {value}, which can combine with other armour under the normal armour rules."
+  },
+  {
+    "id": "sea_creature",
+    "name": "Sea Creature",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Adapted to water terrain.",
+    "description": "Treat water features as open terrain for movement. The rule can also restrict a unit's ability to claim rank-based combat benefits while in water under the terrain rules."
+  },
+  {
+    "id": "slow_to_fire",
+    "name": "Slow to Fire",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Cannot Stand and Shoot.",
+    "description": "A weapon with this rule cannot be used for a Stand and Shoot charge reaction."
+  },
+  {
+    "id": "sniper",
+    "name": "Sniper",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "May target individual models with shooting.",
+    "description": "May select a specific visible model in a unit as a shooting target, normally at an additional -1 to hit, rather than using ordinary hit allocation. Look Out Sir does not protect against this attack."
+  },
+  {
+    "id": "stomp",
+    "name": "Stomp",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "One automatic hit against eligible enemies.",
+    "description": "Resolve one automatic hit at the model's Strength with Always Strikes Last against infantry, war beasts or swarms in contact."
+  },
+  {
+    "id": "thunderstomp",
+    "name": "Thunderstomp",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "D6 automatic hits against eligible enemies.",
+    "description": "Resolve a Stomp that inflicts D6 hits instead of one."
+  },
+  {
+    "id": "strider",
+    "name": "Strider",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "terrain"
+    ],
+    "parameterDefaults": {
+      "terrain": "all terrain"
+    },
+    "summary": "Avoids dangerous terrain tests in {terrain}.",
+    "description": "Automatically pass Dangerous Terrain tests for {terrain} covered by this rule."
+  },
+  {
+    "id": "stubborn",
+    "name": "Stubborn",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Uses unmodified Leadership for Break tests.",
+    "description": "Take Break tests without applying the penalty for losing combat, following the normal rules for available Leadership values."
+  },
+  {
+    "id": "stupidity",
+    "name": "Stupidity",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "May fail to act normally.",
+    "description": "If not in combat, test Leadership at the start of the turn. Failure forces compulsory movement straight ahead by D6 inches and restricts other actions for the turn. Stupid models also have Immune to Psychology."
+  },
+  {
+    "id": "swiftstride",
+    "name": "Swiftstride",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Improved charge, flee and pursuit rolls.",
+    "description": "Roll three D6 and discard the lowest when determining charge distance, fleeing or pursuing, instead of the ordinary two dice."
+  },
+  {
+    "id": "skirmishers",
+    "name": "Skirmishers",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Loose formation and flexible movement.",
+    "description": "Use a loose formation, free reforms and shooting after marching. Enemy shooting suffers a -1 to hit penalty; the unit cannot claim ordinary rank bonuses or disrupt enemies."
+  },
+  {
+    "id": "terror",
+    "name": "Terror",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "target"
+    ],
+    "parameterDefaults": {
+      "target": "all enemies"
+    },
+    "summary": "Causes Terror against {target}.",
+    "description": "When charged by a Terror-causing enemy, eligible targets must pass a Panic test or flee. Terror also includes Fear, with special interactions between Fear- and Terror-causing models. This effect applies against {target}."
+  },
+  {
+    "id": "unbreakable",
+    "name": "Unbreakable",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Never breaks from combat.",
+    "description": "Automatically passes Break tests and has Immune to Psychology. Normal restrictions prevent joining incompatible units."
+  },
+  {
+    "id": "unstable",
+    "name": "Unstable",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Loses extra wounds when defeated in combat.",
+    "description": "Suffer additional wounds equal to the amount by which the unit loses combat, without armour, ward or Regeneration saves. Battle Standard Bearers can reduce this loss where applicable."
+  },
+  {
+    "id": "volley_fire",
+    "name": "Volley Fire",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Rear ranks may contribute to shooting.",
+    "description": "When eligible to use Volley Fire, the first two ranks shoot normally and half the models in each further rank may shoot, rounding up. Cannot use it after moving or for Stand and Shoot."
+  },
+  {
+    "id": "ambushers",
+    "name": "Ambushers",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Enters the battlefield from reserve.",
+    "description": "Begin off the battlefield. Starting on turn two, roll for arrival; on 3+ enter from an eligible battlefield edge using the reinforcement rules."
+  },
+  {
+    "id": "scouts",
+    "name": "Scouts",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Deploys after normal units.",
+    "description": "Deploy after ordinary deployment, either in the deployment zone or more than 12 inches from enemies. First-turn charging is restricted for Scouts deployed outside their own zone."
+  },
+  {
+    "id": "vanguard",
+    "name": "Vanguard",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Pre-game move of up to 12 inches.",
+    "description": "After deployment, make a move of up to 12 inches without approaching within 12 inches of enemies. Units that use this move cannot charge in the first turn if their side goes first."
+  },
+  {
+    "id": "ward_save",
+    "name": "Ward Save",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "value",
+      "against"
+    ],
+    "parameterDefaults": {
+      "against": "all eligible wounds"
+    },
+    "parameterOptions": {
+      "value": [
+        "2++",
+        "3++",
+        "4++",
+        "5++",
+        "6++"
+      ]
+    },
+    "summary": "{value} Ward save against {against}.",
+    "description": "Provides a {value} Ward save against {against}. Ward saves are not modified by Strength. If multiple Ward saves apply, use the best applicable save."
+  },
+  {
+    "id": "bonus_to_hit",
+    "name": "Bonus To Hit",
+    "parameterNames": [
+      "value"
+    ],
+    "parameterDefaults": {
+      "value": "1"
+    },
+    "summary": "+{value} To Hit.",
+    "description": "Attacks affected by this rule receive a +{value} modifier to their To Hit rolls."
+  },
+  {
+    "id": "permanent_frenzy",
+    "name": "Permanent Frenzy",
+    "summary": "Frenzy cannot be lost.",
+    "description": "The bearer has Frenzy and cannot lose it as a result of losing a round of close combat."
+  },
+  {
+    "id": "attack_at_initiative",
+    "name": "Attack at Initiative",
+    "parameterNames": [
+      "value"
+    ],
+    "summary": "Attacks at Initiative {value}.",
+    "description": "Attacks affected by this rule are resolved at Initiative {value}, subject to other applicable combat rules."
+  },
+  {
+    "id": "wound_on_or_better",
+    "name": "Minimum To Wound",
+    "parameterNames": [
+      "value"
+    ],
+    "summary": "Wounds on {value} or better.",
+    "description": "Attacks affected by this rule wound on the specified roll unless they would normally wound on a lower roll."
+  },
+  {
+    "id": "spellthieving",
+    "name": "Spellthieving",
+    "summary": "Unsaved wounds can remove spells.",
+    "description": "A Wizard wounded by this weapon loses a randomly determined spell for each unsaved wound suffered."
+  },
+  {
+    "id": "inflict_stupidity",
+    "name": "Inflict Stupidity",
+    "summary": "Wounded characters and monsters suffer Stupidity.",
+    "description": "An enemy character or monster that suffers an unsaved wound from this weapon gains Stupidity for the remainder of the battle."
+  },
+  {
+    "id": "reduce_attacks_on_wound",
+    "name": "Reduce Attacks on Wound",
+    "parameterNames": [
+      "value"
+    ],
+    "parameterDefaults": {
+      "value": "1"
+    },
+    "summary": "Reduces the target's Attacks by {value} per unsaved wound.",
+    "description": "An enemy character or monster reduces its Attacks characteristic by {value} for each unsaved wound suffered from this weapon, to a minimum of 1, for the remainder of the battle."
+  },
+  {
+    "id": "no_inspiring_presence",
+    "name": "No Inspiring Presence",
+    "summary": "Cannot benefit from Inspiring Presence.",
+    "description": "Affected models cannot substitute the General's Leadership for their own through Inspiring Presence."
+  },
+  {
+    "id": "tricksters_helm",
+    "name": "Trickster's Helm",
+    "summary": "Successful To Wound rolls against the wearer must be rerolled.",
+    "description": "Attacks against the wearer must reroll successful rolls to wound.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "helm_of_discord",
+    "name": "Helm of Discord",
+    "summary": "May prevent an enemy character from attacking in close combat.",
+    "description": "At the beginning of each Close Combat phase, select an enemy character in contact with the bearer or the bearer's unit. A failed Leadership test prevents that character from attacking and makes attacks against that character hit automatically for the phase.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "glittering_scales",
+    "name": "Glittering Scales",
+    "summary": "Enemies suffer -1 To Hit against the wearer in close combat.",
+    "description": "Close combat attacks directed against the wearer suffer a -1 modifier to their To Hit rolls.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "shield_of_ptolos",
+    "name": "Shield of Ptolos",
+    "summary": "1+ Armour save against shooting attacks.",
+    "description": "Against shooting attacks, the bearer uses a base armour save of 1+, subject to applicable attack modifiers.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "charmed_shield",
+    "name": "Charmed Shield",
+    "summary": "One use only. Negates the first hit on a 2+.",
+    "description": "The first hit suffered by the bearer is ignored on a D6 roll of 2 or higher. This benefit can only be used once per battle.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "ignores_armour_saves",
+    "name": "Ignores Armour Saves",
+    "summary": "Armour saves are not permitted. Applies to: {condition}.",
+    "description": "Wounds inflicted by applicable attacks cannot be prevented by Armour saves. This effect applies to {condition}.",
+    "parameterNames": [
+      "condition"
+    ],
+    "parameterDefaults": {
+      "condition": "all applicable attacks"
+    },
+    "source": "Rulebook"
+  },
+  {
+    "id": "paired_weapons",
+    "name": "Paired Weapons",
+    "summary": "Requires Two Hands and Extra Attack.",
+    "description": "The weapons are wielded as a pair, occupying both hands and granting an additional Attack.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "fixed_weapon_skill",
+    "name": "Fixed Weapon Skill",
+    "parameterNames": [
+      "value"
+    ],
+    "summary": "Weapon Skill {value}.",
+    "description": "The bearer has a Weapon Skill characteristic of {value}.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "sword_of_anti_heroes",
+    "name": "Sword of Anti-Heroes",
+    "summary": "+1 Strength and Attack per enemy character in base contact.",
+    "description": "At the beginning of each round of close combat, count enemy characters in contact with the bearer or the bearer's unit. The bearer gains one point of Strength and one Attack for each until that combat round ends.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "strength_bonus_on_charge",
+    "name": "Strength Bonus on Charge",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "parameterNames": [
+      "value"
+    ],
+    "summary": "+{value} Strength when charging.",
+    "description": "Attacks made with this weapon receive a +{value} Strength bonus during the turn in which the wielder charges."
+  },
+  {
+    "id": "parry",
+    "name": "Parry",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "{value} Ward save against eligible close combat attacks.",
+    "description": "A model fighting with an eligible weapon and shield on foot receives a {value} Ward save against eligible close combat attacks from its front. Ordinary Parry requires a hand weapon. Parry cannot be used against attacks from the flank or rear, Impact Hits or Stomp attacks. Frenzied and mounted models cannot Parry.",
+    "parameterNames": [
+      "value",
+      "weaponRequirement"
+    ],
+    "parameterDefaults": {
+      "value": "6++",
+      "weaponRequirement": "handWeapon"
+    },
+    "parameterOptions": {
+      "value": [
+        "2++",
+        "3++",
+        "4++",
+        "5++",
+        "6++"
+      ],
+      "weaponRequirement": [
+        "handWeapon",
+        "oneHanded"
+      ]
+    }
+  },
+  {
+    "id": "fireborn",
+    "name": "Fireborn",
+    "summary": "{value} Ward save against {against}.",
+    "description": "Models with this special rule receive a {value} Ward save against attacks that have the {against} special rule.",
+    "parameterNames": [
+      "value",
+      "against"
+    ],
+    "parameterDefaults": {
+      "value": "2++",
+      "against": "Flaming Attacks"
+    },
+    "parameterOptions": {
+      "value": [
+        "2++"
+      ],
+      "against": [
+        "Flaming Attacks"
+      ]
+    },
+    "relatedRuleIds": [
+      "ward_save"
+    ],
+    "grantedRules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "{value}",
+          "against": "{against}"
+        }
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "reroll_failed_armour_saves",
+    "name": "Re-roll Failed Armour Saves",
+    "summary": "Re-roll failed Armour saves.",
+    "description": "The model may re-roll failed Armour saves.",
+    "source": "Rulebook"
+  },
+  {
+    "id": "fiery_breath",
+    "name": "Fiery Breath",
+    "source": "High Elves / Dark Elves",
+    "summary": "Strength 4 Breath Weapon with Flaming Attacks.",
+    "description": "The model has a Strength 4 Breath Weapon with the Flaming Attacks special rule.",
+    "grantedRules": [
+      {
+        "ruleId": "breath_weapons"
+      }
+    ]
+  },
+  {
+    "id": "magical_attacks",
+    "name": "Magical Attacks",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Attacks affected by this rule are magical.",
+    "description": "Attacks affected by this special rule count as magical attacks when resolving interactions with other rules and protective effects."
+  },
+  {
+    "id": "immune_to_fear",
+    "name": "Immunity to Fear",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Immune to the effects of Fear.",
+    "description": "Models affected by this rule are immune to Fear. This immunity does not independently grant immunity to Terror or Panic."
+  },
+  {
+    "id": "immune_to_terror",
+    "name": "Immunity to Terror",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook",
+    "summary": "Immune to the effects of Terror.",
+    "description": "Models affected by this rule are immune to Terror. This immunity does not independently grant immunity to Panic."
+  },
+  {
+    "id": "feigned_flight",
+    "name": "Feigned Flight",
+    "summary": "May move and shoot after rallying from a chosen flee charge reaction.",
+    "description": "If the unit fled as its chosen response to a charge and rallies at the beginning of its next turn, it may reform and then move in the remaining moves phase. It may also shoot, counting as having moved. Being caught by a charging enemy still destroys the unit.",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook"
+  },
+  {
+    "id": "fire_on_the_move",
+    "name": "Fire on the Move",
+    "summary": "May shoot after marching or reforming.",
+    "description": "The unit may fire missile weapons after marching or reforming, provided those weapons do not have Move or Fire. Apply the usual moving-and-shooting To Hit penalty.",
+    "source": "Warhammer Fantasy: 8th Edition — Main Rulebook"
+  },
+  {
+    "id": "automatic_wounds",
+    "name": "Automatic Wounds",
+    "summary": "Successful hits wound without a roll to wound.",
+    "description": "When an attack affected by this rule hits, it wounds without a separate wound roll. Resolve applicable saves as usual.",
+    "source": "Shared weapon effect"
+  },
+  {
+    "id": "reroll_failed_to_wound",
+    "name": "Re-roll Failed To Wound Rolls",
+    "summary": "Re-roll failed wound rolls.",
+    "description": "When resolving attacks affected by this rule, re-roll unsuccessful To Wound rolls, subject to the normal restrictions on re-rolls.",
+    "source": "Shared weapon effect"
+  },
+  {
+    "id": "reroll_failed_melee_to_wound",
+    "name": "Re-roll Failed Melee To Wound Rolls",
+    "summary": "Re-roll unsuccessful wound rolls in close combat.",
+    "description": "When resolving melee attacks affected by this rule, re-roll failed To Wound rolls. This effect does not apply to ranged attacks.",
+    "source": "Shared combat effect"
+  },
+  {
+    "id": "bonus_to_wound",
+    "name": "Bonus To Wound",
+    "summary": "+{value} To Wound.",
+    "description": "Modify the wound roll for attacks affected by this rule by +{value}, subject to the normal restrictions on wound rolls.",
+    "source": "Shared combat effect",
+    "parameterNames": [
+      "value"
+    ],
+    "parameterDefaults": {
+      "value": "1"
+    }
+  },
+  {
+    "id": "immune_to_killing_blow",
+    "name": "Immunity to Killing Blow",
+    "summary": "Immune to Killing Blow and Heroic Killing Blow.",
+    "description": "A hit that would slay this model outright through either of these rules instead inflicts a normal wound. Resolve the usual applicable saves.",
+    "source": "Shared combat effect"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "high_elves",
+    "append": {
+      "unitIds": [
+        "thundercock_giant"
+      ]
+    }
+  },
+  {
+    "id": "dark_elves",
+    "append": {
+      "unitIds": [
+        "thundercock_giant"
+      ]
+    }
+  },
+  {
+    "id": "dwarfs",
+    "append": {
+      "unitIds": [
+        "thundercock_giant"
+      ]
+    }
+  }
+]

@@ -1,0 +1,57 @@
+
+[
+  {
+    "id": "fireball",
+    "name": "Fireball",
+    "summary": "Magic missile inflicting Strength 4 hits.",
+    "description": "A magic missile that inflicts a number of Strength 4 hits determined by its casting variant.",
+    "source": "Rulebook",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 5,
+        "range": 24,
+        "summary": "D6 Strength 4 hits.",
+        "description": "The target suffers D6 Strength 4 hits."
+      },
+      {
+        "id": "boosted",
+        "castingValue": 10,
+        "range": 36,
+        "summary": "2D6 Strength 4 hits.",
+        "description": "The target suffers 2D6 Strength 4 hits."
+      },
+      {
+        "id": "greater",
+        "castingValue": 18,
+        "range": 48,
+        "summary": "3D6 Strength 4 hits.",
+        "description": "The target suffers 3D6 Strength 4 hits."
+      }
+    ]
+  },
+  {
+    "id": "soulblight",
+    "name": "Soulblight",
+    "summary": "Hex that reduces Strength and Toughness by 1.",
+    "description": "A Lore of Death hex. Affected enemies have one less Strength and Toughness, neither below 1, until the beginning of the caster's next Magic phase.",
+    "source": "Rulebook — Lore of Death",
+    "variants": [
+      {
+        "id": "base",
+        "castingValue": 9,
+        "range": 24,
+        "summary": "One enemy unit.",
+        "description": "Apply the characteristic penalties to the target unit."
+      },
+      {
+        "id": "boosted",
+        "castingValue": 18,
+        "range": 24,
+        "rangeText": "All enemies within 24\"",
+        "summary": "All enemy units within range.",
+        "description": "Apply the characteristic penalties to every enemy unit within 24 inches."
+      }
+    ]
+  }
+]

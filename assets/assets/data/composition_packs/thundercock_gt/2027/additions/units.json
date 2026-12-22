@@ -1,0 +1,24 @@
+[
+  {
+    "id": "thundercock_giant",
+    "name": "The Thundercock Giant",
+    "description": "Optional free Giant in addition to the submitted army; it is worth no victory points when destroyed.",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": 1,
+    "modelSlots": [
+      {
+        "id": "giant",
+        "modelDefinitionId": "thundercock_giant",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [],
+    "maxPerArmy": 1,
+    "countsTowardsMinimumArmyUnits": false
+  }
+]

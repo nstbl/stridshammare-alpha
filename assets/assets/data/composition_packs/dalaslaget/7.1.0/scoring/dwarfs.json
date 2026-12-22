@@ -1,0 +1,357 @@
+[
+  {
+    "id": "dwarfs_war_machines_after_third",
+    "name": "War machines after the third (excluding Anvils of Doom)",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_bolt_thrower",
+        "dwarfs_grudge_thrower",
+        "dwarfs_cannon",
+        "dwarfs_organ_gun",
+        "dwarfs_flame_cannon"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 4
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dwarfs_master_engineers_after_first",
+    "name": "Master Engineers after the first",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_master_engineer"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 2
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dwarfs_gyrocopters_after_second",
+    "name": "Gyrocopters after the second",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_gyrocopter"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 3
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dwarfs_slayers_large_first",
+    "name": "First unit of 20+ Slayers",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_slayers"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "gte",
+      "value": 20
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 1,
+      "through": 1
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "dwarfs_warriors_large_first",
+    "name": "First unit of 20+ Dwarf Warriors",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_warriors"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "gte",
+      "value": 20
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 1,
+      "through": 1
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "dwarfs_miners_large_each",
+    "name": "Units of 20+ Miners",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_miners"
+      ]
+    },
+    "condition": {
+      "type": "unitSize",
+      "operator": "gte",
+      "value": 20
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "dwarfs_runic_war_machines_after_second",
+    "name": "War machines with engineering runes after the second",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_bolt_thrower",
+        "dwarfs_grudge_thrower",
+        "dwarfs_cannon",
+        "dwarfs_organ_gun",
+        "dwarfs_flame_cannon"
+      ]
+    },
+    "condition": {
+      "type": "count",
+      "scope": "target",
+      "target": {
+        "type": "selection",
+        "definitionIds": [
+          "dwarfs_rune_of_burning",
+          "dwarfs_rune_of_penetrating",
+          "dwarfs_master_rune_of_disguise",
+          "dwarfs_master_rune_of_immolation",
+          "dwarfs_rune_of_accuracy",
+          "dwarfs_rune_of_forging",
+          "dwarfs_flakksons_rune_of_seeking",
+          "dwarfs_stalwart_rune"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 3
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_spellbreaking_after_second",
+    "name": "Runes of Spellbreaking after the second",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "dwarfs_rune_of_spellbreaking"
+      ]
+    },
+    "application": {
+      "type": "ordinalRange",
+      "from": 3
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dwarfs_rune_of_stoicism_each",
+    "name": "Rune of Stoicism",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "selection",
+      "definitionIds": [
+        "dwarfs_rune_of_stoicism"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dwarfs_hammerers_with_groth_one_eye_each",
+    "name": "Hammerers with the Master Rune of Groth One Eye",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_hammerers"
+      ]
+    },
+    "condition": {
+      "type": "count",
+      "scope": "target",
+      "target": {
+        "type": "selection",
+        "definitionIds": [
+          "dwarfs_master_rune_of_groth_one_eye"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dwarfs_runelord_with_anvil_each",
+    "name": "Runelord with Anvil of Doom",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_runelord"
+      ]
+    },
+    "condition": {
+      "type": "count",
+      "scope": "target",
+      "target": {
+        "type": "selection",
+        "definitionIds": [
+          "equipment_dwarfs_anvil_of_doom"
+        ]
+      },
+      "operator": "gte",
+      "value": 1
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 2
+    }
+  },
+  {
+    "id": "dwarfs_grimm_burloksson_each",
+    "name": "Grimm Burloksson",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_grimm_burloksson"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": -1
+    }
+  },
+  {
+    "id": "dwarfs_thorgrim_grudgebearer_each",
+    "name": "Thorgrim Grudgebearer",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_thorgrim_grudgebearer"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 1
+    }
+  },
+  {
+    "id": "dwarfs_thorek_ironbrow_each",
+    "name": "Thorek Ironbrow",
+    "factionIds": [
+      "dwarfs"
+    ],
+    "target": {
+      "type": "unit",
+      "definitionIds": [
+        "dwarfs_thorek_ironbrow"
+      ]
+    },
+    "application": {
+      "type": "each"
+    },
+    "effect": {
+      "type": "score",
+      "value": 2
+    }
+  }
+]

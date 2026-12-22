@@ -1,0 +1,18 @@
+[
+  {
+    "id": "dwarfs_thane",
+    "append": {
+      "selectionGroupIds": [
+        "thundercock_dwarfs_thane_bearers"
+      ]
+    }
+  },
+  {
+    "id": "dwarfs_runelord",
+    "append": {
+      "defaultSelectionIds": [
+        "thundercock_dwarfs_runelord_bound_spells"
+      ]
+    }
+  }
+]

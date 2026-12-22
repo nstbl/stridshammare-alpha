@@ -1,0 +1,638 @@
+[
+  {
+    "id": "dwarfs_warriors",
+    "name": "Dwarf Warriors",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "warriors",
+        "modelDefinitionId": "dwarfs_warrior",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_infantry_equipment"
+    ]
+  },
+  {
+    "id": "dwarfs_longbeards",
+    "name": "Longbeards",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "longbeards",
+        "modelDefinitionId": "dwarfs_longbeard",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_infantry_equipment"
+    ]
+  },
+  {
+    "id": "dwarfs_quarrellers",
+    "name": "Quarrellers",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "quarrellers",
+        "modelDefinitionId": "dwarfs_quarreller",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_infantry_equipment"
+    ]
+  },
+  {
+    "id": "dwarfs_thunderers",
+    "name": "Thunderers",
+    "category": "core",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "thunderers",
+        "modelDefinitionId": "dwarfs_thunderer",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_thunderers_equipment"
+    ]
+  },
+  {
+    "id": "dwarfs_hammerers",
+    "name": "Hammerers",
+    "category": "special",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "hammerers",
+        "modelDefinitionId": "dwarfs_hammerer",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_hammerers_equipment"
+    ]
+  },
+  {
+    "id": "dwarfs_ironbreakers",
+    "name": "Ironbreakers",
+    "category": "special",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "ironbreakers",
+        "modelDefinitionId": "dwarfs_ironbreaker",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_miners",
+    "name": "Miners",
+    "category": "special",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "miners",
+        "modelDefinitionId": "dwarfs_miner",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_miners_equipment"
+    ]
+  },
+  {
+    "id": "dwarfs_slayers",
+    "name": "Slayers",
+    "category": "special",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "roleLimits": {
+      "champion": null
+    },
+    "modelSlots": [
+      {
+        "id": "slayers",
+        "modelDefinitionId": "dwarfs_slayer",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_bolt_thrower",
+    "name": "Bolt Thrower",
+    "category": "special",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "bolt_thrower",
+        "modelDefinitionId": "dwarfs_bolt_thrower",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_bolt_thrower_engineering_runes"
+    ]
+  },
+  {
+    "id": "dwarfs_grudge_thrower",
+    "name": "Grudge Thrower",
+    "category": "special",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "grudge_thrower",
+        "modelDefinitionId": "dwarfs_grudge_thrower",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_grudge_thrower_engineering_runes"
+    ]
+  },
+  {
+    "id": "dwarfs_cannon",
+    "name": "Cannon",
+    "category": "special",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "cannon",
+        "modelDefinitionId": "dwarfs_cannon",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_cannon_engineering_runes"
+    ]
+  },
+  {
+    "id": "dwarfs_organ_gun",
+    "name": "Organ Gun",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "organ_gun",
+        "modelDefinitionId": "dwarfs_organ_gun",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_organ_gun_engineering_runes"
+    ]
+  },
+  {
+    "id": "dwarfs_flame_cannon",
+    "name": "Flame Cannon",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "flame_cannon",
+        "modelDefinitionId": "dwarfs_flame_cannon",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_flame_cannon_engineering_runes"
+    ]
+  },
+  {
+    "id": "dwarfs_gyrocopter",
+    "name": "Gyrocopter",
+    "category": "special",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "duplicateLimitOverride": 6,
+    "grandArmyDuplicateLimitOverride": 12,
+    "modelSlots": [
+      {
+        "id": "gyrocopter",
+        "modelDefinitionId": "dwarfs_gyrocopter",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_gyrobomber",
+    "name": "Gyrobomber",
+    "category": "rare",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "gyrobomber",
+        "modelDefinitionId": "dwarfs_gyrobomber",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_irondrakes",
+    "name": "Irondrakes",
+    "category": "rare",
+    "minModels": 10,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "irondrakes",
+        "modelDefinitionId": "dwarfs_irondrake",
+        "minQuantity": 10,
+        "maxQuantity": null,
+        "defaultQuantity": 10,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_rangers",
+    "name": "Rangers",
+    "category": "rare",
+    "minModels": 5,
+    "maxModels": null,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "rangers",
+        "modelDefinitionId": "dwarfs_ranger",
+        "minQuantity": 5,
+        "maxQuantity": null,
+        "defaultQuantity": 5,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": [
+      "dwarfs_rangers_equipment",
+      "dwarfs_rangers_bugman_upgrade"
+    ]
+  },
+  {
+    "id": "dwarfs_thane",
+    "name": "Thane",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "thane",
+        "modelDefinitionId": "dwarfs_thane",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_runesmith",
+    "name": "Runesmith",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "runesmith",
+        "modelDefinitionId": "dwarfs_runesmith",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_dwarf_lord",
+    "name": "Dwarf Lord",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "dwarf_lord",
+        "modelDefinitionId": "dwarfs_dwarf_lord",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_runelord",
+    "name": "Runelord",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "runelord",
+        "modelDefinitionId": "dwarfs_runelord",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_daemon_slayer",
+    "name": "Daemon Slayer",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "daemon_slayer",
+        "modelDefinitionId": "dwarfs_daemon_slayer",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_dragon_slayer",
+    "name": "Dragon Slayer",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "dragon_slayer",
+        "modelDefinitionId": "dwarfs_dragon_slayer",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_master_engineer",
+    "name": "Master Engineer",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": null,
+    "modelSlots": [
+      {
+        "id": "master_engineer",
+        "modelDefinitionId": "dwarfs_master_engineer",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_belegar_ironhammer",
+    "isSpecialCharacter": true,
+    "name": "Belegar Ironhammer",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "belegar_ironhammer",
+        "modelDefinitionId": "dwarfs_belegar_ironhammer",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_grimm_burloksson",
+    "isSpecialCharacter": true,
+    "name": "Grimm Burloksson",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "grimm_burloksson",
+        "modelDefinitionId": "dwarfs_grimm_burloksson",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_thorgrim_grudgebearer",
+    "isSpecialCharacter": true,
+    "name": "Thorgrim Grudgebearer",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "thorgrim_grudgebearer",
+        "modelDefinitionId": "dwarfs_thorgrim_grudgebearer",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_thorek_ironbrow",
+    "isSpecialCharacter": true,
+    "name": "Thorek Ironbrow",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "thorek_ironbrow",
+        "modelDefinitionId": "dwarfs_thorek_ironbrow",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_ungrim_ironfist",
+    "isSpecialCharacter": true,
+    "name": "Ungrim Ironfist",
+    "category": "lord",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "ungrim_ironfist",
+        "modelDefinitionId": "dwarfs_ungrim_ironfist",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  },
+  {
+    "id": "dwarfs_josef_bugman",
+    "isSpecialCharacter": true,
+    "name": "Josef Bugman",
+    "category": "hero",
+    "minModels": 1,
+    "maxModels": 1,
+    "maxPerArmy": 1,
+    "modelSlots": [
+      {
+        "id": "josef_bugman",
+        "modelDefinitionId": "dwarfs_josef_bugman",
+        "minQuantity": 1,
+        "maxQuantity": 1,
+        "defaultQuantity": 1,
+        "countsTowardsUnitSize": true
+      }
+    ],
+    "rules": [],
+    "selectionGroupIds": []
+  }
+]

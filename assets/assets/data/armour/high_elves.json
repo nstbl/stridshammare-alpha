@@ -1,0 +1,131 @@
+[
+  {
+    "id": "dragon_armour",
+    "name": "Dragon Armour",
+    "type": "bodyArmour",
+    "summary": "5+ Armour save, 6++ Ward save and Fireborn.",
+    "description": "Dragon Armour provides the wearer with a 5+ Armour save, a 6++ Ward save and the Fireborn special rule.",
+    "armourSave": 5,
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "6++"
+        }
+      },
+      {
+        "ruleId": "fireborn"
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "ithilmar_barding",
+    "name": "Ithilmar Barding",
+    "type": "barding",
+    "summary": "+1 Armour save without a Movement penalty.",
+    "description": "Improves the mounted model's Armour save by one without reducing the mount's Movement characteristic.",
+    "armourModifier": 1,
+    "source": "High Elves"
+  },
+  {
+    "id": "lion_cloak",
+    "name": "Lion Cloak",
+    "type": "other",
+    "summary": "+2 Armour save against non-magical shooting attacks.",
+    "description": "Improves the wearer's Armour save by two against non-magical shooting attacks.",
+    "rules": [
+      {
+        "ruleId": "lion_cloak"
+      }
+    ],
+    "source": "High Elves"
+  },
+
+  {
+    "id": "armour_of_caledor",
+    "name": "Armour of Caledor",
+    "type": "bodyArmour",
+    "armourSave": 2,
+    "isFixedSave": true,
+    "summary": "Fixed 2+ Armour save, 6++ Ward save and Fireborn.",
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "6++"
+        }
+      },
+      {
+        "ruleId": "fireborn"
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "shadow_armour",
+    "name": "Shadow Armour",
+    "type": "bodyArmour",
+    "armourSave": 5,
+    "summary": "5+ Armour save, Scouts and Strider.",
+    "description": "Restricted to models on foot.",
+    "rules": [
+      {
+        "ruleId": "scouts"
+      },
+      {
+        "ruleId": "strider"
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "shield_of_the_merwyrm",
+    "name": "Shield of the Merwyrm",
+    "type": "shield",
+    "armourModifier": 1,
+    "allowsParry": false,
+    "summary": "Shield providing an exceptional 4++ Parry save.",
+    "rules": [
+      {
+        "ruleId": "merwyrm_parry"
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "dragon_armour_of_aenarion",
+    "name": "Dragon Armour of Aenarion",
+    "type": "bodyArmour",
+    "armourSave": 1,
+    "isFixedSave": true,
+    "summary": "Fixed 1+ Armour save, 4++ Ward save and Fireborn.",
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "4++"
+        }
+      },
+      {
+        "ruleId": "fireborn"
+      }
+    ],
+    "source": "High Elves"
+  },
+  {
+    "id": "helm_of_yvresse",
+    "name": "Helm of Yvresse",
+    "type": "other",
+    "armourModifier": 1,
+    "rules": [
+      {
+        "ruleId": "ward_save",
+        "parameters": {
+          "value": "5++"
+        }
+      }
+    ],
+    "source": "High Elves"
+  }
+]

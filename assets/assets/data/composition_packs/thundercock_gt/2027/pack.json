@@ -1,0 +1,117 @@
+{
+  "id": "thundercock_gt",
+  "version": "2027",
+  "name": "Thundercock GT",
+  "supportedFactionIds": [
+    "high_elves",
+    "dark_elves",
+    "dwarfs"
+  ],
+  "schemaVersion": 1,
+  "baseCompositionProfileId": "amended_8th_edition",
+  "scoring": {
+    "initialScore": 10,
+    "divisor": 1,
+    "categories": [
+      {
+        "id": "red",
+        "name": "Red",
+        "displayColor": "#B65350",
+        "freeAllowance": 1,
+        "maximumAllowance": 2,
+        "penaltyBands": [
+          {
+            "through": 2,
+            "value": -5,
+            "from": 2
+          }
+        ]
+      },
+      {
+        "id": "amber",
+        "name": "Amber",
+        "displayColor": "#C49A43",
+        "freeAllowance": 2,
+        "maximumAllowance": 3,
+        "penaltyBands": [
+          {
+            "through": 3,
+            "value": -3,
+            "from": 3
+          }
+        ]
+      },
+      {
+        "id": "green",
+        "name": "Green",
+        "displayColor": "#648D70",
+        "freeAllowance": 3,
+        "maximumAllowance": 4,
+        "penaltyBands": [
+          {
+            "through": 4,
+            "value": -2,
+            "from": 4
+          }
+        ]
+      }
+    ]
+  },
+  "files": {
+    "scoring": [
+      "scoring/generic.json",
+      "scoring/restrictions.json",
+      "scoring/high_elves.json",
+      "scoring/dark_elves.json",
+      "scoring/dwarfs.json"
+    ],
+    "overrides": {
+      "compositionProfiles": [
+        "overrides/composition_profiles.json"
+      ],
+      "factions": [
+        "overrides/factions.json"
+      ],
+      "selectionGroups": [
+        "overrides/selection_groups.json",
+        "overrides/high_elves_selection_groups.json",
+        "overrides/dark_elves_selection_groups.json",
+        "overrides/dwarfs_selection_groups.json"
+      ],
+      "rules": [
+        "overrides/high_elves_rules.json",
+        "overrides/dark_elves_rules.json",
+        "overrides/dwarfs_rules.json"
+      ],
+      "selections": [
+        "overrides/high_elves_selections.json",
+        "overrides/dwarfs_selections.json"
+      ],
+      "models": [
+        "overrides/dwarfs_models.json"
+      ],
+      "armour": [
+        "overrides/dwarfs_armour.json"
+      ]
+    },
+    "additions": {
+      "rules": [
+        "additions/rules.json",
+        "additions/high_elves_rules.json",
+        "additions/dwarfs_rules.json"
+      ],
+      "models": [
+        "additions/models.json"
+      ],
+      "units": [
+        "additions/units.json"
+      ],
+      "selections": [
+        "additions/dwarfs_selections.json"
+      ],
+      "selectionGroups": [
+        "additions/dwarfs_selection_groups.json"
+      ]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "strength_of_khaine",
+    "replace": {
+      "summary": "Nearby friendly models with Murderous Prowess re-roll failed close combat wound rolls.",
+      "description": "Friendly models with Murderous Prowess in units within 6 inches of the Cauldron can re-roll their failed wound rolls in close combat. This benefit does not apply to ranged attacks or spells.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 14
+    }
+  },
+  {
+    "id": "hatred",
+    "replace": {
+      "description": "Re-roll failed rolls to hit in the first round of each close combat against {target}. When the stated target is High Elves, this includes all models recruited from the High Elf army book.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 14
+    }
+  },
+  {
+    "id": "morathi_magic",
+    "replace": {
+      "summary": "May choose spells from Dark Magic, Death and Shadow; a non-Shadow declaration can affect composition.",
+      "description": "Morathi is a Level 4 Wizard who can distribute her spells across Dark Magic, the Lore of Death and the Lore of Shadow. Her lore choice need not be stated on the army list. Unless she declares that she will use only Death and/or Dark Magic, she counts as having access to Shadow for the 40-model ranged composition choice. A declared non-Shadow restriction applies throughout the tournament.",
+      "source": "Thundercock GT 2027 Player Pack",
+      "sourcePage": 14
+    }
+  }
+]
